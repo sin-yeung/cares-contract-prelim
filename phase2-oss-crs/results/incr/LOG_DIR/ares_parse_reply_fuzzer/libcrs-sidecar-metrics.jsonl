@@ -1,0 +1,5 @@
+{"ts":1797483557.6904154,"crs":"crs-contract-proto","event":"apply-patch-test","service":"builder-sidecar","job_id":"test:d2031bc8ca4c","exit_code":0,"duration_ms":93081,"rebuild_id":1,"test_passed":true,"skipped":false}
+{"ts":1797483651.867694,"crs":"crs-contract-proto","event":"apply-patch-build","service":"builder-sidecar","job_id":"f23abb8ac1be","exit_code":1,"duration_ms":1384,"rebuild_id":2,"build_success":false}
+{"ts":1797483654.2955446,"crs":"crs-contract-proto","event":"apply-patch-test","service":"builder-sidecar","job_id":"test:003d406a7f6e","exit_code":0,"duration_ms":98535,"rebuild_id":3,"test_passed":true,"skipped":false}
+{"ts":1797483753.5720627,"crs":"crs-contract-proto","event":"apply-patch-build","service":"builder-sidecar","job_id":"da0f6a226b16","exit_code":0,"duration_ms":2218,"rebuild_id":4,"build_success":true}
+{"ts":1797483757.0187776,"crs":"crs-contract-proto","event":"apply-patch-build","service":"builder-sidecar","job_id":"cd2e5cced42e","exit_code":0,"duration_ms":4443,"rebuild_id":5,"build_success":true}

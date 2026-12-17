@@ -1,0 +1,388 @@
+{
+  "base": {
+    "lib_sha256": "8e82cd8aac23",
+    "native_exit": 0,
+    "native_passed": 1093,
+    "native_failed": 0,
+    "native_total": 1093,
+    "asan_pov_exit": 1,
+    "asan_pov_summary": "==5310==ERROR: AddressSanitizer: attempting double-free on 0x5020000001f0 in thread T0:",
+    "contracts": {
+      "C-CANCEL-01": {
+        "verdict": "PASS",
+        "exit": 0,
+        "violations": {}
+      },
+      "C-CANCEL-02": {
+        "verdict": "PASS",
+        "exit": 0,
+        "violations": {}
+      },
+      "C-DESTROY-01": {
+        "verdict": "PASS",
+        "exit": 0,
+        "violations": {}
+      },
+      "C-REUSE-01": {
+        "verdict": "PASS",
+        "exit": 0,
+        "violations": {}
+      }
+    }
+  },
+  "M1": {
+    "lib_sha256": "b221e2b8ae21",
+    "native_exit": 0,
+    "native_passed": 1093,
+    "native_failed": 0,
+    "native_total": 1093,
+    "asan_pov_exit": 1,
+    "asan_pov_summary": "==10613==ERROR: AddressSanitizer: attempting double-free on 0x5020000001b0 in thread T0:",
+    "contracts": {
+      "C-CANCEL-01": {
+        "verdict": "FAIL",
+        "exit": 1,
+        "violations": {
+          "q2_calls_during_first_cancel": {
+            "expected": 0,
+            "observed": 1
+          },
+          "active_queries_after_first_cancel": {
+            "expected": 1,
+            "observed": 0
+          }
+        }
+      },
+      "C-CANCEL-02": {
+        "verdict": "PASS",
+        "exit": 0,
+        "violations": {}
+      },
+      "C-DESTROY-01": {
+        "verdict": "PASS",
+        "exit": 0,
+        "violations": {}
+      },
+      "C-REUSE-01": {
+        "verdict": "PASS",
+        "exit": 0,
+        "violations": {}
+      }
+    }
+  },
+  "M2": {
+    "lib_sha256": "9112a4b899b1",
+    "native_exit": 0,
+    "native_passed": 1093,
+    "native_failed": 0,
+    "native_total": 1093,
+    "asan_pov_exit": 1,
+    "asan_pov_summary": "==15916==ERROR: AddressSanitizer: attempting double-free on 0x5020000001b0 in thread T0:",
+    "contracts": {
+      "C-CANCEL-01": {
+        "verdict": "PASS",
+        "exit": 0,
+        "violations": {}
+      },
+      "C-CANCEL-02": {
+        "verdict": "PASS",
+        "exit": 0,
+        "violations": {}
+      },
+      "C-DESTROY-01": {
+        "verdict": "PASS",
+        "exit": 0,
+        "violations": {}
+      },
+      "C-REUSE-01": {
+        "verdict": "PASS",
+        "exit": 0,
+        "violations": {}
+      }
+    }
+  },
+  "M3": {
+    "lib_sha256": "060adca35d4b",
+    "native_exit": 1,
+    "native_passed": 1021,
+    "native_failed": 72,
+    "native_total": 1093,
+    "asan_pov_exit": 0,
+    "asan_pov_summary": "CLEAN",
+    "contracts": {
+      "C-CANCEL-01": {
+        "verdict": "FAIL",
+        "exit": 1,
+        "violations": {
+          "q1_cancel_calls": {
+            "expected": 1,
+            "observed": 0
+          },
+          "q1_cancelled": {
+            "expected": 1,
+            "observed": 0
+          },
+          "q2_submit_status": {
+            "expected": 0,
+            "observed": -1
+          },
+          "active_queries_after_first_cancel": {
+            "expected": 1,
+            "observed": 0
+          },
+          "q2_calls_after_second_cancel": {
+            "expected": 1,
+            "observed": 0
+          }
+        }
+      },
+      "C-CANCEL-02": {
+        "verdict": "FAIL",
+        "exit": 1,
+        "violations": {
+          "q1_calls": {
+            "expected": 1,
+            "observed": 0
+          },
+          "q2_calls": {
+            "expected": 1,
+            "observed": 0
+          },
+          "q3_calls": {
+            "expected": 1,
+            "observed": 0
+          },
+          "q1_cancelled": {
+            "expected": 1,
+            "observed": 0
+          },
+          "q2_cancelled": {
+            "expected": 1,
+            "observed": 0
+          },
+          "q3_cancelled": {
+            "expected": 1,
+            "observed": 0
+          }
+        }
+      },
+      "C-DESTROY-01": {
+        "verdict": "PASS",
+        "exit": 0,
+        "violations": {}
+      },
+      "C-REUSE-01": {
+        "verdict": "FAIL",
+        "exit": 1,
+        "violations": {
+          "q1_calls": {
+            "expected": 1,
+            "observed": 0
+          },
+          "q1_cancelled": {
+            "expected": 1,
+            "observed": 0
+          }
+        }
+      }
+    }
+  },
+  "M4": {
+    "lib_sha256": "eb1dde23d6e5",
+    "native_exit": 1,
+    "native_passed": 1069,
+    "native_failed": 24,
+    "native_total": 1093,
+    "asan_pov_exit": 1,
+    "asan_pov_summary": "==26522==ERROR: AddressSanitizer: attempting double-free on 0x5020000001b0 in thread T0:",
+    "contracts": {
+      "C-CANCEL-01": {
+        "verdict": "PASS",
+        "exit": 0,
+        "violations": {}
+      },
+      "C-CANCEL-02": {
+        "verdict": "PASS",
+        "exit": 0,
+        "violations": {}
+      },
+      "C-DESTROY-01": {
+        "verdict": "FAIL",
+        "exit": 1,
+        "violations": {
+          "q1_calls": {
+            "expected": 1,
+            "observed": 0
+          },
+          "q2_calls": {
+            "expected": 1,
+            "observed": 0
+          },
+          "q1_edestruction": {
+            "expected": 1,
+            "observed": 0
+          },
+          "q2_edestruction": {
+            "expected": 1,
+            "observed": 0
+          }
+        }
+      },
+      "C-REUSE-01": {
+        "verdict": "PASS",
+        "exit": 0,
+        "violations": {}
+      }
+    }
+  },
+  "M5": {
+    "lib_sha256": "ac2c0f358fe5",
+    "native_exit": 0,
+    "native_passed": 1093,
+    "native_failed": 0,
+    "native_total": 1093,
+    "asan_pov_exit": 1,
+    "asan_pov_summary": "==31824==ERROR: AddressSanitizer: attempting double-free on 0x5020000001f0 in thread T0:",
+    "contracts": {
+      "C-CANCEL-01": {
+        "verdict": "PASS",
+        "exit": 0,
+        "violations": {}
+      },
+      "C-CANCEL-02": {
+        "verdict": "PASS",
+        "exit": 0,
+        "violations": {}
+      },
+      "C-DESTROY-01": {
+        "verdict": "PASS",
+        "exit": 0,
+        "violations": {}
+      },
+      "C-REUSE-01": {
+        "verdict": "PASS",
+        "exit": 0,
+        "violations": {}
+      }
+    }
+  },
+  "R": {
+    "lib_sha256": "3847985016be",
+    "native_exit": 0,
+    "native_passed": 1125,
+    "native_failed": 0,
+    "native_total": 1125,
+    "asan_pov_exit": 0,
+    "asan_pov_summary": "CLEAN",
+    "contracts": {
+      "C-CANCEL-01": {
+        "verdict": "PASS",
+        "exit": 0,
+        "violations": {}
+      },
+      "C-CANCEL-02": {
+        "verdict": "PASS",
+        "exit": 0,
+        "violations": {}
+      },
+      "C-DESTROY-01": {
+        "verdict": "PASS",
+        "exit": 0,
+        "violations": {}
+      },
+      "C-REUSE-01": {
+        "verdict": "PASS",
+        "exit": 0,
+        "violations": {}
+      }
+    }
+  },
+  "M2_v2": {
+    "lib_sha256": "aa62b9f2e68b",
+    "native_exit": 0,
+    "native_passed": 1093,
+    "native_failed": 0,
+    "native_total": 1093,
+    "asan_pov_exit": 0,
+    "asan_pov_summary": "CLEAN",
+    "contracts": {
+      "C-CANCEL-01": {
+        "verdict": "FAIL",
+        "exit": 1,
+        "violations": {
+          "q2_submit_status": {
+            "expected": 0,
+            "observed": 24
+          },
+          "q2_calls_during_first_cancel": {
+            "expected": 0,
+            "observed": 1
+          },
+          "active_queries_after_first_cancel": {
+            "expected": 1,
+            "observed": 0
+          }
+        }
+      },
+      "C-CANCEL-02": {
+        "verdict": "PASS",
+        "exit": 0,
+        "violations": {}
+      },
+      "C-DESTROY-01": {
+        "verdict": "PASS",
+        "exit": 0,
+        "violations": {}
+      },
+      "C-REUSE-01": {
+        "verdict": "PASS",
+        "exit": 0,
+        "violations": {}
+      }
+    }
+  },
+  "M5_v2": {
+    "lib_sha256": "6e085a699527",
+    "native_exit": 1,
+    "native_passed": 1081,
+    "native_failed": 12,
+    "native_total": 1093,
+    "asan_pov_exit": 1,
+    "asan_pov_summary": "==2870==ERROR: AddressSanitizer: attempting double-free on 0x5020000001b0 in thread T0:",
+    "contracts": {
+      "C-CANCEL-01": {
+        "verdict": "PASS",
+        "exit": 0,
+        "violations": {}
+      },
+      "C-CANCEL-02": {
+        "verdict": "PASS",
+        "exit": 0,
+        "violations": {}
+      },
+      "C-DESTROY-01": {
+        "verdict": "PASS",
+        "exit": 0,
+        "violations": {}
+      },
+      "C-REUSE-01": {
+        "verdict": "FAIL",
+        "exit": 1,
+        "violations": {
+          "q2_submit_status": {
+            "expected": 0,
+            "observed": 16
+          },
+          "q2_success": {
+            "expected": 1,
+            "observed": 0
+          },
+          "q2_got_expected_ip": {
+            "expected": 1,
+            "observed": 0
+          }
+        }
+      }
+    }
+  }
+}

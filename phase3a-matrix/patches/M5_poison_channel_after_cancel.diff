@@ -1,0 +1,28 @@
+diff --git a/src/lib/ares_cancel.c b/src/lib/ares_cancel.c
+index 75600dea..f72a1d10 100644
+--- a/src/lib/ares_cancel.c
++++ b/src/lib/ares_cancel.c
+@@ -79,6 +79,7 @@ void ares_cancel(ares_channel_t *channel)
+ 
+   /* See if the connections should be cleaned up */
+   ares_check_cleanup_conns(channel);
++  channel->sys_up = ARES_FALSE;
+ 
+   ares_queue_notify_empty(channel);
+ 
+diff --git a/src/lib/ares_send.c b/src/lib/ares_send.c
+index 9c1b302a..a02451df 100644
+--- a/src/lib/ares_send.c
++++ b/src/lib/ares_send.c
+@@ -237,6 +237,11 @@ ares_status_t ares_send_dnsrec(ares_channel_t          *channel,
+ 
+   ares_channel_lock(channel);
+ 
++  if (!channel->sys_up) {
++    ares_channel_unlock(channel);
++    return ARES_EDESTRUCTION;
++  }
++
+   status = ares_send_nolock(channel, NULL, 0, dnsrec, callback, arg, qid);
+ 
+   ares_channel_unlock(channel);

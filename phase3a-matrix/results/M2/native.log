@@ -1,0 +1,2587 @@
+Note: Google Test filter = -*Live*:*Container*
+[==========] Running 1093 tests from 41 test suites.
+[----------] Global test environment set-up.
+[----------] 5 tests from LibraryInit
+[ RUN      ] LibraryInit.Basic
+[       OK ] LibraryInit.Basic (0 ms)
+[ RUN      ] LibraryInit.UnexpectedCleanup
+[       OK ] LibraryInit.UnexpectedCleanup (0 ms)
+[ RUN      ] LibraryInit.Nested
+[       OK ] LibraryInit.Nested (0 ms)
+[ RUN      ] LibraryInit.BasicChannelInit
+[       OK ] LibraryInit.BasicChannelInit (0 ms)
+[ RUN      ] LibraryInit.StrdupFailures
+[       OK ] LibraryInit.StrdupFailures (0 ms)
+[----------] 5 tests from LibraryInit (0 ms total)
+
+[----------] 151 tests from LibraryTest
+[ RUN      ] LibraryTest.OptionsChannelInit
+[       OK ] LibraryTest.OptionsChannelInit (0 ms)
+[ RUN      ] LibraryTest.ChannelAllocFail
+[       OK ] LibraryTest.ChannelAllocFail (0 ms)
+[ RUN      ] LibraryTest.OptionsChannelAllocFail
+[       OK ] LibraryTest.OptionsChannelAllocFail (0 ms)
+[ RUN      ] LibraryTest.FailChannelInit
+[       OK ] LibraryTest.FailChannelInit (0 ms)
+[ RUN      ] LibraryTest.EnvInit
+[       OK ] LibraryTest.EnvInit (0 ms)
+[ RUN      ] LibraryTest.EnvInitModernOptions
+[       OK ] LibraryTest.EnvInitModernOptions (0 ms)
+[ RUN      ] LibraryTest.EnvInitAllocFail
+[       OK ] LibraryTest.EnvInitAllocFail (0 ms)
+[ RUN      ] LibraryTest.ParseRootName
+[       OK ] LibraryTest.ParseRootName (0 ms)
+[ RUN      ] LibraryTest.ParseIndirectRootName
+[       OK ] LibraryTest.ParseIndirectRootName (0 ms)
+[ RUN      ] LibraryTest.ParsePartialCompressedName
+[       OK ] LibraryTest.ParsePartialCompressedName (0 ms)
+[ RUN      ] LibraryTest.ParseFullyCompressedName
+[       OK ] LibraryTest.ParseFullyCompressedName (0 ms)
+[ RUN      ] LibraryTest.ParseMalformedRRCount
+[       OK ] LibraryTest.ParseMalformedRRCount (0 ms)
+[ RUN      ] LibraryTest.ParseRejectsOverlongName
+[       OK ] LibraryTest.ParseRejectsOverlongName (0 ms)
+[ RUN      ] LibraryTest.ParseRejectsOverlongNameViaPointers
+[       OK ] LibraryTest.ParseRejectsOverlongNameViaPointers (0 ms)
+[ RUN      ] LibraryTest.ParseRejectsPointerChain
+[       OK ] LibraryTest.ParseRejectsPointerChain (0 ms)
+[ RUN      ] LibraryTest.ParseAcceptsMaxLengthName
+[       OK ] LibraryTest.ParseAcceptsMaxLengthName (0 ms)
+[ RUN      ] LibraryTest.ParseRejectsName256
+[       OK ] LibraryTest.ParseRejectsName256 (0 ms)
+[ RUN      ] LibraryTest.ParseSingleOpt
+[       OK ] LibraryTest.ParseSingleOpt (0 ms)
+[ RUN      ] LibraryTest.ParseMultipleOptRejected
+[       OK ] LibraryTest.ParseMultipleOptRejected (0 ms)
+[ RUN      ] LibraryTest.ParseSvcbRejectsCompressedTarget
+[       OK ] LibraryTest.ParseSvcbRejectsCompressedTarget (0 ms)
+[ RUN      ] LibraryTest.ParseAReplyOK
+[       OK ] LibraryTest.ParseAReplyOK (0 ms)
+[ RUN      ] LibraryTest.ParseMalformedAReply
+[       OK ] LibraryTest.ParseMalformedAReply (0 ms)
+[ RUN      ] LibraryTest.ParseAReplyNoData
+[       OK ] LibraryTest.ParseAReplyNoData (0 ms)
+[ RUN      ] LibraryTest.ParseAReplyVariantA
+[       OK ] LibraryTest.ParseAReplyVariantA (0 ms)
+[ RUN      ] LibraryTest.ParseAReplyJustCname
+[       OK ] LibraryTest.ParseAReplyJustCname (0 ms)
+[ RUN      ] LibraryTest.ParseAReplyVariantCname
+[       OK ] LibraryTest.ParseAReplyVariantCname (0 ms)
+[ RUN      ] LibraryTest.ParseAReplyVariantCnameChain
+[       OK ] LibraryTest.ParseAReplyVariantCnameChain (0 ms)
+[ RUN      ] LibraryTest.ParseAReplyErrors
+[       OK ] LibraryTest.ParseAReplyErrors (0 ms)
+[ RUN      ] LibraryTest.ParseAReplyAllocFail
+[       OK ] LibraryTest.ParseAReplyAllocFail (0 ms)
+[ RUN      ] LibraryTest.ParseAaaaReplyOK
+[       OK ] LibraryTest.ParseAaaaReplyOK (0 ms)
+[ RUN      ] LibraryTest.ParseAaaaReplyCname
+[       OK ] LibraryTest.ParseAaaaReplyCname (0 ms)
+[ RUN      ] LibraryTest.ParseAaaaReplyNoData
+[       OK ] LibraryTest.ParseAaaaReplyNoData (0 ms)
+[ RUN      ] LibraryTest.ParseAaaaReplyErrors
+[       OK ] LibraryTest.ParseAaaaReplyErrors (0 ms)
+[ RUN      ] LibraryTest.ParseAaaaReplyAllocFail
+[       OK ] LibraryTest.ParseAaaaReplyAllocFail (0 ms)
+[ RUN      ] LibraryTest.ParseCaaReplyMultipleOK
+[       OK ] LibraryTest.ParseCaaReplyMultipleOK (0 ms)
+[ RUN      ] LibraryTest.ParseCaaReplySingleOK
+[       OK ] LibraryTest.ParseCaaReplySingleOK (0 ms)
+[ RUN      ] LibraryTest.ParseCaaBogusReply1
+[       OK ] LibraryTest.ParseCaaBogusReply1 (0 ms)
+[ RUN      ] LibraryTest.ParseCaaBogusReply2
+[       OK ] LibraryTest.ParseCaaBogusReply2 (0 ms)
+[ RUN      ] LibraryTest.ParseCaaBogusReply3
+[       OK ] LibraryTest.ParseCaaBogusReply3 (0 ms)
+[ RUN      ] LibraryTest.ParseCaaEmptyReply
+[       OK ] LibraryTest.ParseCaaEmptyReply (0 ms)
+[ RUN      ] LibraryTest.ParseNegativeReply
+[       OK ] LibraryTest.ParseNegativeReply (0 ms)
+[ RUN      ] LibraryTest.ParseMxReplyOK
+[       OK ] LibraryTest.ParseMxReplyOK (0 ms)
+[ RUN      ] LibraryTest.ParseMxReplyMalformed
+[       OK ] LibraryTest.ParseMxReplyMalformed (0 ms)
+[ RUN      ] LibraryTest.ParseMxReplyErrors
+[       OK ] LibraryTest.ParseMxReplyErrors (0 ms)
+[ RUN      ] LibraryTest.ParseMxReplyAllocFail
+[       OK ] LibraryTest.ParseMxReplyAllocFail (0 ms)
+[ RUN      ] LibraryTest.ParseNaptrReplyOK
+[       OK ] LibraryTest.ParseNaptrReplyOK (0 ms)
+[ RUN      ] LibraryTest.ParseNaptrReplyErrors
+[       OK ] LibraryTest.ParseNaptrReplyErrors (0 ms)
+[ RUN      ] LibraryTest.ParseNaptrReplyTooShort
+[       OK ] LibraryTest.ParseNaptrReplyTooShort (0 ms)
+[ RUN      ] LibraryTest.ParseNaptrReplyAllocFail
+[       OK ] LibraryTest.ParseNaptrReplyAllocFail (0 ms)
+[ RUN      ] LibraryTest.ParseNsReplyOK
+[       OK ] LibraryTest.ParseNsReplyOK (0 ms)
+[ RUN      ] LibraryTest.ParseNsReplyMultiple
+[       OK ] LibraryTest.ParseNsReplyMultiple (0 ms)
+[ RUN      ] LibraryTest.ParseNsReplyErrors
+[       OK ] LibraryTest.ParseNsReplyErrors (0 ms)
+[ RUN      ] LibraryTest.ParseNsReplyAllocFail
+[       OK ] LibraryTest.ParseNsReplyAllocFail (0 ms)
+[ RUN      ] LibraryTest.ParsePtrReplyOK
+[       OK ] LibraryTest.ParsePtrReplyOK (0 ms)
+[ RUN      ] LibraryTest.ParsePtrReplyCname
+[       OK ] LibraryTest.ParsePtrReplyCname (0 ms)
+[ RUN      ] LibraryTest.ParsePtrReplyMalformedCname
+[       OK ] LibraryTest.ParsePtrReplyMalformedCname (0 ms)
+[ RUN      ] LibraryTest.ParseManyPtrReply
+[       OK ] LibraryTest.ParseManyPtrReply (0 ms)
+[ RUN      ] LibraryTest.ParsePtrReplyAdditional
+[       OK ] LibraryTest.ParsePtrReplyAdditional (0 ms)
+[ RUN      ] LibraryTest.ParsePtrReplyErrors
+[       OK ] LibraryTest.ParsePtrReplyErrors (0 ms)
+[ RUN      ] LibraryTest.ParsePtrReplyAllocFailSome
+[       OK ] LibraryTest.ParsePtrReplyAllocFailSome (0 ms)
+[ RUN      ] LibraryTest.ParsePtrReplyAllocFailMany
+[       OK ] LibraryTest.ParsePtrReplyAllocFailMany (0 ms)
+[ RUN      ] LibraryTest.ParseSoaReplyOK
+[       OK ] LibraryTest.ParseSoaReplyOK (0 ms)
+[ RUN      ] LibraryTest.ParseSoaReplyErrors
+[       OK ] LibraryTest.ParseSoaReplyErrors (0 ms)
+[ RUN      ] LibraryTest.ParseSoaReplyAllocFail
+[       OK ] LibraryTest.ParseSoaReplyAllocFail (0 ms)
+[ RUN      ] LibraryTest.ParseSoaAnyReplyOK
+[       OK ] LibraryTest.ParseSoaAnyReplyOK (0 ms)
+[ RUN      ] LibraryTest.ParseSoaAnyReplyErrors
+[       OK ] LibraryTest.ParseSoaAnyReplyErrors (0 ms)
+[ RUN      ] LibraryTest.ParseSoaAnyReplyAllocFail
+[       OK ] LibraryTest.ParseSoaAnyReplyAllocFail (0 ms)
+[ RUN      ] LibraryTest.ParseSrvReplyOK
+[       OK ] LibraryTest.ParseSrvReplyOK (0 ms)
+[ RUN      ] LibraryTest.ParseSrvReplySingle
+[       OK ] LibraryTest.ParseSrvReplySingle (0 ms)
+[ RUN      ] LibraryTest.ParseSrvReplyMalformed
+[       OK ] LibraryTest.ParseSrvReplyMalformed (0 ms)
+[ RUN      ] LibraryTest.ParseSrvReplyMultiple
+[       OK ] LibraryTest.ParseSrvReplyMultiple (0 ms)
+[ RUN      ] LibraryTest.ParseSrvReplyCname
+[       OK ] LibraryTest.ParseSrvReplyCname (0 ms)
+[ RUN      ] LibraryTest.ParseSrvReplyCnameMultiple
+[       OK ] LibraryTest.ParseSrvReplyCnameMultiple (0 ms)
+[ RUN      ] LibraryTest.ParseSrvReplyErrors
+[       OK ] LibraryTest.ParseSrvReplyErrors (0 ms)
+[ RUN      ] LibraryTest.ParseSrvReplyAllocFail
+[       OK ] LibraryTest.ParseSrvReplyAllocFail (0 ms)
+[ RUN      ] LibraryTest.ParseSrvRejectsCompressedTarget
+[       OK ] LibraryTest.ParseSrvRejectsCompressedTarget (0 ms)
+[ RUN      ] LibraryTest.ParseTxtReplyOK
+[       OK ] LibraryTest.ParseTxtReplyOK (0 ms)
+[ RUN      ] LibraryTest.ParseTxtExtReplyOK
+[       OK ] LibraryTest.ParseTxtExtReplyOK (0 ms)
+[ RUN      ] LibraryTest.ParseTxtEmpty
+[       OK ] LibraryTest.ParseTxtEmpty (0 ms)
+[ RUN      ] LibraryTest.ParseTxtMalformedReply1
+[       OK ] LibraryTest.ParseTxtMalformedReply1 (0 ms)
+[ RUN      ] LibraryTest.ParseTxtMalformedReply2
+[       OK ] LibraryTest.ParseTxtMalformedReply2 (0 ms)
+[ RUN      ] LibraryTest.ParseTxtMalformedReply3
+[       OK ] LibraryTest.ParseTxtMalformedReply3 (0 ms)
+[ RUN      ] LibraryTest.ParseTxtMalformedReply4
+[       OK ] LibraryTest.ParseTxtMalformedReply4 (0 ms)
+[ RUN      ] LibraryTest.ParseTxtReplyErrors
+[       OK ] LibraryTest.ParseTxtReplyErrors (0 ms)
+[ RUN      ] LibraryTest.ParseTxtReplyAllocFail
+[       OK ] LibraryTest.ParseTxtReplyAllocFail (0 ms)
+[ RUN      ] LibraryTest.ParseUriReplyOK
+[       OK ] LibraryTest.ParseUriReplyOK (0 ms)
+[ RUN      ] LibraryTest.ParseUriReplySingle
+[       OK ] LibraryTest.ParseUriReplySingle (0 ms)
+[ RUN      ] LibraryTest.ParseUriReplyMalformed
+[       OK ] LibraryTest.ParseUriReplyMalformed (0 ms)
+[ RUN      ] LibraryTest.ParseUriReplyMultiple
+[       OK ] LibraryTest.ParseUriReplyMultiple (0 ms)
+[ RUN      ] LibraryTest.ParseUriReplyCname
+[       OK ] LibraryTest.ParseUriReplyCname (0 ms)
+[ RUN      ] LibraryTest.ParseUriReplyCnameMultiple
+[       OK ] LibraryTest.ParseUriReplyCnameMultiple (0 ms)
+[ RUN      ] LibraryTest.ParseUriReplyErrors
+[       OK ] LibraryTest.ParseUriReplyErrors (0 ms)
+[ RUN      ] LibraryTest.ParseUriReplyAllocFail
+[       OK ] LibraryTest.ParseUriReplyAllocFail (0 ms)
+[ RUN      ] LibraryTest.InetNtoP
+[       OK ] LibraryTest.InetNtoP (0 ms)
+[ RUN      ] LibraryTest.Mkquery
+[       OK ] LibraryTest.Mkquery (0 ms)
+[ RUN      ] LibraryTest.CreateQuery
+[       OK ] LibraryTest.CreateQuery (0 ms)
+[ RUN      ] LibraryTest.CreateQueryTrailingEscapedDot
+[       OK ] LibraryTest.CreateQueryTrailingEscapedDot (0 ms)
+[ RUN      ] LibraryTest.CreateQueryNameTooLong
+[       OK ] LibraryTest.CreateQueryNameTooLong (0 ms)
+[ RUN      ] LibraryTest.CreateQueryFailures
+[       OK ] LibraryTest.CreateQueryFailures (0 ms)
+[ RUN      ] LibraryTest.CreateQueryOnionDomain
+[       OK ] LibraryTest.CreateQueryOnionDomain (0 ms)
+[ RUN      ] LibraryTest.ExpandName
+[       OK ] LibraryTest.ExpandName (0 ms)
+[ RUN      ] LibraryTest.ExpandNameFailure
+[       OK ] LibraryTest.ExpandNameFailure (0 ms)
+[ RUN      ] LibraryTest.CreateEDNSQuery
+[       OK ] LibraryTest.CreateEDNSQuery (0 ms)
+[ RUN      ] LibraryTest.CreateRootQuery
+[       OK ] LibraryTest.CreateRootQuery (0 ms)
+[ RUN      ] LibraryTest.Version
+[       OK ] LibraryTest.Version (0 ms)
+[ RUN      ] LibraryTest.ExpandString
+[       OK ] LibraryTest.ExpandString (0 ms)
+[ RUN      ] LibraryTest.DNSMapping
+[       OK ] LibraryTest.DNSMapping (0 ms)
+[ RUN      ] LibraryTest.StrError
+[       OK ] LibraryTest.StrError (0 ms)
+[ RUN      ] LibraryTest.UsageErrors
+[       OK ] LibraryTest.UsageErrors (0 ms)
+[ RUN      ] LibraryTest.StringLength
+[       OK ] LibraryTest.StringLength (0 ms)
+[ RUN      ] LibraryTest.StringLengthNullPointer
+[       OK ] LibraryTest.StringLengthNullPointer (0 ms)
+[ RUN      ] LibraryTest.StringLengthWithoutNullTerminator
+[       OK ] LibraryTest.StringLengthWithoutNullTerminator (0 ms)
+[ RUN      ] LibraryTest.StrParseUint
+[       OK ] LibraryTest.StrParseUint (0 ms)
+[ RUN      ] LibraryTest.Strsplit
+[       OK ] LibraryTest.Strsplit (0 ms)
+[ RUN      ] LibraryTest.InetNetPtoN
+[       OK ] LibraryTest.InetNetPtoN (0 ms)
+[ RUN      ] LibraryTest.FreeLongChain
+[       OK ] LibraryTest.FreeLongChain (16 ms)
+[ RUN      ] LibraryTest.MallocDataFail
+[       OK ] LibraryTest.MallocDataFail (0 ms)
+[ RUN      ] LibraryTest.CatDomain
+[       OK ] LibraryTest.CatDomain (0 ms)
+[ RUN      ] LibraryTest.SlistMisuse
+[       OK ] LibraryTest.SlistMisuse (0 ms)
+[ RUN      ] LibraryTest.IfaceIPs
+[       OK ] LibraryTest.IfaceIPs (0 ms)
+[ RUN      ] LibraryTest.HtableMisuse
+[       OK ] LibraryTest.HtableMisuse (0 ms)
+[ RUN      ] LibraryTest.URI
+[       OK ] LibraryTest.URI (0 ms)
+[ RUN      ] LibraryTest.InetPtoN
+[       OK ] LibraryTest.InetPtoN (0 ms)
+[ RUN      ] LibraryTest.FreeCorruptData
+[       OK ] LibraryTest.FreeCorruptData (0 ms)
+[ RUN      ] LibraryTest.StrdupFailures
+[       OK ] LibraryTest.StrdupFailures (0 ms)
+[ RUN      ] LibraryTest.DNSRecord
+[       OK ] LibraryTest.DNSRecord (0 ms)
+[ RUN      ] LibraryTest.DNSNameCompression14Bit
+[       OK ] LibraryTest.DNSNameCompression14Bit (0 ms)
+[ RUN      ] LibraryTest.DNSRecordRejectsInvalidBinaryInput
+[       OK ] LibraryTest.DNSRecordRejectsInvalidBinaryInput (0 ms)
+[ RUN      ] LibraryTest.DNSParseFlags
+[       OK ] LibraryTest.DNSParseFlags (0 ms)
+[ RUN      ] LibraryTest.ArrayMisuse
+[       OK ] LibraryTest.ArrayMisuse (0 ms)
+[ RUN      ] LibraryTest.BufMisuse
+[       OK ] LibraryTest.BufMisuse (0 ms)
+[ RUN      ] LibraryTest.HtableAsvpMisuse
+[       OK ] LibraryTest.HtableAsvpMisuse (0 ms)
+[ RUN      ] LibraryTest.HtableStrvpMisuse
+[       OK ] LibraryTest.HtableStrvpMisuse (0 ms)
+[ RUN      ] LibraryTest.HtableVpStrMisuse
+[       OK ] LibraryTest.HtableVpStrMisuse (0 ms)
+[ RUN      ] LibraryTest.HtableDictMisuse
+[       OK ] LibraryTest.HtableDictMisuse (0 ms)
+[ RUN      ] LibraryTest.HtableSzvpMisuse
+[       OK ] LibraryTest.HtableSzvpMisuse (0 ms)
+[ RUN      ] LibraryTest.HtableVpvpMisuse
+[       OK ] LibraryTest.HtableVpvpMisuse (0 ms)
+[ RUN      ] LibraryTest.LlistMisuse
+[       OK ] LibraryTest.LlistMisuse (0 ms)
+[ RUN      ] LibraryTest.Array
+[       OK ] LibraryTest.Array (0 ms)
+[ RUN      ] LibraryTest.ArrayClaimFrontThenReuse
+[       OK ] LibraryTest.ArrayClaimFrontThenReuse (0 ms)
+[ RUN      ] LibraryTest.HtableVpvp
+[       OK ] LibraryTest.HtableVpvp (1 ms)
+[ RUN      ] LibraryTest.BufSplitStr
+[       OK ] LibraryTest.BufSplitStr (0 ms)
+[ RUN      ] LibraryTest.BufReplace
+[       OK ] LibraryTest.BufReplace (0 ms)
+[ RUN      ] LibraryTest.ZeroLengthRawRrKeepsType
+[       OK ] LibraryTest.ZeroLengthRawRrKeepsType (0 ms)
+[ RUN      ] LibraryTest.RawRrTypeTostrFromstrRoundtrip
+[       OK ] LibraryTest.RawRrTypeTostrFromstrRoundtrip (0 ms)
+[ RUN      ] LibraryTest.BufReplaceNullBuf
+[       OK ] LibraryTest.BufReplaceNullBuf (0 ms)
+[ RUN      ] LibraryTest.HtableAsvp
+[       OK ] LibraryTest.HtableAsvp (1 ms)
+[ RUN      ] LibraryTest.HtableSzvp
+[       OK ] LibraryTest.HtableSzvp (1 ms)
+[ RUN      ] LibraryTest.HtableVpstr
+[       OK ] LibraryTest.HtableVpstr (1 ms)
+[ RUN      ] LibraryTest.HtableStrvp
+[       OK ] LibraryTest.HtableStrvp (1 ms)
+[ RUN      ] LibraryTest.HtableDict
+[       OK ] LibraryTest.HtableDict (1 ms)
+[----------] 151 tests from LibraryTest (41 ms total)
+
+[----------] 21 tests from DefaultChannelTest
+[ RUN      ] DefaultChannelTest.SetAddresses
+[       OK ] DefaultChannelTest.SetAddresses (0 ms)
+[ RUN      ] DefaultChannelTest.SetSortlistFailures
+[       OK ] DefaultChannelTest.SetSortlistFailures (0 ms)
+[ RUN      ] DefaultChannelTest.SetSortlistVariants
+[       OK ] DefaultChannelTest.SetSortlistVariants (0 ms)
+[ RUN      ] DefaultChannelTest.SetSortlistAllocFail
+[       OK ] DefaultChannelTest.SetSortlistAllocFail (0 ms)
+[ RUN      ] DefaultChannelTest.GetServers
+[       OK ] DefaultChannelTest.GetServers (0 ms)
+[ RUN      ] DefaultChannelTest.GetServersFailures
+[       OK ] DefaultChannelTest.GetServersFailures (0 ms)
+[ RUN      ] DefaultChannelTest.SetServers
+[       OK ] DefaultChannelTest.SetServers (0 ms)
+[ RUN      ] DefaultChannelTest.SetServersPorts
+[       OK ] DefaultChannelTest.SetServersPorts (0 ms)
+[ RUN      ] DefaultChannelTest.SetServersCSV
+[       OK ] DefaultChannelTest.SetServersCSV (0 ms)
+[ RUN      ] DefaultChannelTest.TimeoutValue
+[       OK ] DefaultChannelTest.TimeoutValue (71 ms)
+[ RUN      ] DefaultChannelTest.HostByNameOnionDomain
+[       OK ] DefaultChannelTest.HostByNameOnionDomain (0 ms)
+[ RUN      ] DefaultChannelTest.HostByNameFileOnionDomain
+[       OK ] DefaultChannelTest.HostByNameFileOnionDomain (0 ms)
+[ RUN      ] DefaultChannelTest.GetAddrinfoOnionDomain
+[       OK ] DefaultChannelTest.GetAddrinfoOnionDomain (0 ms)
+[ RUN      ] DefaultChannelTest.GetAddrinfoNullNameLoopback
+[       OK ] DefaultChannelTest.GetAddrinfoNullNameLoopback (0 ms)
+[ RUN      ] DefaultChannelTest.GetAddrinfoNullNamePassiveWildcard
+[       OK ] DefaultChannelTest.GetAddrinfoNullNamePassiveWildcard (0 ms)
+[ RUN      ] DefaultChannelTest.GetAddrinfoNullNameInetOnly
+[       OK ] DefaultChannelTest.GetAddrinfoNullNameInetOnly (0 ms)
+[ RUN      ] DefaultChannelTest.GetAddrinfoNullNameInet6Passive
+[       OK ] DefaultChannelTest.GetAddrinfoNullNameInet6Passive (0 ms)
+[ RUN      ] DefaultChannelTest.GetAddrinfoNullNameNullService
+[       OK ] DefaultChannelTest.GetAddrinfoNullNameNullService (0 ms)
+[ RUN      ] DefaultChannelTest.SearchOnionDomain
+[       OK ] DefaultChannelTest.SearchOnionDomain (0 ms)
+[ RUN      ] DefaultChannelTest.SendFailure
+[       OK ] DefaultChannelTest.SendFailure (0 ms)
+[ RUN      ] DefaultChannelTest.SaveInvalidChannel
+[       OK ] DefaultChannelTest.SaveInvalidChannel (0 ms)
+[----------] 21 tests from DefaultChannelTest (74 ms total)
+
+[----------] 1 test from Misc
+[ RUN      ] Misc.OnionDomain
+[       OK ] Misc.OnionDomain (0 ms)
+[----------] 1 test from Misc (0 ms total)
+
+[----------] 6 tests from FileChannelTest
+[ RUN      ] FileChannelTest.GetAddrInfoHostsPositive
+[       OK ] FileChannelTest.GetAddrInfoHostsPositive (0 ms)
+[ RUN      ] FileChannelTest.GetAddrInfoHostsSpaces
+[       OK ] FileChannelTest.GetAddrInfoHostsSpaces (0 ms)
+[ RUN      ] FileChannelTest.GetAddrInfoHostsByALias
+[       OK ] FileChannelTest.GetAddrInfoHostsByALias (0 ms)
+[ RUN      ] FileChannelTest.GetAddrInfoHostsIPV6
+[       OK ] FileChannelTest.GetAddrInfoHostsIPV6 (0 ms)
+[ RUN      ] FileChannelTest.GetAddrInfoInvalidService
+[       OK ] FileChannelTest.GetAddrInfoInvalidService (0 ms)
+[ RUN      ] FileChannelTest.GetAddrInfoAllocFail
+[       OK ] FileChannelTest.GetAddrInfoAllocFail (0 ms)
+[----------] 6 tests from FileChannelTest (2 ms total)
+
+[----------] 3 tests from DNSProto
+[ RUN      ] DNSProto.EncodeQuestions
+[       OK ] DNSProto.EncodeQuestions (0 ms)
+[ RUN      ] DNSProto.EncodeSingleNameAnswers
+[       OK ] DNSProto.EncodeSingleNameAnswers (0 ms)
+[ RUN      ] DNSProto.EncodeAddressAnswers
+[       OK ] DNSProto.EncodeAddressAnswers (0 ms)
+[----------] 3 tests from DNSProto (0 ms total)
+
+[----------] 2 tests from AddressFamilies/NoDNS0x20MockTest
+[ RUN      ] AddressFamilies/NoDNS0x20MockTest.Basic/ipv4
+[       OK ] AddressFamilies/NoDNS0x20MockTest.Basic/ipv4 (0 ms)
+[ RUN      ] AddressFamilies/NoDNS0x20MockTest.Basic/ipv6
+[       OK ] AddressFamilies/NoDNS0x20MockTest.Basic/ipv6 (0 ms)
+[----------] 2 tests from AddressFamilies/NoDNS0x20MockTest (0 ms total)
+
+[----------] 36 tests from AddressFamilies/MockUDPChannelTest
+[ RUN      ] AddressFamilies/MockUDPChannelTest.DNS0x20BadReply/ipv4
+[       OK ] AddressFamilies/MockUDPChannelTest.DNS0x20BadReply/ipv4 (1410 ms)
+[ RUN      ] AddressFamilies/MockUDPChannelTest.DNS0x20BadReply/ipv6
+[       OK ] AddressFamilies/MockUDPChannelTest.DNS0x20BadReply/ipv6 (1548 ms)
+[ RUN      ] AddressFamilies/MockUDPChannelTest.GetHostByNameParallelLookups/ipv4
+[       OK ] AddressFamilies/MockUDPChannelTest.GetHostByNameParallelLookups/ipv4 (3 ms)
+[ RUN      ] AddressFamilies/MockUDPChannelTest.GetHostByNameParallelLookups/ipv6
+[       OK ] AddressFamilies/MockUDPChannelTest.GetHostByNameParallelLookups/ipv6 (2 ms)
+[ RUN      ] AddressFamilies/MockUDPChannelTest.TruncationRetry/ipv4
+[       OK ] AddressFamilies/MockUDPChannelTest.TruncationRetry/ipv4 (2 ms)
+[ RUN      ] AddressFamilies/MockUDPChannelTest.TruncationRetry/ipv6
+[       OK ] AddressFamilies/MockUDPChannelTest.TruncationRetry/ipv6 (2 ms)
+[ RUN      ] AddressFamilies/MockUDPChannelTest.UTF8BadName/ipv4
+[       OK ] AddressFamilies/MockUDPChannelTest.UTF8BadName/ipv4 (1 ms)
+[ RUN      ] AddressFamilies/MockUDPChannelTest.UTF8BadName/ipv6
+[       OK ] AddressFamilies/MockUDPChannelTest.UTF8BadName/ipv6 (0 ms)
+[ RUN      ] AddressFamilies/MockUDPChannelTest.RetryWithoutEDNSNonCompliant/ipv4
+[       OK ] AddressFamilies/MockUDPChannelTest.RetryWithoutEDNSNonCompliant/ipv4 (1 ms)
+[ RUN      ] AddressFamilies/MockUDPChannelTest.RetryWithoutEDNSNonCompliant/ipv6
+[       OK ] AddressFamilies/MockUDPChannelTest.RetryWithoutEDNSNonCompliant/ipv6 (1 ms)
+[ RUN      ] AddressFamilies/MockUDPChannelTest.SearchDomainsWithResentReply/ipv4
+[       OK ] AddressFamilies/MockUDPChannelTest.SearchDomainsWithResentReply/ipv4 (251 ms)
+[ RUN      ] AddressFamilies/MockUDPChannelTest.SearchDomainsWithResentReply/ipv6
+[       OK ] AddressFamilies/MockUDPChannelTest.SearchDomainsWithResentReply/ipv6 (251 ms)
+[ RUN      ] AddressFamilies/MockUDPChannelTest.SearchDomainsAllocFail/ipv4
+[       OK ] AddressFamilies/MockUDPChannelTest.SearchDomainsAllocFail/ipv4 (18 ms)
+[ RUN      ] AddressFamilies/MockUDPChannelTest.SearchDomainsAllocFail/ipv6
+[       OK ] AddressFamilies/MockUDPChannelTest.SearchDomainsAllocFail/ipv6 (13 ms)
+[ RUN      ] AddressFamilies/MockUDPChannelTest.Resend/ipv4
+[       OK ] AddressFamilies/MockUDPChannelTest.Resend/ipv4 (690 ms)
+[ RUN      ] AddressFamilies/MockUDPChannelTest.Resend/ipv6
+[       OK ] AddressFamilies/MockUDPChannelTest.Resend/ipv6 (717 ms)
+[ RUN      ] AddressFamilies/MockUDPChannelTest.CancelLater/ipv4
+[       OK ] AddressFamilies/MockUDPChannelTest.CancelLater/ipv4 (252 ms)
+[ RUN      ] AddressFamilies/MockUDPChannelTest.CancelLater/ipv6
+[       OK ] AddressFamilies/MockUDPChannelTest.CancelLater/ipv6 (251 ms)
+[ RUN      ] AddressFamilies/MockUDPChannelTest.TriggerResendThenConnFailEDNS/ipv4
+[       OK ] AddressFamilies/MockUDPChannelTest.TriggerResendThenConnFailEDNS/ipv4 (0 ms)
+[ RUN      ] AddressFamilies/MockUDPChannelTest.TriggerResendThenConnFailEDNS/ipv6
+[       OK ] AddressFamilies/MockUDPChannelTest.TriggerResendThenConnFailEDNS/ipv6 (0 ms)
+[ RUN      ] AddressFamilies/MockUDPChannelTest.CancelInCallbackNoDoubleFree/ipv4
+[       OK ] AddressFamilies/MockUDPChannelTest.CancelInCallbackNoDoubleFree/ipv4 (0 ms)
+[ RUN      ] AddressFamilies/MockUDPChannelTest.CancelInCallbackNoDoubleFree/ipv6
+[       OK ] AddressFamilies/MockUDPChannelTest.CancelInCallbackNoDoubleFree/ipv6 (0 ms)
+[ RUN      ] AddressFamilies/MockUDPChannelTest.GetSock/ipv4
+[       OK ] AddressFamilies/MockUDPChannelTest.GetSock/ipv4 (0 ms)
+[ RUN      ] AddressFamilies/MockUDPChannelTest.GetSock/ipv6
+[       OK ] AddressFamilies/MockUDPChannelTest.GetSock/ipv6 (0 ms)
+[ RUN      ] AddressFamilies/MockUDPChannelTest.DNSCookieSingle/ipv4
+[       OK ] AddressFamilies/MockUDPChannelTest.DNSCookieSingle/ipv4 (0 ms)
+[ RUN      ] AddressFamilies/MockUDPChannelTest.DNSCookieSingle/ipv6
+[       OK ] AddressFamilies/MockUDPChannelTest.DNSCookieSingle/ipv6 (0 ms)
+[ RUN      ] AddressFamilies/MockUDPChannelTest.DNSCookieMissingAfterGood/ipv4
+[       OK ] AddressFamilies/MockUDPChannelTest.DNSCookieMissingAfterGood/ipv4 (252 ms)
+[ RUN      ] AddressFamilies/MockUDPChannelTest.DNSCookieMissingAfterGood/ipv6
+[       OK ] AddressFamilies/MockUDPChannelTest.DNSCookieMissingAfterGood/ipv6 (253 ms)
+[ RUN      ] AddressFamilies/MockUDPChannelTest.DNSCookieBadLen/ipv4
+[       OK ] AddressFamilies/MockUDPChannelTest.DNSCookieBadLen/ipv4 (251 ms)
+[ RUN      ] AddressFamilies/MockUDPChannelTest.DNSCookieBadLen/ipv6
+[       OK ] AddressFamilies/MockUDPChannelTest.DNSCookieBadLen/ipv6 (252 ms)
+[ RUN      ] AddressFamilies/MockUDPChannelTest.DNSCookieServerRotate/ipv4
+[       OK ] AddressFamilies/MockUDPChannelTest.DNSCookieServerRotate/ipv4 (3 ms)
+[ RUN      ] AddressFamilies/MockUDPChannelTest.DNSCookieServerRotate/ipv6
+[       OK ] AddressFamilies/MockUDPChannelTest.DNSCookieServerRotate/ipv6 (3 ms)
+[ RUN      ] AddressFamilies/MockUDPChannelTest.DNSCookieSpoof/ipv4
+[       OK ] AddressFamilies/MockUDPChannelTest.DNSCookieSpoof/ipv4 (251 ms)
+[ RUN      ] AddressFamilies/MockUDPChannelTest.DNSCookieSpoof/ipv6
+[       OK ] AddressFamilies/MockUDPChannelTest.DNSCookieSpoof/ipv6 (252 ms)
+[ RUN      ] AddressFamilies/MockUDPChannelTest.DNSCookieTCPUpgrade/ipv4
+[       OK ] AddressFamilies/MockUDPChannelTest.DNSCookieTCPUpgrade/ipv4 (3 ms)
+[ RUN      ] AddressFamilies/MockUDPChannelTest.DNSCookieTCPUpgrade/ipv6
+[       OK ] AddressFamilies/MockUDPChannelTest.DNSCookieTCPUpgrade/ipv6 (3 ms)
+[----------] 36 tests from AddressFamilies/MockUDPChannelTest (6960 ms total)
+
+[----------] 152 tests from AddressFamilies/MockChannelTest
+[ RUN      ] AddressFamilies/MockChannelTest.SockCallback/ipv4_DefaultUDP
+[       OK ] AddressFamilies/MockChannelTest.SockCallback/ipv4_DefaultUDP (1 ms)
+[ RUN      ] AddressFamilies/MockChannelTest.SockCallback/ipv4_ForceTCP
+[       OK ] AddressFamilies/MockChannelTest.SockCallback/ipv4_ForceTCP (1 ms)
+[ RUN      ] AddressFamilies/MockChannelTest.SockCallback/ipv6_DefaultUDP
+[       OK ] AddressFamilies/MockChannelTest.SockCallback/ipv6_DefaultUDP (1 ms)
+[ RUN      ] AddressFamilies/MockChannelTest.SockCallback/ipv6_ForceTCP
+[       OK ] AddressFamilies/MockChannelTest.SockCallback/ipv6_ForceTCP (1 ms)
+[ RUN      ] AddressFamilies/MockChannelTest.SockFailCallback/ipv4_DefaultUDP
+[       OK ] AddressFamilies/MockChannelTest.SockFailCallback/ipv4_DefaultUDP (0 ms)
+[ RUN      ] AddressFamilies/MockChannelTest.SockFailCallback/ipv4_ForceTCP
+[       OK ] AddressFamilies/MockChannelTest.SockFailCallback/ipv4_ForceTCP (0 ms)
+[ RUN      ] AddressFamilies/MockChannelTest.SockFailCallback/ipv6_DefaultUDP
+[       OK ] AddressFamilies/MockChannelTest.SockFailCallback/ipv6_DefaultUDP (0 ms)
+[ RUN      ] AddressFamilies/MockChannelTest.SockFailCallback/ipv6_ForceTCP
+[       OK ] AddressFamilies/MockChannelTest.SockFailCallback/ipv6_ForceTCP (0 ms)
+[ RUN      ] AddressFamilies/MockChannelTest.SockConfigureCallback/ipv4_DefaultUDP
+[       OK ] AddressFamilies/MockChannelTest.SockConfigureCallback/ipv4_DefaultUDP (0 ms)
+[ RUN      ] AddressFamilies/MockChannelTest.SockConfigureCallback/ipv4_ForceTCP
+[       OK ] AddressFamilies/MockChannelTest.SockConfigureCallback/ipv4_ForceTCP (0 ms)
+[ RUN      ] AddressFamilies/MockChannelTest.SockConfigureCallback/ipv6_DefaultUDP
+[       OK ] AddressFamilies/MockChannelTest.SockConfigureCallback/ipv6_DefaultUDP (0 ms)
+[ RUN      ] AddressFamilies/MockChannelTest.SockConfigureCallback/ipv6_ForceTCP
+[       OK ] AddressFamilies/MockChannelTest.SockConfigureCallback/ipv6_ForceTCP (0 ms)
+[ RUN      ] AddressFamilies/MockChannelTest.SockConfigureFailCallback/ipv4_DefaultUDP
+[       OK ] AddressFamilies/MockChannelTest.SockConfigureFailCallback/ipv4_DefaultUDP (0 ms)
+[ RUN      ] AddressFamilies/MockChannelTest.SockConfigureFailCallback/ipv4_ForceTCP
+[       OK ] AddressFamilies/MockChannelTest.SockConfigureFailCallback/ipv4_ForceTCP (0 ms)
+[ RUN      ] AddressFamilies/MockChannelTest.SockConfigureFailCallback/ipv6_DefaultUDP
+[       OK ] AddressFamilies/MockChannelTest.SockConfigureFailCallback/ipv6_DefaultUDP (0 ms)
+[ RUN      ] AddressFamilies/MockChannelTest.SockConfigureFailCallback/ipv6_ForceTCP
+[       OK ] AddressFamilies/MockChannelTest.SockConfigureFailCallback/ipv6_ForceTCP (0 ms)
+[ RUN      ] AddressFamilies/MockChannelTest.ServStateCallbackSuccess/ipv4_DefaultUDP
+[       OK ] AddressFamilies/MockChannelTest.ServStateCallbackSuccess/ipv4_DefaultUDP (0 ms)
+[ RUN      ] AddressFamilies/MockChannelTest.ServStateCallbackSuccess/ipv4_ForceTCP
+[       OK ] AddressFamilies/MockChannelTest.ServStateCallbackSuccess/ipv4_ForceTCP (0 ms)
+[ RUN      ] AddressFamilies/MockChannelTest.ServStateCallbackSuccess/ipv6_DefaultUDP
+[       OK ] AddressFamilies/MockChannelTest.ServStateCallbackSuccess/ipv6_DefaultUDP (0 ms)
+[ RUN      ] AddressFamilies/MockChannelTest.ServStateCallbackSuccess/ipv6_ForceTCP
+[       OK ] AddressFamilies/MockChannelTest.ServStateCallbackSuccess/ipv6_ForceTCP (0 ms)
+[ RUN      ] AddressFamilies/MockChannelTest.ServStateCallbackFailure/ipv4_DefaultUDP
+[       OK ] AddressFamilies/MockChannelTest.ServStateCallbackFailure/ipv4_DefaultUDP (0 ms)
+[ RUN      ] AddressFamilies/MockChannelTest.ServStateCallbackFailure/ipv4_ForceTCP
+[       OK ] AddressFamilies/MockChannelTest.ServStateCallbackFailure/ipv4_ForceTCP (0 ms)
+[ RUN      ] AddressFamilies/MockChannelTest.ServStateCallbackFailure/ipv6_DefaultUDP
+[       OK ] AddressFamilies/MockChannelTest.ServStateCallbackFailure/ipv6_DefaultUDP (0 ms)
+[ RUN      ] AddressFamilies/MockChannelTest.ServStateCallbackFailure/ipv6_ForceTCP
+[       OK ] AddressFamilies/MockChannelTest.ServStateCallbackFailure/ipv6_ForceTCP (0 ms)
+[ RUN      ] AddressFamilies/MockChannelTest.ServStateCallbackRecover/ipv4_DefaultUDP
+[       OK ] AddressFamilies/MockChannelTest.ServStateCallbackRecover/ipv4_DefaultUDP (252 ms)
+[ RUN      ] AddressFamilies/MockChannelTest.ServStateCallbackRecover/ipv4_ForceTCP
+[       OK ] AddressFamilies/MockChannelTest.ServStateCallbackRecover/ipv4_ForceTCP (251 ms)
+[ RUN      ] AddressFamilies/MockChannelTest.ServStateCallbackRecover/ipv6_DefaultUDP
+[       OK ] AddressFamilies/MockChannelTest.ServStateCallbackRecover/ipv6_DefaultUDP (252 ms)
+[ RUN      ] AddressFamilies/MockChannelTest.ServStateCallbackRecover/ipv6_ForceTCP
+[       OK ] AddressFamilies/MockChannelTest.ServStateCallbackRecover/ipv6_ForceTCP (252 ms)
+[ RUN      ] AddressFamilies/MockChannelTest.ReInit/ipv4_DefaultUDP
+[       OK ] AddressFamilies/MockChannelTest.ReInit/ipv4_DefaultUDP (4 ms)
+[ RUN      ] AddressFamilies/MockChannelTest.ReInit/ipv4_ForceTCP
+[       OK ] AddressFamilies/MockChannelTest.ReInit/ipv4_ForceTCP (3 ms)
+[ RUN      ] AddressFamilies/MockChannelTest.ReInit/ipv6_DefaultUDP
+[       OK ] AddressFamilies/MockChannelTest.ReInit/ipv6_DefaultUDP (3 ms)
+[ RUN      ] AddressFamilies/MockChannelTest.ReInit/ipv6_ForceTCP
+[       OK ] AddressFamilies/MockChannelTest.ReInit/ipv6_ForceTCP (3 ms)
+[ RUN      ] AddressFamilies/MockChannelTest.SearchDomains/ipv4_DefaultUDP
+[       OK ] AddressFamilies/MockChannelTest.SearchDomains/ipv4_DefaultUDP (3 ms)
+[ RUN      ] AddressFamilies/MockChannelTest.SearchDomains/ipv4_ForceTCP
+[       OK ] AddressFamilies/MockChannelTest.SearchDomains/ipv4_ForceTCP (2 ms)
+[ RUN      ] AddressFamilies/MockChannelTest.SearchDomains/ipv6_DefaultUDP
+[       OK ] AddressFamilies/MockChannelTest.SearchDomains/ipv6_DefaultUDP (2 ms)
+[ RUN      ] AddressFamilies/MockChannelTest.SearchDomains/ipv6_ForceTCP
+[       OK ] AddressFamilies/MockChannelTest.SearchDomains/ipv6_ForceTCP (3 ms)
+[ RUN      ] AddressFamilies/MockChannelTest.SearchDomainsBare/ipv4_DefaultUDP
+[       OK ] AddressFamilies/MockChannelTest.SearchDomainsBare/ipv4_DefaultUDP (2 ms)
+[ RUN      ] AddressFamilies/MockChannelTest.SearchDomainsBare/ipv4_ForceTCP
+[       OK ] AddressFamilies/MockChannelTest.SearchDomainsBare/ipv4_ForceTCP (2 ms)
+[ RUN      ] AddressFamilies/MockChannelTest.SearchDomainsBare/ipv6_DefaultUDP
+[       OK ] AddressFamilies/MockChannelTest.SearchDomainsBare/ipv6_DefaultUDP (1 ms)
+[ RUN      ] AddressFamilies/MockChannelTest.SearchDomainsBare/ipv6_ForceTCP
+[       OK ] AddressFamilies/MockChannelTest.SearchDomainsBare/ipv6_ForceTCP (2 ms)
+[ RUN      ] AddressFamilies/MockChannelTest.SearchNoDataThenSuccess/ipv4_DefaultUDP
+[       OK ] AddressFamilies/MockChannelTest.SearchNoDataThenSuccess/ipv4_DefaultUDP (1 ms)
+[ RUN      ] AddressFamilies/MockChannelTest.SearchNoDataThenSuccess/ipv4_ForceTCP
+[       OK ] AddressFamilies/MockChannelTest.SearchNoDataThenSuccess/ipv4_ForceTCP (1 ms)
+[ RUN      ] AddressFamilies/MockChannelTest.SearchNoDataThenSuccess/ipv6_DefaultUDP
+[       OK ] AddressFamilies/MockChannelTest.SearchNoDataThenSuccess/ipv6_DefaultUDP (1 ms)
+[ RUN      ] AddressFamilies/MockChannelTest.SearchNoDataThenSuccess/ipv6_ForceTCP
+[       OK ] AddressFamilies/MockChannelTest.SearchNoDataThenSuccess/ipv6_ForceTCP (1 ms)
+[ RUN      ] AddressFamilies/MockChannelTest.SearchNoDataThenNoDataBare/ipv4_DefaultUDP
+[       OK ] AddressFamilies/MockChannelTest.SearchNoDataThenNoDataBare/ipv4_DefaultUDP (1 ms)
+[ RUN      ] AddressFamilies/MockChannelTest.SearchNoDataThenNoDataBare/ipv4_ForceTCP
+[       OK ] AddressFamilies/MockChannelTest.SearchNoDataThenNoDataBare/ipv4_ForceTCP (1 ms)
+[ RUN      ] AddressFamilies/MockChannelTest.SearchNoDataThenNoDataBare/ipv6_DefaultUDP
+[       OK ] AddressFamilies/MockChannelTest.SearchNoDataThenNoDataBare/ipv6_DefaultUDP (1 ms)
+[ RUN      ] AddressFamilies/MockChannelTest.SearchNoDataThenNoDataBare/ipv6_ForceTCP
+[       OK ] AddressFamilies/MockChannelTest.SearchNoDataThenNoDataBare/ipv6_ForceTCP (1 ms)
+[ RUN      ] AddressFamilies/MockChannelTest.SearchNoDataThenFail/ipv4_DefaultUDP
+[       OK ] AddressFamilies/MockChannelTest.SearchNoDataThenFail/ipv4_DefaultUDP (1 ms)
+[ RUN      ] AddressFamilies/MockChannelTest.SearchNoDataThenFail/ipv4_ForceTCP
+[       OK ] AddressFamilies/MockChannelTest.SearchNoDataThenFail/ipv4_ForceTCP (0 ms)
+[ RUN      ] AddressFamilies/MockChannelTest.SearchNoDataThenFail/ipv6_DefaultUDP
+[       OK ] AddressFamilies/MockChannelTest.SearchNoDataThenFail/ipv6_DefaultUDP (0 ms)
+[ RUN      ] AddressFamilies/MockChannelTest.SearchNoDataThenFail/ipv6_ForceTCP
+[       OK ] AddressFamilies/MockChannelTest.SearchNoDataThenFail/ipv6_ForceTCP (0 ms)
+[ RUN      ] AddressFamilies/MockChannelTest.SearchAllocFailure/ipv4_DefaultUDP
+[       OK ] AddressFamilies/MockChannelTest.SearchAllocFailure/ipv4_DefaultUDP (0 ms)
+[ RUN      ] AddressFamilies/MockChannelTest.SearchAllocFailure/ipv4_ForceTCP
+[       OK ] AddressFamilies/MockChannelTest.SearchAllocFailure/ipv4_ForceTCP (0 ms)
+[ RUN      ] AddressFamilies/MockChannelTest.SearchAllocFailure/ipv6_DefaultUDP
+[       OK ] AddressFamilies/MockChannelTest.SearchAllocFailure/ipv6_DefaultUDP (0 ms)
+[ RUN      ] AddressFamilies/MockChannelTest.SearchAllocFailure/ipv6_ForceTCP
+[       OK ] AddressFamilies/MockChannelTest.SearchAllocFailure/ipv6_ForceTCP (0 ms)
+[ RUN      ] AddressFamilies/MockChannelTest.SearchHighNdots/ipv4_DefaultUDP
+[       OK ] AddressFamilies/MockChannelTest.SearchHighNdots/ipv4_DefaultUDP (0 ms)
+[ RUN      ] AddressFamilies/MockChannelTest.SearchHighNdots/ipv4_ForceTCP
+[       OK ] AddressFamilies/MockChannelTest.SearchHighNdots/ipv4_ForceTCP (0 ms)
+[ RUN      ] AddressFamilies/MockChannelTest.SearchHighNdots/ipv6_DefaultUDP
+[       OK ] AddressFamilies/MockChannelTest.SearchHighNdots/ipv6_DefaultUDP (0 ms)
+[ RUN      ] AddressFamilies/MockChannelTest.SearchHighNdots/ipv6_ForceTCP
+[       OK ] AddressFamilies/MockChannelTest.SearchHighNdots/ipv6_ForceTCP (0 ms)
+[ RUN      ] AddressFamilies/MockChannelTest.V4WorksV6Timeout/ipv4_DefaultUDP
+[       OK ] AddressFamilies/MockChannelTest.V4WorksV6Timeout/ipv4_DefaultUDP (250 ms)
+[ RUN      ] AddressFamilies/MockChannelTest.V4WorksV6Timeout/ipv4_ForceTCP
+[       OK ] AddressFamilies/MockChannelTest.V4WorksV6Timeout/ipv4_ForceTCP (251 ms)
+[ RUN      ] AddressFamilies/MockChannelTest.V4WorksV6Timeout/ipv6_DefaultUDP
+[       OK ] AddressFamilies/MockChannelTest.V4WorksV6Timeout/ipv6_DefaultUDP (253 ms)
+[ RUN      ] AddressFamilies/MockChannelTest.V4WorksV6Timeout/ipv6_ForceTCP
+[       OK ] AddressFamilies/MockChannelTest.V4WorksV6Timeout/ipv6_ForceTCP (252 ms)
+[ RUN      ] AddressFamilies/MockChannelTest.PartialQueryCancel/ipv4_DefaultUDP
+select() failed, errno 9
+[       OK ] AddressFamilies/MockChannelTest.PartialQueryCancel/ipv4_DefaultUDP (100 ms)
+[ RUN      ] AddressFamilies/MockChannelTest.PartialQueryCancel/ipv4_ForceTCP
+select() failed, errno 9
+[       OK ] AddressFamilies/MockChannelTest.PartialQueryCancel/ipv4_ForceTCP (99 ms)
+[ RUN      ] AddressFamilies/MockChannelTest.PartialQueryCancel/ipv6_DefaultUDP
+select() failed, errno 9
+[       OK ] AddressFamilies/MockChannelTest.PartialQueryCancel/ipv6_DefaultUDP (99 ms)
+[ RUN      ] AddressFamilies/MockChannelTest.PartialQueryCancel/ipv6_ForceTCP
+select() failed, errno 9
+[       OK ] AddressFamilies/MockChannelTest.PartialQueryCancel/ipv6_ForceTCP (99 ms)
+[ RUN      ] AddressFamilies/MockChannelTest.UnspecifiedFamilyV6/ipv4_DefaultUDP
+[       OK ] AddressFamilies/MockChannelTest.UnspecifiedFamilyV6/ipv4_DefaultUDP (0 ms)
+[ RUN      ] AddressFamilies/MockChannelTest.UnspecifiedFamilyV6/ipv4_ForceTCP
+[       OK ] AddressFamilies/MockChannelTest.UnspecifiedFamilyV6/ipv4_ForceTCP (0 ms)
+[ RUN      ] AddressFamilies/MockChannelTest.UnspecifiedFamilyV6/ipv6_DefaultUDP
+[       OK ] AddressFamilies/MockChannelTest.UnspecifiedFamilyV6/ipv6_DefaultUDP (0 ms)
+[ RUN      ] AddressFamilies/MockChannelTest.UnspecifiedFamilyV6/ipv6_ForceTCP
+[       OK ] AddressFamilies/MockChannelTest.UnspecifiedFamilyV6/ipv6_ForceTCP (0 ms)
+[ RUN      ] AddressFamilies/MockChannelTest.UnspecifiedFamilyV4/ipv4_DefaultUDP
+[       OK ] AddressFamilies/MockChannelTest.UnspecifiedFamilyV4/ipv4_DefaultUDP (0 ms)
+[ RUN      ] AddressFamilies/MockChannelTest.UnspecifiedFamilyV4/ipv4_ForceTCP
+[       OK ] AddressFamilies/MockChannelTest.UnspecifiedFamilyV4/ipv4_ForceTCP (0 ms)
+[ RUN      ] AddressFamilies/MockChannelTest.UnspecifiedFamilyV4/ipv6_DefaultUDP
+[       OK ] AddressFamilies/MockChannelTest.UnspecifiedFamilyV4/ipv6_DefaultUDP (0 ms)
+[ RUN      ] AddressFamilies/MockChannelTest.UnspecifiedFamilyV4/ipv6_ForceTCP
+[       OK ] AddressFamilies/MockChannelTest.UnspecifiedFamilyV4/ipv6_ForceTCP (0 ms)
+[ RUN      ] AddressFamilies/MockChannelTest.UnspecifiedFamilyNoData/ipv4_DefaultUDP
+[       OK ] AddressFamilies/MockChannelTest.UnspecifiedFamilyNoData/ipv4_DefaultUDP (0 ms)
+[ RUN      ] AddressFamilies/MockChannelTest.UnspecifiedFamilyNoData/ipv4_ForceTCP
+[       OK ] AddressFamilies/MockChannelTest.UnspecifiedFamilyNoData/ipv4_ForceTCP (0 ms)
+[ RUN      ] AddressFamilies/MockChannelTest.UnspecifiedFamilyNoData/ipv6_DefaultUDP
+[       OK ] AddressFamilies/MockChannelTest.UnspecifiedFamilyNoData/ipv6_DefaultUDP (0 ms)
+[ RUN      ] AddressFamilies/MockChannelTest.UnspecifiedFamilyNoData/ipv6_ForceTCP
+[       OK ] AddressFamilies/MockChannelTest.UnspecifiedFamilyNoData/ipv6_ForceTCP (0 ms)
+[ RUN      ] AddressFamilies/MockChannelTest.UnspecifiedFamilyCname6A4/ipv4_DefaultUDP
+[       OK ] AddressFamilies/MockChannelTest.UnspecifiedFamilyCname6A4/ipv4_DefaultUDP (0 ms)
+[ RUN      ] AddressFamilies/MockChannelTest.UnspecifiedFamilyCname6A4/ipv4_ForceTCP
+[       OK ] AddressFamilies/MockChannelTest.UnspecifiedFamilyCname6A4/ipv4_ForceTCP (0 ms)
+[ RUN      ] AddressFamilies/MockChannelTest.UnspecifiedFamilyCname6A4/ipv6_DefaultUDP
+[       OK ] AddressFamilies/MockChannelTest.UnspecifiedFamilyCname6A4/ipv6_DefaultUDP (0 ms)
+[ RUN      ] AddressFamilies/MockChannelTest.UnspecifiedFamilyCname6A4/ipv6_ForceTCP
+[       OK ] AddressFamilies/MockChannelTest.UnspecifiedFamilyCname6A4/ipv6_ForceTCP (0 ms)
+[ RUN      ] AddressFamilies/MockChannelTest.ExplicitIP/ipv4_DefaultUDP
+[       OK ] AddressFamilies/MockChannelTest.ExplicitIP/ipv4_DefaultUDP (0 ms)
+[ RUN      ] AddressFamilies/MockChannelTest.ExplicitIP/ipv4_ForceTCP
+[       OK ] AddressFamilies/MockChannelTest.ExplicitIP/ipv4_ForceTCP (0 ms)
+[ RUN      ] AddressFamilies/MockChannelTest.ExplicitIP/ipv6_DefaultUDP
+[       OK ] AddressFamilies/MockChannelTest.ExplicitIP/ipv6_DefaultUDP (0 ms)
+[ RUN      ] AddressFamilies/MockChannelTest.ExplicitIP/ipv6_ForceTCP
+[       OK ] AddressFamilies/MockChannelTest.ExplicitIP/ipv6_ForceTCP (0 ms)
+[ RUN      ] AddressFamilies/MockChannelTest.ExplicitIPAllocFail/ipv4_DefaultUDP
+[       OK ] AddressFamilies/MockChannelTest.ExplicitIPAllocFail/ipv4_DefaultUDP (0 ms)
+[ RUN      ] AddressFamilies/MockChannelTest.ExplicitIPAllocFail/ipv4_ForceTCP
+[       OK ] AddressFamilies/MockChannelTest.ExplicitIPAllocFail/ipv4_ForceTCP (0 ms)
+[ RUN      ] AddressFamilies/MockChannelTest.ExplicitIPAllocFail/ipv6_DefaultUDP
+[       OK ] AddressFamilies/MockChannelTest.ExplicitIPAllocFail/ipv6_DefaultUDP (0 ms)
+[ RUN      ] AddressFamilies/MockChannelTest.ExplicitIPAllocFail/ipv6_ForceTCP
+[       OK ] AddressFamilies/MockChannelTest.ExplicitIPAllocFail/ipv6_ForceTCP (0 ms)
+[ RUN      ] AddressFamilies/MockChannelTest.SortListV4/ipv4_DefaultUDP
+[       OK ] AddressFamilies/MockChannelTest.SortListV4/ipv4_DefaultUDP (0 ms)
+[ RUN      ] AddressFamilies/MockChannelTest.SortListV4/ipv4_ForceTCP
+[       OK ] AddressFamilies/MockChannelTest.SortListV4/ipv4_ForceTCP (0 ms)
+[ RUN      ] AddressFamilies/MockChannelTest.SortListV4/ipv6_DefaultUDP
+[       OK ] AddressFamilies/MockChannelTest.SortListV4/ipv6_DefaultUDP (0 ms)
+[ RUN      ] AddressFamilies/MockChannelTest.SortListV4/ipv6_ForceTCP
+[       OK ] AddressFamilies/MockChannelTest.SortListV4/ipv6_ForceTCP (0 ms)
+[ RUN      ] AddressFamilies/MockChannelTest.SortListV6/ipv4_DefaultUDP
+[       OK ] AddressFamilies/MockChannelTest.SortListV6/ipv4_DefaultUDP (0 ms)
+[ RUN      ] AddressFamilies/MockChannelTest.SortListV6/ipv4_ForceTCP
+[       OK ] AddressFamilies/MockChannelTest.SortListV6/ipv4_ForceTCP (0 ms)
+[ RUN      ] AddressFamilies/MockChannelTest.SortListV6/ipv6_DefaultUDP
+[       OK ] AddressFamilies/MockChannelTest.SortListV6/ipv6_DefaultUDP (0 ms)
+[ RUN      ] AddressFamilies/MockChannelTest.SortListV6/ipv6_ForceTCP
+[       OK ] AddressFamilies/MockChannelTest.SortListV6/ipv6_ForceTCP (0 ms)
+[ RUN      ] AddressFamilies/MockChannelTest.CancelImmediate/ipv4_DefaultUDP
+[       OK ] AddressFamilies/MockChannelTest.CancelImmediate/ipv4_DefaultUDP (0 ms)
+[ RUN      ] AddressFamilies/MockChannelTest.CancelImmediate/ipv4_ForceTCP
+[       OK ] AddressFamilies/MockChannelTest.CancelImmediate/ipv4_ForceTCP (0 ms)
+[ RUN      ] AddressFamilies/MockChannelTest.CancelImmediate/ipv6_DefaultUDP
+[       OK ] AddressFamilies/MockChannelTest.CancelImmediate/ipv6_DefaultUDP (0 ms)
+[ RUN      ] AddressFamilies/MockChannelTest.CancelImmediate/ipv6_ForceTCP
+[       OK ] AddressFamilies/MockChannelTest.CancelImmediate/ipv6_ForceTCP (0 ms)
+[ RUN      ] AddressFamilies/MockChannelTest.CancelImmediateGetHostByAddr/ipv4_DefaultUDP
+[       OK ] AddressFamilies/MockChannelTest.CancelImmediateGetHostByAddr/ipv4_DefaultUDP (0 ms)
+[ RUN      ] AddressFamilies/MockChannelTest.CancelImmediateGetHostByAddr/ipv4_ForceTCP
+[       OK ] AddressFamilies/MockChannelTest.CancelImmediateGetHostByAddr/ipv4_ForceTCP (0 ms)
+[ RUN      ] AddressFamilies/MockChannelTest.CancelImmediateGetHostByAddr/ipv6_DefaultUDP
+[       OK ] AddressFamilies/MockChannelTest.CancelImmediateGetHostByAddr/ipv6_DefaultUDP (0 ms)
+[ RUN      ] AddressFamilies/MockChannelTest.CancelImmediateGetHostByAddr/ipv6_ForceTCP
+[       OK ] AddressFamilies/MockChannelTest.CancelImmediateGetHostByAddr/ipv6_ForceTCP (0 ms)
+[ RUN      ] AddressFamilies/MockChannelTest.DisconnectFirstAttempt/ipv4_DefaultUDP
+[       OK ] AddressFamilies/MockChannelTest.DisconnectFirstAttempt/ipv4_DefaultUDP (251 ms)
+[ RUN      ] AddressFamilies/MockChannelTest.DisconnectFirstAttempt/ipv4_ForceTCP
+[       OK ] AddressFamilies/MockChannelTest.DisconnectFirstAttempt/ipv4_ForceTCP (2 ms)
+[ RUN      ] AddressFamilies/MockChannelTest.DisconnectFirstAttempt/ipv6_DefaultUDP
+[       OK ] AddressFamilies/MockChannelTest.DisconnectFirstAttempt/ipv6_DefaultUDP (252 ms)
+[ RUN      ] AddressFamilies/MockChannelTest.DisconnectFirstAttempt/ipv6_ForceTCP
+[       OK ] AddressFamilies/MockChannelTest.DisconnectFirstAttempt/ipv6_ForceTCP (1 ms)
+[ RUN      ] AddressFamilies/MockChannelTest.GetHostByNameDestroyAbsolute/ipv4_DefaultUDP
+[       OK ] AddressFamilies/MockChannelTest.GetHostByNameDestroyAbsolute/ipv4_DefaultUDP (0 ms)
+[ RUN      ] AddressFamilies/MockChannelTest.GetHostByNameDestroyAbsolute/ipv4_ForceTCP
+[       OK ] AddressFamilies/MockChannelTest.GetHostByNameDestroyAbsolute/ipv4_ForceTCP (0 ms)
+[ RUN      ] AddressFamilies/MockChannelTest.GetHostByNameDestroyAbsolute/ipv6_DefaultUDP
+[       OK ] AddressFamilies/MockChannelTest.GetHostByNameDestroyAbsolute/ipv6_DefaultUDP (0 ms)
+[ RUN      ] AddressFamilies/MockChannelTest.GetHostByNameDestroyAbsolute/ipv6_ForceTCP
+[       OK ] AddressFamilies/MockChannelTest.GetHostByNameDestroyAbsolute/ipv6_ForceTCP (0 ms)
+[ RUN      ] AddressFamilies/MockChannelTest.GetHostByNameDestroyRelative/ipv4_DefaultUDP
+[       OK ] AddressFamilies/MockChannelTest.GetHostByNameDestroyRelative/ipv4_DefaultUDP (0 ms)
+[ RUN      ] AddressFamilies/MockChannelTest.GetHostByNameDestroyRelative/ipv4_ForceTCP
+[       OK ] AddressFamilies/MockChannelTest.GetHostByNameDestroyRelative/ipv4_ForceTCP (0 ms)
+[ RUN      ] AddressFamilies/MockChannelTest.GetHostByNameDestroyRelative/ipv6_DefaultUDP
+[       OK ] AddressFamilies/MockChannelTest.GetHostByNameDestroyRelative/ipv6_DefaultUDP (0 ms)
+[ RUN      ] AddressFamilies/MockChannelTest.GetHostByNameDestroyRelative/ipv6_ForceTCP
+[       OK ] AddressFamilies/MockChannelTest.GetHostByNameDestroyRelative/ipv6_ForceTCP (0 ms)
+[ RUN      ] AddressFamilies/MockChannelTest.GetHostByNameCNAMENoData/ipv4_DefaultUDP
+[       OK ] AddressFamilies/MockChannelTest.GetHostByNameCNAMENoData/ipv4_DefaultUDP (0 ms)
+[ RUN      ] AddressFamilies/MockChannelTest.GetHostByNameCNAMENoData/ipv4_ForceTCP
+[       OK ] AddressFamilies/MockChannelTest.GetHostByNameCNAMENoData/ipv4_ForceTCP (1 ms)
+[ RUN      ] AddressFamilies/MockChannelTest.GetHostByNameCNAMENoData/ipv6_DefaultUDP
+[       OK ] AddressFamilies/MockChannelTest.GetHostByNameCNAMENoData/ipv6_DefaultUDP (1 ms)
+[ RUN      ] AddressFamilies/MockChannelTest.GetHostByNameCNAMENoData/ipv6_ForceTCP
+[       OK ] AddressFamilies/MockChannelTest.GetHostByNameCNAMENoData/ipv6_ForceTCP (1 ms)
+[ RUN      ] AddressFamilies/MockChannelTest.GetHostByAddrDestroy/ipv4_DefaultUDP
+[       OK ] AddressFamilies/MockChannelTest.GetHostByAddrDestroy/ipv4_DefaultUDP (0 ms)
+[ RUN      ] AddressFamilies/MockChannelTest.GetHostByAddrDestroy/ipv4_ForceTCP
+[       OK ] AddressFamilies/MockChannelTest.GetHostByAddrDestroy/ipv4_ForceTCP (0 ms)
+[ RUN      ] AddressFamilies/MockChannelTest.GetHostByAddrDestroy/ipv6_DefaultUDP
+[       OK ] AddressFamilies/MockChannelTest.GetHostByAddrDestroy/ipv6_DefaultUDP (0 ms)
+[ RUN      ] AddressFamilies/MockChannelTest.GetHostByAddrDestroy/ipv6_ForceTCP
+[       OK ] AddressFamilies/MockChannelTest.GetHostByAddrDestroy/ipv6_ForceTCP (0 ms)
+[ RUN      ] AddressFamilies/MockChannelTest.TriggerResendThenConnFailSERVFAIL/ipv4_DefaultUDP
+[       OK ] AddressFamilies/MockChannelTest.TriggerResendThenConnFailSERVFAIL/ipv4_DefaultUDP (0 ms)
+[ RUN      ] AddressFamilies/MockChannelTest.TriggerResendThenConnFailSERVFAIL/ipv4_ForceTCP
+[       OK ] AddressFamilies/MockChannelTest.TriggerResendThenConnFailSERVFAIL/ipv4_ForceTCP (1 ms)
+[ RUN      ] AddressFamilies/MockChannelTest.TriggerResendThenConnFailSERVFAIL/ipv6_DefaultUDP
+[       OK ] AddressFamilies/MockChannelTest.TriggerResendThenConnFailSERVFAIL/ipv6_DefaultUDP (1 ms)
+[ RUN      ] AddressFamilies/MockChannelTest.TriggerResendThenConnFailSERVFAIL/ipv6_ForceTCP
+[       OK ] AddressFamilies/MockChannelTest.TriggerResendThenConnFailSERVFAIL/ipv6_ForceTCP (0 ms)
+[ RUN      ] AddressFamilies/MockChannelTest.VerifySocketFunctionCallback/ipv4_DefaultUDP
+[       OK ] AddressFamilies/MockChannelTest.VerifySocketFunctionCallback/ipv4_DefaultUDP (1 ms)
+[ RUN      ] AddressFamilies/MockChannelTest.VerifySocketFunctionCallback/ipv4_ForceTCP
+[       OK ] AddressFamilies/MockChannelTest.VerifySocketFunctionCallback/ipv4_ForceTCP (1 ms)
+[ RUN      ] AddressFamilies/MockChannelTest.VerifySocketFunctionCallback/ipv6_DefaultUDP
+[       OK ] AddressFamilies/MockChannelTest.VerifySocketFunctionCallback/ipv6_DefaultUDP (1 ms)
+[ RUN      ] AddressFamilies/MockChannelTest.VerifySocketFunctionCallback/ipv6_ForceTCP
+[       OK ] AddressFamilies/MockChannelTest.VerifySocketFunctionCallback/ipv6_ForceTCP (1 ms)
+[ RUN      ] AddressFamilies/MockChannelTest.HostAlias/ipv4_DefaultUDP
+[       OK ] AddressFamilies/MockChannelTest.HostAlias/ipv4_DefaultUDP (0 ms)
+[ RUN      ] AddressFamilies/MockChannelTest.HostAlias/ipv4_ForceTCP
+[       OK ] AddressFamilies/MockChannelTest.HostAlias/ipv4_ForceTCP (0 ms)
+[ RUN      ] AddressFamilies/MockChannelTest.HostAlias/ipv6_DefaultUDP
+[       OK ] AddressFamilies/MockChannelTest.HostAlias/ipv6_DefaultUDP (0 ms)
+[ RUN      ] AddressFamilies/MockChannelTest.HostAlias/ipv6_ForceTCP
+[       OK ] AddressFamilies/MockChannelTest.HostAlias/ipv6_ForceTCP (0 ms)
+[ RUN      ] AddressFamilies/MockChannelTest.HostAliasMissing/ipv4_DefaultUDP
+[       OK ] AddressFamilies/MockChannelTest.HostAliasMissing/ipv4_DefaultUDP (0 ms)
+[ RUN      ] AddressFamilies/MockChannelTest.HostAliasMissing/ipv4_ForceTCP
+[       OK ] AddressFamilies/MockChannelTest.HostAliasMissing/ipv4_ForceTCP (0 ms)
+[ RUN      ] AddressFamilies/MockChannelTest.HostAliasMissing/ipv6_DefaultUDP
+[       OK ] AddressFamilies/MockChannelTest.HostAliasMissing/ipv6_DefaultUDP (0 ms)
+[ RUN      ] AddressFamilies/MockChannelTest.HostAliasMissing/ipv6_ForceTCP
+[       OK ] AddressFamilies/MockChannelTest.HostAliasMissing/ipv6_ForceTCP (0 ms)
+[ RUN      ] AddressFamilies/MockChannelTest.HostAliasMissingFile/ipv4_DefaultUDP
+[       OK ] AddressFamilies/MockChannelTest.HostAliasMissingFile/ipv4_DefaultUDP (0 ms)
+[ RUN      ] AddressFamilies/MockChannelTest.HostAliasMissingFile/ipv4_ForceTCP
+[       OK ] AddressFamilies/MockChannelTest.HostAliasMissingFile/ipv4_ForceTCP (0 ms)
+[ RUN      ] AddressFamilies/MockChannelTest.HostAliasMissingFile/ipv6_DefaultUDP
+[       OK ] AddressFamilies/MockChannelTest.HostAliasMissingFile/ipv6_DefaultUDP (0 ms)
+[ RUN      ] AddressFamilies/MockChannelTest.HostAliasMissingFile/ipv6_ForceTCP
+[       OK ] AddressFamilies/MockChannelTest.HostAliasMissingFile/ipv6_ForceTCP (0 ms)
+[ RUN      ] AddressFamilies/MockChannelTest.HostAliasUnreadable/ipv4_DefaultUDP
+[       OK ] AddressFamilies/MockChannelTest.HostAliasUnreadable/ipv4_DefaultUDP (0 ms)
+[ RUN      ] AddressFamilies/MockChannelTest.HostAliasUnreadable/ipv4_ForceTCP
+[       OK ] AddressFamilies/MockChannelTest.HostAliasUnreadable/ipv4_ForceTCP (0 ms)
+[ RUN      ] AddressFamilies/MockChannelTest.HostAliasUnreadable/ipv6_DefaultUDP
+[       OK ] AddressFamilies/MockChannelTest.HostAliasUnreadable/ipv6_DefaultUDP (0 ms)
+[ RUN      ] AddressFamilies/MockChannelTest.HostAliasUnreadable/ipv6_ForceTCP
+[       OK ] AddressFamilies/MockChannelTest.HostAliasUnreadable/ipv6_ForceTCP (0 ms)
+[----------] 152 tests from AddressFamilies/MockChannelTest (3046 ms total)
+
+[----------] 2 tests from AddressFamilies/MockUDPMaxQueriesTest
+[ RUN      ] AddressFamilies/MockUDPMaxQueriesTest.GetHostByNameParallelLookups/ipv4
+[       OK ] AddressFamilies/MockUDPMaxQueriesTest.GetHostByNameParallelLookups/ipv4 (3 ms)
+[ RUN      ] AddressFamilies/MockUDPMaxQueriesTest.GetHostByNameParallelLookups/ipv6
+[       OK ] AddressFamilies/MockUDPMaxQueriesTest.GetHostByNameParallelLookups/ipv6 (3 ms)
+[----------] 2 tests from AddressFamilies/MockUDPMaxQueriesTest (7 ms total)
+
+[----------] 2 tests from AddressFamilies/MockUDPTransientFailureTest
+[ RUN      ] AddressFamilies/MockUDPTransientFailureTest.NoSocketExplosionOnTimeout/ipv4
+[       OK ] AddressFamilies/MockUDPTransientFailureTest.NoSocketExplosionOnTimeout/ipv4 (1677 ms)
+[ RUN      ] AddressFamilies/MockUDPTransientFailureTest.NoSocketExplosionOnTimeout/ipv6
+[       OK ] AddressFamilies/MockUDPTransientFailureTest.NoSocketExplosionOnTimeout/ipv6 (1723 ms)
+[----------] 2 tests from AddressFamilies/MockUDPTransientFailureTest (3400 ms total)
+
+[----------] 6 tests from AddressFamilies/CacheQueriesTest
+[ RUN      ] AddressFamilies/CacheQueriesTest.GetHostByNameCache/ipv4
+[       OK ] AddressFamilies/CacheQueriesTest.GetHostByNameCache/ipv4 (1 ms)
+[ RUN      ] AddressFamilies/CacheQueriesTest.GetHostByNameCache/ipv6
+[       OK ] AddressFamilies/CacheQueriesTest.GetHostByNameCache/ipv6 (0 ms)
+[ RUN      ] AddressFamilies/CacheQueriesTest.BlankName/ipv4
+[       OK ] AddressFamilies/CacheQueriesTest.BlankName/ipv4 (0 ms)
+[ RUN      ] AddressFamilies/CacheQueriesTest.BlankName/ipv6
+[       OK ] AddressFamilies/CacheQueriesTest.BlankName/ipv6 (0 ms)
+[ RUN      ] AddressFamilies/CacheQueriesTest.SearchDomainsCache/ipv4
+[       OK ] AddressFamilies/CacheQueriesTest.SearchDomainsCache/ipv4 (1 ms)
+[ RUN      ] AddressFamilies/CacheQueriesTest.SearchDomainsCache/ipv6
+[       OK ] AddressFamilies/CacheQueriesTest.SearchDomainsCache/ipv6 (1 ms)
+[----------] 6 tests from AddressFamilies/CacheQueriesTest (6 ms total)
+
+[----------] 20 tests from AddressFamilies/MockTCPChannelTest
+[ RUN      ] AddressFamilies/MockTCPChannelTest.GetHostByNameParallelLookups/ipv4
+[       OK ] AddressFamilies/MockTCPChannelTest.GetHostByNameParallelLookups/ipv4 (5 ms)
+[ RUN      ] AddressFamilies/MockTCPChannelTest.GetHostByNameParallelLookups/ipv6
+[       OK ] AddressFamilies/MockTCPChannelTest.GetHostByNameParallelLookups/ipv6 (5 ms)
+[ RUN      ] AddressFamilies/MockTCPChannelTest.ReadFullFrameThenDisconnect/ipv4
+[       OK ] AddressFamilies/MockTCPChannelTest.ReadFullFrameThenDisconnect/ipv4 (1 ms)
+[ RUN      ] AddressFamilies/MockTCPChannelTest.ReadFullFrameThenDisconnect/ipv6
+[       OK ] AddressFamilies/MockTCPChannelTest.ReadFullFrameThenDisconnect/ipv6 (0 ms)
+[ RUN      ] AddressFamilies/MockTCPChannelTest.MalformedResponse/ipv4
+[       OK ] AddressFamilies/MockTCPChannelTest.MalformedResponse/ipv4 (1 ms)
+[ RUN      ] AddressFamilies/MockTCPChannelTest.MalformedResponse/ipv6
+[       OK ] AddressFamilies/MockTCPChannelTest.MalformedResponse/ipv6 (0 ms)
+[ RUN      ] AddressFamilies/MockTCPChannelTest.FormErrResponse/ipv4
+[       OK ] AddressFamilies/MockTCPChannelTest.FormErrResponse/ipv4 (0 ms)
+[ RUN      ] AddressFamilies/MockTCPChannelTest.FormErrResponse/ipv6
+[       OK ] AddressFamilies/MockTCPChannelTest.FormErrResponse/ipv6 (0 ms)
+[ RUN      ] AddressFamilies/MockTCPChannelTest.ServFailResponse/ipv4
+[       OK ] AddressFamilies/MockTCPChannelTest.ServFailResponse/ipv4 (0 ms)
+[ RUN      ] AddressFamilies/MockTCPChannelTest.ServFailResponse/ipv6
+[       OK ] AddressFamilies/MockTCPChannelTest.ServFailResponse/ipv6 (0 ms)
+[ RUN      ] AddressFamilies/MockTCPChannelTest.NotImplResponse/ipv4
+[       OK ] AddressFamilies/MockTCPChannelTest.NotImplResponse/ipv4 (0 ms)
+[ RUN      ] AddressFamilies/MockTCPChannelTest.NotImplResponse/ipv6
+[       OK ] AddressFamilies/MockTCPChannelTest.NotImplResponse/ipv6 (0 ms)
+[ RUN      ] AddressFamilies/MockTCPChannelTest.RefusedResponse/ipv4
+[       OK ] AddressFamilies/MockTCPChannelTest.RefusedResponse/ipv4 (0 ms)
+[ RUN      ] AddressFamilies/MockTCPChannelTest.RefusedResponse/ipv6
+[       OK ] AddressFamilies/MockTCPChannelTest.RefusedResponse/ipv6 (0 ms)
+[ RUN      ] AddressFamilies/MockTCPChannelTest.YXDomainResponse/ipv4
+[       OK ] AddressFamilies/MockTCPChannelTest.YXDomainResponse/ipv4 (0 ms)
+[ RUN      ] AddressFamilies/MockTCPChannelTest.YXDomainResponse/ipv6
+[       OK ] AddressFamilies/MockTCPChannelTest.YXDomainResponse/ipv6 (0 ms)
+[ RUN      ] AddressFamilies/MockTCPChannelTest.SearchOptVal/ipv4
+[       OK ] AddressFamilies/MockTCPChannelTest.SearchOptVal/ipv4 (0 ms)
+[ RUN      ] AddressFamilies/MockTCPChannelTest.SearchOptVal/ipv6
+[       OK ] AddressFamilies/MockTCPChannelTest.SearchOptVal/ipv6 (0 ms)
+[ RUN      ] AddressFamilies/MockTCPChannelTest.GetSock/ipv4
+[       OK ] AddressFamilies/MockTCPChannelTest.GetSock/ipv4 (0 ms)
+[ RUN      ] AddressFamilies/MockTCPChannelTest.GetSock/ipv6
+[       OK ] AddressFamilies/MockTCPChannelTest.GetSock/ipv6 (0 ms)
+[----------] 20 tests from AddressFamilies/MockTCPChannelTest (24 ms total)
+
+[----------] 4 tests from AddressFamilies/MockExtraOptsTest
+[ RUN      ] AddressFamilies/MockExtraOptsTest.SimpleQuery/ipv4_DefaultUDP
+[       OK ] AddressFamilies/MockExtraOptsTest.SimpleQuery/ipv4_DefaultUDP (0 ms)
+[ RUN      ] AddressFamilies/MockExtraOptsTest.SimpleQuery/ipv4_ForceTCP
+[       OK ] AddressFamilies/MockExtraOptsTest.SimpleQuery/ipv4_ForceTCP (0 ms)
+[ RUN      ] AddressFamilies/MockExtraOptsTest.SimpleQuery/ipv6_DefaultUDP
+[       OK ] AddressFamilies/MockExtraOptsTest.SimpleQuery/ipv6_DefaultUDP (0 ms)
+[ RUN      ] AddressFamilies/MockExtraOptsTest.SimpleQuery/ipv6_ForceTCP
+[       OK ] AddressFamilies/MockExtraOptsTest.SimpleQuery/ipv6_ForceTCP (0 ms)
+[----------] 4 tests from AddressFamilies/MockExtraOptsTest (2 ms total)
+
+[----------] 12 tests from AddressFamilies/MockNoCheckRespChannelTest
+[ RUN      ] AddressFamilies/MockNoCheckRespChannelTest.ServFailResponse/ipv4_DefaultUDP
+[       OK ] AddressFamilies/MockNoCheckRespChannelTest.ServFailResponse/ipv4_DefaultUDP (0 ms)
+[ RUN      ] AddressFamilies/MockNoCheckRespChannelTest.ServFailResponse/ipv4_ForceTCP
+[       OK ] AddressFamilies/MockNoCheckRespChannelTest.ServFailResponse/ipv4_ForceTCP (0 ms)
+[ RUN      ] AddressFamilies/MockNoCheckRespChannelTest.ServFailResponse/ipv6_DefaultUDP
+[       OK ] AddressFamilies/MockNoCheckRespChannelTest.ServFailResponse/ipv6_DefaultUDP (0 ms)
+[ RUN      ] AddressFamilies/MockNoCheckRespChannelTest.ServFailResponse/ipv6_ForceTCP
+[       OK ] AddressFamilies/MockNoCheckRespChannelTest.ServFailResponse/ipv6_ForceTCP (0 ms)
+[ RUN      ] AddressFamilies/MockNoCheckRespChannelTest.NotImplResponse/ipv4_DefaultUDP
+[       OK ] AddressFamilies/MockNoCheckRespChannelTest.NotImplResponse/ipv4_DefaultUDP (0 ms)
+[ RUN      ] AddressFamilies/MockNoCheckRespChannelTest.NotImplResponse/ipv4_ForceTCP
+[       OK ] AddressFamilies/MockNoCheckRespChannelTest.NotImplResponse/ipv4_ForceTCP (0 ms)
+[ RUN      ] AddressFamilies/MockNoCheckRespChannelTest.NotImplResponse/ipv6_DefaultUDP
+[       OK ] AddressFamilies/MockNoCheckRespChannelTest.NotImplResponse/ipv6_DefaultUDP (0 ms)
+[ RUN      ] AddressFamilies/MockNoCheckRespChannelTest.NotImplResponse/ipv6_ForceTCP
+[       OK ] AddressFamilies/MockNoCheckRespChannelTest.NotImplResponse/ipv6_ForceTCP (0 ms)
+[ RUN      ] AddressFamilies/MockNoCheckRespChannelTest.RefusedResponse/ipv4_DefaultUDP
+[       OK ] AddressFamilies/MockNoCheckRespChannelTest.RefusedResponse/ipv4_DefaultUDP (0 ms)
+[ RUN      ] AddressFamilies/MockNoCheckRespChannelTest.RefusedResponse/ipv4_ForceTCP
+[       OK ] AddressFamilies/MockNoCheckRespChannelTest.RefusedResponse/ipv4_ForceTCP (0 ms)
+[ RUN      ] AddressFamilies/MockNoCheckRespChannelTest.RefusedResponse/ipv6_DefaultUDP
+[       OK ] AddressFamilies/MockNoCheckRespChannelTest.RefusedResponse/ipv6_DefaultUDP (0 ms)
+[ RUN      ] AddressFamilies/MockNoCheckRespChannelTest.RefusedResponse/ipv6_ForceTCP
+[       OK ] AddressFamilies/MockNoCheckRespChannelTest.RefusedResponse/ipv6_ForceTCP (0 ms)
+[----------] 12 tests from AddressFamilies/MockNoCheckRespChannelTest (5 ms total)
+
+[----------] 4 tests from AddressFamilies/MockEDNSChannelTest
+[ RUN      ] AddressFamilies/MockEDNSChannelTest.RetryWithoutEDNS/ipv4_DefaultUDP
+[       OK ] AddressFamilies/MockEDNSChannelTest.RetryWithoutEDNS/ipv4_DefaultUDP (0 ms)
+[ RUN      ] AddressFamilies/MockEDNSChannelTest.RetryWithoutEDNS/ipv4_ForceTCP
+[       OK ] AddressFamilies/MockEDNSChannelTest.RetryWithoutEDNS/ipv4_ForceTCP (0 ms)
+[ RUN      ] AddressFamilies/MockEDNSChannelTest.RetryWithoutEDNS/ipv6_DefaultUDP
+[       OK ] AddressFamilies/MockEDNSChannelTest.RetryWithoutEDNS/ipv6_DefaultUDP (0 ms)
+[ RUN      ] AddressFamilies/MockEDNSChannelTest.RetryWithoutEDNS/ipv6_ForceTCP
+[       OK ] AddressFamilies/MockEDNSChannelTest.RetryWithoutEDNS/ipv6_ForceTCP (0 ms)
+[----------] 4 tests from AddressFamilies/MockEDNSChannelTest (1 ms total)
+
+[----------] 2 tests from AddressFamilies/MockRetryDepthChannelTest
+[ RUN      ] AddressFamilies/MockRetryDepthChannelTest.HighRetryNoStackOverflow/ipv4
+[       OK ] AddressFamilies/MockRetryDepthChannelTest.HighRetryNoStackOverflow/ipv4 (102 ms)
+[ RUN      ] AddressFamilies/MockRetryDepthChannelTest.HighRetryNoStackOverflow/ipv6
+[       OK ] AddressFamilies/MockRetryDepthChannelTest.HighRetryNoStackOverflow/ipv6 (99 ms)
+[----------] 2 tests from AddressFamilies/MockRetryDepthChannelTest (202 ms total)
+
+[----------] 8 tests from TransportModes/NoRotateMultiMockTest
+[ RUN      ] TransportModes/NoRotateMultiMockTest.ThirdServer/ipv4_DefaultUDP
+[       OK ] TransportModes/NoRotateMultiMockTest.ThirdServer/ipv4_DefaultUDP (1 ms)
+[ RUN      ] TransportModes/NoRotateMultiMockTest.ThirdServer/ipv4_ForceTCP
+[       OK ] TransportModes/NoRotateMultiMockTest.ThirdServer/ipv4_ForceTCP (1 ms)
+[ RUN      ] TransportModes/NoRotateMultiMockTest.ThirdServer/ipv6_DefaultUDP
+[       OK ] TransportModes/NoRotateMultiMockTest.ThirdServer/ipv6_DefaultUDP (1 ms)
+[ RUN      ] TransportModes/NoRotateMultiMockTest.ThirdServer/ipv6_ForceTCP
+[       OK ] TransportModes/NoRotateMultiMockTest.ThirdServer/ipv6_ForceTCP (1 ms)
+[ RUN      ] TransportModes/NoRotateMultiMockTest.ServerNoResponseFailover/ipv4_DefaultUDP
+[       OK ] TransportModes/NoRotateMultiMockTest.ServerNoResponseFailover/ipv4_DefaultUDP (754 ms)
+[ RUN      ] TransportModes/NoRotateMultiMockTest.ServerNoResponseFailover/ipv4_ForceTCP
+[       OK ] TransportModes/NoRotateMultiMockTest.ServerNoResponseFailover/ipv4_ForceTCP (756 ms)
+[ RUN      ] TransportModes/NoRotateMultiMockTest.ServerNoResponseFailover/ipv6_DefaultUDP
+[       OK ] TransportModes/NoRotateMultiMockTest.ServerNoResponseFailover/ipv6_DefaultUDP (757 ms)
+[ RUN      ] TransportModes/NoRotateMultiMockTest.ServerNoResponseFailover/ipv6_ForceTCP
+[       OK ] TransportModes/NoRotateMultiMockTest.ServerNoResponseFailover/ipv6_ForceTCP (757 ms)
+[----------] 8 tests from TransportModes/NoRotateMultiMockTest (3033 ms total)
+
+[----------] 8 tests from TransportModes/ServerFailoverOptsMultiMockTest
+[ RUN      ] TransportModes/ServerFailoverOptsMultiMockTest.ServerFailoverOpts/ipv4_DefaultUDP
+[       OK ] TransportModes/ServerFailoverOptsMultiMockTest.ServerFailoverOpts/ipv4_DefaultUDP (1103 ms)
+[ RUN      ] TransportModes/ServerFailoverOptsMultiMockTest.ServerFailoverOpts/ipv4_ForceTCP
+[       OK ] TransportModes/ServerFailoverOptsMultiMockTest.ServerFailoverOpts/ipv4_ForceTCP (1101 ms)
+[ RUN      ] TransportModes/ServerFailoverOptsMultiMockTest.ServerFailoverOpts/ipv6_DefaultUDP
+[       OK ] TransportModes/ServerFailoverOptsMultiMockTest.ServerFailoverOpts/ipv6_DefaultUDP (1108 ms)
+[ RUN      ] TransportModes/ServerFailoverOptsMultiMockTest.ServerFailoverOpts/ipv6_ForceTCP
+[       OK ] TransportModes/ServerFailoverOptsMultiMockTest.ServerFailoverOpts/ipv6_ForceTCP (1099 ms)
+[ RUN      ] TransportModes/ServerFailoverOptsMultiMockTest.ProbeAfterProbeTimeout/ipv4_DefaultUDP
+[       OK ] TransportModes/ServerFailoverOptsMultiMockTest.ProbeAfterProbeTimeout/ipv4_DefaultUDP (1232 ms)
+[ RUN      ] TransportModes/ServerFailoverOptsMultiMockTest.ProbeAfterProbeTimeout/ipv4_ForceTCP
+[       OK ] TransportModes/ServerFailoverOptsMultiMockTest.ProbeAfterProbeTimeout/ipv4_ForceTCP (1233 ms)
+[ RUN      ] TransportModes/ServerFailoverOptsMultiMockTest.ProbeAfterProbeTimeout/ipv6_DefaultUDP
+[       OK ] TransportModes/ServerFailoverOptsMultiMockTest.ProbeAfterProbeTimeout/ipv6_DefaultUDP (1231 ms)
+[ RUN      ] TransportModes/ServerFailoverOptsMultiMockTest.ProbeAfterProbeTimeout/ipv6_ForceTCP
+[       OK ] TransportModes/ServerFailoverOptsMultiMockTest.ProbeAfterProbeTimeout/ipv6_ForceTCP (1235 ms)
+[----------] 8 tests from TransportModes/ServerFailoverOptsMultiMockTest (9345 ms total)
+
+[----------] 4 tests from TransportModes/ServerRecoveryMultiMockTest
+[ RUN      ] TransportModes/ServerRecoveryMultiMockTest.StickyRecoveryProbe/ipv4_DefaultUDP
+[       OK ] TransportModes/ServerRecoveryMultiMockTest.StickyRecoveryProbe/ipv4_DefaultUDP (732 ms)
+[ RUN      ] TransportModes/ServerRecoveryMultiMockTest.StickyRecoveryProbe/ipv4_ForceTCP
+[       OK ] TransportModes/ServerRecoveryMultiMockTest.StickyRecoveryProbe/ipv4_ForceTCP (734 ms)
+[ RUN      ] TransportModes/ServerRecoveryMultiMockTest.StickyRecoveryProbe/ipv6_DefaultUDP
+[       OK ] TransportModes/ServerRecoveryMultiMockTest.StickyRecoveryProbe/ipv6_DefaultUDP (734 ms)
+[ RUN      ] TransportModes/ServerRecoveryMultiMockTest.StickyRecoveryProbe/ipv6_ForceTCP
+[       OK ] TransportModes/ServerRecoveryMultiMockTest.StickyRecoveryProbe/ipv6_ForceTCP (731 ms)
+[----------] 4 tests from TransportModes/ServerRecoveryMultiMockTest (2933 ms total)
+
+[----------] 4 tests from TransportModes/ServerRecoveryNoProbeMultiMockTest
+[ RUN      ] TransportModes/ServerRecoveryNoProbeMultiMockTest.StickyRecoveryTieBreak/ipv4_DefaultUDP
+[       OK ] TransportModes/ServerRecoveryNoProbeMultiMockTest.StickyRecoveryTieBreak/ipv4_DefaultUDP (1 ms)
+[ RUN      ] TransportModes/ServerRecoveryNoProbeMultiMockTest.StickyRecoveryTieBreak/ipv4_ForceTCP
+[       OK ] TransportModes/ServerRecoveryNoProbeMultiMockTest.StickyRecoveryTieBreak/ipv4_ForceTCP (3 ms)
+[ RUN      ] TransportModes/ServerRecoveryNoProbeMultiMockTest.StickyRecoveryTieBreak/ipv6_DefaultUDP
+[       OK ] TransportModes/ServerRecoveryNoProbeMultiMockTest.StickyRecoveryTieBreak/ipv6_DefaultUDP (2 ms)
+[ RUN      ] TransportModes/ServerRecoveryNoProbeMultiMockTest.StickyRecoveryTieBreak/ipv6_ForceTCP
+[       OK ] TransportModes/ServerRecoveryNoProbeMultiMockTest.StickyRecoveryTieBreak/ipv6_ForceTCP (3 ms)
+[----------] 4 tests from TransportModes/ServerRecoveryNoProbeMultiMockTest (10 ms total)
+
+[----------] 8 tests from AddressFamiliesAI/MockUDPChannelTestAI
+[ RUN      ] AddressFamiliesAI/MockUDPChannelTestAI.GetAddrInfoParallelLookups/ipv4
+[       OK ] AddressFamiliesAI/MockUDPChannelTestAI.GetAddrInfoParallelLookups/ipv4 (1 ms)
+[ RUN      ] AddressFamiliesAI/MockUDPChannelTestAI.GetAddrInfoParallelLookups/ipv6
+[       OK ] AddressFamiliesAI/MockUDPChannelTestAI.GetAddrInfoParallelLookups/ipv6 (1 ms)
+[ RUN      ] AddressFamiliesAI/MockUDPChannelTestAI.TruncationRetry/ipv4
+[       OK ] AddressFamiliesAI/MockUDPChannelTestAI.TruncationRetry/ipv4 (0 ms)
+[ RUN      ] AddressFamiliesAI/MockUDPChannelTestAI.TruncationRetry/ipv6
+[       OK ] AddressFamiliesAI/MockUDPChannelTestAI.TruncationRetry/ipv6 (0 ms)
+[ RUN      ] AddressFamiliesAI/MockUDPChannelTestAI.TriggerResendThenConnFailEDNS/ipv4
+[       OK ] AddressFamiliesAI/MockUDPChannelTestAI.TriggerResendThenConnFailEDNS/ipv4 (1 ms)
+[ RUN      ] AddressFamiliesAI/MockUDPChannelTestAI.TriggerResendThenConnFailEDNS/ipv6
+[       OK ] AddressFamiliesAI/MockUDPChannelTestAI.TriggerResendThenConnFailEDNS/ipv6 (1 ms)
+[ RUN      ] AddressFamiliesAI/MockUDPChannelTestAI.ConnectionRefusedOnSearchDomainRetry/ipv4
+[       OK ] AddressFamiliesAI/MockUDPChannelTestAI.ConnectionRefusedOnSearchDomainRetry/ipv4 (0 ms)
+[ RUN      ] AddressFamiliesAI/MockUDPChannelTestAI.ConnectionRefusedOnSearchDomainRetry/ipv6
+[       OK ] AddressFamiliesAI/MockUDPChannelTestAI.ConnectionRefusedOnSearchDomainRetry/ipv6 (1 ms)
+[----------] 8 tests from AddressFamiliesAI/MockUDPChannelTestAI (9 ms total)
+
+[----------] 12 tests from AddressFamiliesAI/MockTCPChannelTestAI
+[ RUN      ] AddressFamiliesAI/MockTCPChannelTestAI.MalformedResponse/ipv4
+[       OK ] AddressFamiliesAI/MockTCPChannelTestAI.MalformedResponse/ipv4 (0 ms)
+[ RUN      ] AddressFamiliesAI/MockTCPChannelTestAI.MalformedResponse/ipv6
+[       OK ] AddressFamiliesAI/MockTCPChannelTestAI.MalformedResponse/ipv6 (1 ms)
+[ RUN      ] AddressFamiliesAI/MockTCPChannelTestAI.FormErrResponse/ipv4
+[       OK ] AddressFamiliesAI/MockTCPChannelTestAI.FormErrResponse/ipv4 (0 ms)
+[ RUN      ] AddressFamiliesAI/MockTCPChannelTestAI.FormErrResponse/ipv6
+[       OK ] AddressFamiliesAI/MockTCPChannelTestAI.FormErrResponse/ipv6 (1 ms)
+[ RUN      ] AddressFamiliesAI/MockTCPChannelTestAI.ServFailResponse/ipv4
+[       OK ] AddressFamiliesAI/MockTCPChannelTestAI.ServFailResponse/ipv4 (1 ms)
+[ RUN      ] AddressFamiliesAI/MockTCPChannelTestAI.ServFailResponse/ipv6
+[       OK ] AddressFamiliesAI/MockTCPChannelTestAI.ServFailResponse/ipv6 (1 ms)
+[ RUN      ] AddressFamiliesAI/MockTCPChannelTestAI.NotImplResponse/ipv4
+[       OK ] AddressFamiliesAI/MockTCPChannelTestAI.NotImplResponse/ipv4 (0 ms)
+[ RUN      ] AddressFamiliesAI/MockTCPChannelTestAI.NotImplResponse/ipv6
+[       OK ] AddressFamiliesAI/MockTCPChannelTestAI.NotImplResponse/ipv6 (0 ms)
+[ RUN      ] AddressFamiliesAI/MockTCPChannelTestAI.RefusedResponse/ipv4
+[       OK ] AddressFamiliesAI/MockTCPChannelTestAI.RefusedResponse/ipv4 (3 ms)
+[ RUN      ] AddressFamiliesAI/MockTCPChannelTestAI.RefusedResponse/ipv6
+[       OK ] AddressFamiliesAI/MockTCPChannelTestAI.RefusedResponse/ipv6 (1 ms)
+[ RUN      ] AddressFamiliesAI/MockTCPChannelTestAI.YXDomainResponse/ipv4
+[       OK ] AddressFamiliesAI/MockTCPChannelTestAI.YXDomainResponse/ipv4 (2 ms)
+[ RUN      ] AddressFamiliesAI/MockTCPChannelTestAI.YXDomainResponse/ipv6
+[       OK ] AddressFamiliesAI/MockTCPChannelTestAI.YXDomainResponse/ipv6 (2 ms)
+[----------] 12 tests from AddressFamiliesAI/MockTCPChannelTestAI (20 ms total)
+
+[----------] 4 tests from AddressFamiliesAI/MockExtraOptsTestAI
+[ RUN      ] AddressFamiliesAI/MockExtraOptsTestAI.SimpleQuery/ipv4_DefaultUDP
+[       OK ] AddressFamiliesAI/MockExtraOptsTestAI.SimpleQuery/ipv4_DefaultUDP (2 ms)
+[ RUN      ] AddressFamiliesAI/MockExtraOptsTestAI.SimpleQuery/ipv4_ForceTCP
+[       OK ] AddressFamiliesAI/MockExtraOptsTestAI.SimpleQuery/ipv4_ForceTCP (1 ms)
+[ RUN      ] AddressFamiliesAI/MockExtraOptsTestAI.SimpleQuery/ipv6_DefaultUDP
+[       OK ] AddressFamiliesAI/MockExtraOptsTestAI.SimpleQuery/ipv6_DefaultUDP (0 ms)
+[ RUN      ] AddressFamiliesAI/MockExtraOptsTestAI.SimpleQuery/ipv6_ForceTCP
+[       OK ] AddressFamiliesAI/MockExtraOptsTestAI.SimpleQuery/ipv6_ForceTCP (0 ms)
+[----------] 4 tests from AddressFamiliesAI/MockExtraOptsTestAI (5 ms total)
+
+[----------] 4 tests from AddressFamiliesAI/MockExtraOptsNDots5TestAI
+[ RUN      ] AddressFamiliesAI/MockExtraOptsNDots5TestAI.SimpleQuery/ipv4_DefaultUDP
+[       OK ] AddressFamiliesAI/MockExtraOptsNDots5TestAI.SimpleQuery/ipv4_DefaultUDP (0 ms)
+[ RUN      ] AddressFamiliesAI/MockExtraOptsNDots5TestAI.SimpleQuery/ipv4_ForceTCP
+[       OK ] AddressFamiliesAI/MockExtraOptsNDots5TestAI.SimpleQuery/ipv4_ForceTCP (2 ms)
+[ RUN      ] AddressFamiliesAI/MockExtraOptsNDots5TestAI.SimpleQuery/ipv6_DefaultUDP
+[       OK ] AddressFamiliesAI/MockExtraOptsNDots5TestAI.SimpleQuery/ipv6_DefaultUDP (1 ms)
+[ RUN      ] AddressFamiliesAI/MockExtraOptsNDots5TestAI.SimpleQuery/ipv6_ForceTCP
+[       OK ] AddressFamiliesAI/MockExtraOptsNDots5TestAI.SimpleQuery/ipv6_ForceTCP (1 ms)
+[----------] 4 tests from AddressFamiliesAI/MockExtraOptsNDots5TestAI (6 ms total)
+
+[----------] 20 tests from AddressFamiliesAI/MockExtraOptsNDots0TestAI
+[ RUN      ] AddressFamiliesAI/MockExtraOptsNDots0TestAI.SimpleQuery/ipv4_DefaultUDP
+[       OK ] AddressFamiliesAI/MockExtraOptsNDots0TestAI.SimpleQuery/ipv4_DefaultUDP (0 ms)
+[ RUN      ] AddressFamiliesAI/MockExtraOptsNDots0TestAI.SimpleQuery/ipv4_ForceTCP
+[       OK ] AddressFamiliesAI/MockExtraOptsNDots0TestAI.SimpleQuery/ipv4_ForceTCP (1 ms)
+[ RUN      ] AddressFamiliesAI/MockExtraOptsNDots0TestAI.SimpleQuery/ipv6_DefaultUDP
+[       OK ] AddressFamiliesAI/MockExtraOptsNDots0TestAI.SimpleQuery/ipv6_DefaultUDP (1 ms)
+[ RUN      ] AddressFamiliesAI/MockExtraOptsNDots0TestAI.SimpleQuery/ipv6_ForceTCP
+[       OK ] AddressFamiliesAI/MockExtraOptsNDots0TestAI.SimpleQuery/ipv6_ForceTCP (0 ms)
+[ RUN      ] AddressFamiliesAI/MockExtraOptsNDots0TestAI.SystemdServFail/ipv4_DefaultUDP
+[       OK ] AddressFamiliesAI/MockExtraOptsNDots0TestAI.SystemdServFail/ipv4_DefaultUDP (1 ms)
+[ RUN      ] AddressFamiliesAI/MockExtraOptsNDots0TestAI.SystemdServFail/ipv4_ForceTCP
+[       OK ] AddressFamiliesAI/MockExtraOptsNDots0TestAI.SystemdServFail/ipv4_ForceTCP (1 ms)
+[ RUN      ] AddressFamiliesAI/MockExtraOptsNDots0TestAI.SystemdServFail/ipv6_DefaultUDP
+[       OK ] AddressFamiliesAI/MockExtraOptsNDots0TestAI.SystemdServFail/ipv6_DefaultUDP (1 ms)
+[ RUN      ] AddressFamiliesAI/MockExtraOptsNDots0TestAI.SystemdServFail/ipv6_ForceTCP
+[       OK ] AddressFamiliesAI/MockExtraOptsNDots0TestAI.SystemdServFail/ipv6_ForceTCP (0 ms)
+[ RUN      ] AddressFamiliesAI/MockExtraOptsNDots0TestAI.SystemdServFailSearch/ipv4_DefaultUDP
+[       OK ] AddressFamiliesAI/MockExtraOptsNDots0TestAI.SystemdServFailSearch/ipv4_DefaultUDP (0 ms)
+[ RUN      ] AddressFamiliesAI/MockExtraOptsNDots0TestAI.SystemdServFailSearch/ipv4_ForceTCP
+[       OK ] AddressFamiliesAI/MockExtraOptsNDots0TestAI.SystemdServFailSearch/ipv4_ForceTCP (0 ms)
+[ RUN      ] AddressFamiliesAI/MockExtraOptsNDots0TestAI.SystemdServFailSearch/ipv6_DefaultUDP
+[       OK ] AddressFamiliesAI/MockExtraOptsNDots0TestAI.SystemdServFailSearch/ipv6_DefaultUDP (0 ms)
+[ RUN      ] AddressFamiliesAI/MockExtraOptsNDots0TestAI.SystemdServFailSearch/ipv6_ForceTCP
+[       OK ] AddressFamiliesAI/MockExtraOptsNDots0TestAI.SystemdServFailSearch/ipv6_ForceTCP (1 ms)
+[ RUN      ] AddressFamiliesAI/MockExtraOptsNDots0TestAI.SystemdRefused/ipv4_DefaultUDP
+[       OK ] AddressFamiliesAI/MockExtraOptsNDots0TestAI.SystemdRefused/ipv4_DefaultUDP (1 ms)
+[ RUN      ] AddressFamiliesAI/MockExtraOptsNDots0TestAI.SystemdRefused/ipv4_ForceTCP
+[       OK ] AddressFamiliesAI/MockExtraOptsNDots0TestAI.SystemdRefused/ipv4_ForceTCP (0 ms)
+[ RUN      ] AddressFamiliesAI/MockExtraOptsNDots0TestAI.SystemdRefused/ipv6_DefaultUDP
+[       OK ] AddressFamiliesAI/MockExtraOptsNDots0TestAI.SystemdRefused/ipv6_DefaultUDP (0 ms)
+[ RUN      ] AddressFamiliesAI/MockExtraOptsNDots0TestAI.SystemdRefused/ipv6_ForceTCP
+[       OK ] AddressFamiliesAI/MockExtraOptsNDots0TestAI.SystemdRefused/ipv6_ForceTCP (1 ms)
+[ RUN      ] AddressFamiliesAI/MockExtraOptsNDots0TestAI.SystemdRefusedSearch/ipv4_DefaultUDP
+[       OK ] AddressFamiliesAI/MockExtraOptsNDots0TestAI.SystemdRefusedSearch/ipv4_DefaultUDP (0 ms)
+[ RUN      ] AddressFamiliesAI/MockExtraOptsNDots0TestAI.SystemdRefusedSearch/ipv4_ForceTCP
+[       OK ] AddressFamiliesAI/MockExtraOptsNDots0TestAI.SystemdRefusedSearch/ipv4_ForceTCP (1 ms)
+[ RUN      ] AddressFamiliesAI/MockExtraOptsNDots0TestAI.SystemdRefusedSearch/ipv6_DefaultUDP
+[       OK ] AddressFamiliesAI/MockExtraOptsNDots0TestAI.SystemdRefusedSearch/ipv6_DefaultUDP (1 ms)
+[ RUN      ] AddressFamiliesAI/MockExtraOptsNDots0TestAI.SystemdRefusedSearch/ipv6_ForceTCP
+[       OK ] AddressFamiliesAI/MockExtraOptsNDots0TestAI.SystemdRefusedSearch/ipv6_ForceTCP (1 ms)
+[----------] 20 tests from AddressFamiliesAI/MockExtraOptsNDots0TestAI (22 ms total)
+
+[----------] 12 tests from AddressFamiliesAI/MockNoCheckRespChannelTestAI
+[ RUN      ] AddressFamiliesAI/MockNoCheckRespChannelTestAI.ServFailResponse/ipv4_DefaultUDP
+[       OK ] AddressFamiliesAI/MockNoCheckRespChannelTestAI.ServFailResponse/ipv4_DefaultUDP (0 ms)
+[ RUN      ] AddressFamiliesAI/MockNoCheckRespChannelTestAI.ServFailResponse/ipv4_ForceTCP
+[       OK ] AddressFamiliesAI/MockNoCheckRespChannelTestAI.ServFailResponse/ipv4_ForceTCP (0 ms)
+[ RUN      ] AddressFamiliesAI/MockNoCheckRespChannelTestAI.ServFailResponse/ipv6_DefaultUDP
+[       OK ] AddressFamiliesAI/MockNoCheckRespChannelTestAI.ServFailResponse/ipv6_DefaultUDP (0 ms)
+[ RUN      ] AddressFamiliesAI/MockNoCheckRespChannelTestAI.ServFailResponse/ipv6_ForceTCP
+[       OK ] AddressFamiliesAI/MockNoCheckRespChannelTestAI.ServFailResponse/ipv6_ForceTCP (0 ms)
+[ RUN      ] AddressFamiliesAI/MockNoCheckRespChannelTestAI.NotImplResponse/ipv4_DefaultUDP
+[       OK ] AddressFamiliesAI/MockNoCheckRespChannelTestAI.NotImplResponse/ipv4_DefaultUDP (0 ms)
+[ RUN      ] AddressFamiliesAI/MockNoCheckRespChannelTestAI.NotImplResponse/ipv4_ForceTCP
+[       OK ] AddressFamiliesAI/MockNoCheckRespChannelTestAI.NotImplResponse/ipv4_ForceTCP (0 ms)
+[ RUN      ] AddressFamiliesAI/MockNoCheckRespChannelTestAI.NotImplResponse/ipv6_DefaultUDP
+[       OK ] AddressFamiliesAI/MockNoCheckRespChannelTestAI.NotImplResponse/ipv6_DefaultUDP (0 ms)
+[ RUN      ] AddressFamiliesAI/MockNoCheckRespChannelTestAI.NotImplResponse/ipv6_ForceTCP
+[       OK ] AddressFamiliesAI/MockNoCheckRespChannelTestAI.NotImplResponse/ipv6_ForceTCP (0 ms)
+[ RUN      ] AddressFamiliesAI/MockNoCheckRespChannelTestAI.RefusedResponse/ipv4_DefaultUDP
+[       OK ] AddressFamiliesAI/MockNoCheckRespChannelTestAI.RefusedResponse/ipv4_DefaultUDP (0 ms)
+[ RUN      ] AddressFamiliesAI/MockNoCheckRespChannelTestAI.RefusedResponse/ipv4_ForceTCP
+[       OK ] AddressFamiliesAI/MockNoCheckRespChannelTestAI.RefusedResponse/ipv4_ForceTCP (0 ms)
+[ RUN      ] AddressFamiliesAI/MockNoCheckRespChannelTestAI.RefusedResponse/ipv6_DefaultUDP
+[       OK ] AddressFamiliesAI/MockNoCheckRespChannelTestAI.RefusedResponse/ipv6_DefaultUDP (0 ms)
+[ RUN      ] AddressFamiliesAI/MockNoCheckRespChannelTestAI.RefusedResponse/ipv6_ForceTCP
+[       OK ] AddressFamiliesAI/MockNoCheckRespChannelTestAI.RefusedResponse/ipv6_ForceTCP (0 ms)
+[----------] 12 tests from AddressFamiliesAI/MockNoCheckRespChannelTestAI (7 ms total)
+
+[----------] 36 tests from AddressFamiliesAI/MockChannelTestAI
+[ RUN      ] AddressFamiliesAI/MockChannelTestAI.FamilyV6/ipv4_DefaultUDP
+[       OK ] AddressFamiliesAI/MockChannelTestAI.FamilyV6/ipv4_DefaultUDP (0 ms)
+[ RUN      ] AddressFamiliesAI/MockChannelTestAI.FamilyV6/ipv4_ForceTCP
+[       OK ] AddressFamiliesAI/MockChannelTestAI.FamilyV6/ipv4_ForceTCP (0 ms)
+[ RUN      ] AddressFamiliesAI/MockChannelTestAI.FamilyV6/ipv6_DefaultUDP
+[       OK ] AddressFamiliesAI/MockChannelTestAI.FamilyV6/ipv6_DefaultUDP (0 ms)
+[ RUN      ] AddressFamiliesAI/MockChannelTestAI.FamilyV6/ipv6_ForceTCP
+[       OK ] AddressFamiliesAI/MockChannelTestAI.FamilyV6/ipv6_ForceTCP (0 ms)
+[ RUN      ] AddressFamiliesAI/MockChannelTestAI.PartialQueryCancel/ipv4_DefaultUDP
+select() failed, errno 9
+[       OK ] AddressFamiliesAI/MockChannelTestAI.PartialQueryCancel/ipv4_DefaultUDP (99 ms)
+[ RUN      ] AddressFamiliesAI/MockChannelTestAI.PartialQueryCancel/ipv4_ForceTCP
+select() failed, errno 9
+[       OK ] AddressFamiliesAI/MockChannelTestAI.PartialQueryCancel/ipv4_ForceTCP (99 ms)
+[ RUN      ] AddressFamiliesAI/MockChannelTestAI.PartialQueryCancel/ipv6_DefaultUDP
+select() failed, errno 9
+[       OK ] AddressFamiliesAI/MockChannelTestAI.PartialQueryCancel/ipv6_DefaultUDP (99 ms)
+[ RUN      ] AddressFamiliesAI/MockChannelTestAI.PartialQueryCancel/ipv6_ForceTCP
+select() failed, errno 9
+[       OK ] AddressFamiliesAI/MockChannelTestAI.PartialQueryCancel/ipv6_ForceTCP (99 ms)
+[ RUN      ] AddressFamiliesAI/MockChannelTestAI.FamilyV4/ipv4_DefaultUDP
+[       OK ] AddressFamiliesAI/MockChannelTestAI.FamilyV4/ipv4_DefaultUDP (0 ms)
+[ RUN      ] AddressFamiliesAI/MockChannelTestAI.FamilyV4/ipv4_ForceTCP
+[       OK ] AddressFamiliesAI/MockChannelTestAI.FamilyV4/ipv4_ForceTCP (0 ms)
+[ RUN      ] AddressFamiliesAI/MockChannelTestAI.FamilyV4/ipv6_DefaultUDP
+[       OK ] AddressFamiliesAI/MockChannelTestAI.FamilyV4/ipv6_DefaultUDP (0 ms)
+[ RUN      ] AddressFamiliesAI/MockChannelTestAI.FamilyV4/ipv6_ForceTCP
+[       OK ] AddressFamiliesAI/MockChannelTestAI.FamilyV4/ipv6_ForceTCP (0 ms)
+[ RUN      ] AddressFamiliesAI/MockChannelTestAI.FamilyV4_MultipleAddresses/ipv4_DefaultUDP
+[       OK ] AddressFamiliesAI/MockChannelTestAI.FamilyV4_MultipleAddresses/ipv4_DefaultUDP (0 ms)
+[ RUN      ] AddressFamiliesAI/MockChannelTestAI.FamilyV4_MultipleAddresses/ipv4_ForceTCP
+[       OK ] AddressFamiliesAI/MockChannelTestAI.FamilyV4_MultipleAddresses/ipv4_ForceTCP (0 ms)
+[ RUN      ] AddressFamiliesAI/MockChannelTestAI.FamilyV4_MultipleAddresses/ipv6_DefaultUDP
+[       OK ] AddressFamiliesAI/MockChannelTestAI.FamilyV4_MultipleAddresses/ipv6_DefaultUDP (0 ms)
+[ RUN      ] AddressFamiliesAI/MockChannelTestAI.FamilyV4_MultipleAddresses/ipv6_ForceTCP
+[       OK ] AddressFamiliesAI/MockChannelTestAI.FamilyV4_MultipleAddresses/ipv6_ForceTCP (0 ms)
+[ RUN      ] AddressFamiliesAI/MockChannelTestAI.FamilyUnspecified/ipv4_DefaultUDP
+[       OK ] AddressFamiliesAI/MockChannelTestAI.FamilyUnspecified/ipv4_DefaultUDP (0 ms)
+[ RUN      ] AddressFamiliesAI/MockChannelTestAI.FamilyUnspecified/ipv4_ForceTCP
+[       OK ] AddressFamiliesAI/MockChannelTestAI.FamilyUnspecified/ipv4_ForceTCP (0 ms)
+[ RUN      ] AddressFamiliesAI/MockChannelTestAI.FamilyUnspecified/ipv6_DefaultUDP
+[       OK ] AddressFamiliesAI/MockChannelTestAI.FamilyUnspecified/ipv6_DefaultUDP (0 ms)
+[ RUN      ] AddressFamiliesAI/MockChannelTestAI.FamilyUnspecified/ipv6_ForceTCP
+[       OK ] AddressFamiliesAI/MockChannelTestAI.FamilyUnspecified/ipv6_ForceTCP (0 ms)
+[ RUN      ] AddressFamiliesAI/MockChannelTestAI.TriggerResendThenConnFailSERVFAIL/ipv4_DefaultUDP
+[       OK ] AddressFamiliesAI/MockChannelTestAI.TriggerResendThenConnFailSERVFAIL/ipv4_DefaultUDP (0 ms)
+[ RUN      ] AddressFamiliesAI/MockChannelTestAI.TriggerResendThenConnFailSERVFAIL/ipv4_ForceTCP
+[       OK ] AddressFamiliesAI/MockChannelTestAI.TriggerResendThenConnFailSERVFAIL/ipv4_ForceTCP (0 ms)
+[ RUN      ] AddressFamiliesAI/MockChannelTestAI.TriggerResendThenConnFailSERVFAIL/ipv6_DefaultUDP
+[       OK ] AddressFamiliesAI/MockChannelTestAI.TriggerResendThenConnFailSERVFAIL/ipv6_DefaultUDP (0 ms)
+[ RUN      ] AddressFamiliesAI/MockChannelTestAI.TriggerResendThenConnFailSERVFAIL/ipv6_ForceTCP
+[       OK ] AddressFamiliesAI/MockChannelTestAI.TriggerResendThenConnFailSERVFAIL/ipv6_ForceTCP (0 ms)
+[ RUN      ] AddressFamiliesAI/MockChannelTestAI.SearchDomains/ipv4_DefaultUDP
+[       OK ] AddressFamiliesAI/MockChannelTestAI.SearchDomains/ipv4_DefaultUDP (0 ms)
+[ RUN      ] AddressFamiliesAI/MockChannelTestAI.SearchDomains/ipv4_ForceTCP
+[       OK ] AddressFamiliesAI/MockChannelTestAI.SearchDomains/ipv4_ForceTCP (0 ms)
+[ RUN      ] AddressFamiliesAI/MockChannelTestAI.SearchDomains/ipv6_DefaultUDP
+[       OK ] AddressFamiliesAI/MockChannelTestAI.SearchDomains/ipv6_DefaultUDP (0 ms)
+[ RUN      ] AddressFamiliesAI/MockChannelTestAI.SearchDomains/ipv6_ForceTCP
+[       OK ] AddressFamiliesAI/MockChannelTestAI.SearchDomains/ipv6_ForceTCP (0 ms)
+[ RUN      ] AddressFamiliesAI/MockChannelTestAI.SearchDomainsServFailOnAAAA/ipv4_DefaultUDP
+[       OK ] AddressFamiliesAI/MockChannelTestAI.SearchDomainsServFailOnAAAA/ipv4_DefaultUDP (0 ms)
+[ RUN      ] AddressFamiliesAI/MockChannelTestAI.SearchDomainsServFailOnAAAA/ipv4_ForceTCP
+[       OK ] AddressFamiliesAI/MockChannelTestAI.SearchDomainsServFailOnAAAA/ipv4_ForceTCP (0 ms)
+[ RUN      ] AddressFamiliesAI/MockChannelTestAI.SearchDomainsServFailOnAAAA/ipv6_DefaultUDP
+[       OK ] AddressFamiliesAI/MockChannelTestAI.SearchDomainsServFailOnAAAA/ipv6_DefaultUDP (0 ms)
+[ RUN      ] AddressFamiliesAI/MockChannelTestAI.SearchDomainsServFailOnAAAA/ipv6_ForceTCP
+[       OK ] AddressFamiliesAI/MockChannelTestAI.SearchDomainsServFailOnAAAA/ipv6_ForceTCP (0 ms)
+[ RUN      ] AddressFamiliesAI/MockChannelTestAI.FamilyV4ServiceName/ipv4_DefaultUDP
+[       OK ] AddressFamiliesAI/MockChannelTestAI.FamilyV4ServiceName/ipv4_DefaultUDP (0 ms)
+[ RUN      ] AddressFamiliesAI/MockChannelTestAI.FamilyV4ServiceName/ipv4_ForceTCP
+[       OK ] AddressFamiliesAI/MockChannelTestAI.FamilyV4ServiceName/ipv4_ForceTCP (0 ms)
+[ RUN      ] AddressFamiliesAI/MockChannelTestAI.FamilyV4ServiceName/ipv6_DefaultUDP
+[       OK ] AddressFamiliesAI/MockChannelTestAI.FamilyV4ServiceName/ipv6_DefaultUDP (0 ms)
+[ RUN      ] AddressFamiliesAI/MockChannelTestAI.FamilyV4ServiceName/ipv6_ForceTCP
+[       OK ] AddressFamiliesAI/MockChannelTestAI.FamilyV4ServiceName/ipv6_ForceTCP (0 ms)
+[----------] 36 tests from AddressFamiliesAI/MockChannelTestAI (414 ms total)
+
+[----------] 4 tests from AddressFamiliesAI/MockEDNSChannelTestAI
+[ RUN      ] AddressFamiliesAI/MockEDNSChannelTestAI.RetryWithoutEDNS/ipv4_DefaultUDP
+[       OK ] AddressFamiliesAI/MockEDNSChannelTestAI.RetryWithoutEDNS/ipv4_DefaultUDP (0 ms)
+[ RUN      ] AddressFamiliesAI/MockEDNSChannelTestAI.RetryWithoutEDNS/ipv4_ForceTCP
+[       OK ] AddressFamiliesAI/MockEDNSChannelTestAI.RetryWithoutEDNS/ipv4_ForceTCP (0 ms)
+[ RUN      ] AddressFamiliesAI/MockEDNSChannelTestAI.RetryWithoutEDNS/ipv6_DefaultUDP
+[       OK ] AddressFamiliesAI/MockEDNSChannelTestAI.RetryWithoutEDNS/ipv6_DefaultUDP (0 ms)
+[ RUN      ] AddressFamiliesAI/MockEDNSChannelTestAI.RetryWithoutEDNS/ipv6_ForceTCP
+[       OK ] AddressFamiliesAI/MockEDNSChannelTestAI.RetryWithoutEDNS/ipv6_ForceTCP (0 ms)
+[----------] 4 tests from AddressFamiliesAI/MockEDNSChannelTestAI (1 ms total)
+
+[----------] 12 tests from TransportModesAI/NoRotateMultiMockTestAI
+[ RUN      ] TransportModesAI/NoRotateMultiMockTestAI.v4Worksv6Timesout/ipv4_DefaultUDP
+[       OK ] TransportModesAI/NoRotateMultiMockTestAI.v4Worksv6Timesout/ipv4_DefaultUDP (251 ms)
+[ RUN      ] TransportModesAI/NoRotateMultiMockTestAI.v4Worksv6Timesout/ipv4_ForceTCP
+[       OK ] TransportModesAI/NoRotateMultiMockTestAI.v4Worksv6Timesout/ipv4_ForceTCP (252 ms)
+[ RUN      ] TransportModesAI/NoRotateMultiMockTestAI.v4Worksv6Timesout/ipv6_DefaultUDP
+[       OK ] TransportModesAI/NoRotateMultiMockTestAI.v4Worksv6Timesout/ipv6_DefaultUDP (252 ms)
+[ RUN      ] TransportModesAI/NoRotateMultiMockTestAI.v4Worksv6Timesout/ipv6_ForceTCP
+[       OK ] TransportModesAI/NoRotateMultiMockTestAI.v4Worksv6Timesout/ipv6_ForceTCP (252 ms)
+[ RUN      ] TransportModesAI/NoRotateMultiMockTestAI.v6Worksv4TimesoutFirst/ipv4_DefaultUDP
+[       OK ] TransportModesAI/NoRotateMultiMockTestAI.v6Worksv4TimesoutFirst/ipv4_DefaultUDP (253 ms)
+[ RUN      ] TransportModesAI/NoRotateMultiMockTestAI.v6Worksv4TimesoutFirst/ipv4_ForceTCP
+[       OK ] TransportModesAI/NoRotateMultiMockTestAI.v6Worksv4TimesoutFirst/ipv4_ForceTCP (253 ms)
+[ RUN      ] TransportModesAI/NoRotateMultiMockTestAI.v6Worksv4TimesoutFirst/ipv6_DefaultUDP
+[       OK ] TransportModesAI/NoRotateMultiMockTestAI.v6Worksv4TimesoutFirst/ipv6_DefaultUDP (251 ms)
+[ RUN      ] TransportModesAI/NoRotateMultiMockTestAI.v6Worksv4TimesoutFirst/ipv6_ForceTCP
+[       OK ] TransportModesAI/NoRotateMultiMockTestAI.v6Worksv4TimesoutFirst/ipv6_ForceTCP (252 ms)
+[ RUN      ] TransportModesAI/NoRotateMultiMockTestAI.ThirdServer/ipv4_DefaultUDP
+[       OK ] TransportModesAI/NoRotateMultiMockTestAI.ThirdServer/ipv4_DefaultUDP (6 ms)
+[ RUN      ] TransportModesAI/NoRotateMultiMockTestAI.ThirdServer/ipv4_ForceTCP
+[       OK ] TransportModesAI/NoRotateMultiMockTestAI.ThirdServer/ipv4_ForceTCP (8 ms)
+[ RUN      ] TransportModesAI/NoRotateMultiMockTestAI.ThirdServer/ipv6_DefaultUDP
+[       OK ] TransportModesAI/NoRotateMultiMockTestAI.ThirdServer/ipv6_DefaultUDP (4 ms)
+[ RUN      ] TransportModesAI/NoRotateMultiMockTestAI.ThirdServer/ipv6_ForceTCP
+[       OK ] TransportModesAI/NoRotateMultiMockTestAI.ThirdServer/ipv6_ForceTCP (4 ms)
+[----------] 12 tests from TransportModesAI/NoRotateMultiMockTestAI (2046 ms total)
+
+[----------] 42 tests from AddressFamilies/MockUDPEventThreadTest
+[ RUN      ] AddressFamilies/MockUDPEventThreadTest.GetHostByNameParallelLookups/EPOLL_ipv4
+[       OK ] AddressFamilies/MockUDPEventThreadTest.GetHostByNameParallelLookups/EPOLL_ipv4 (22 ms)
+[ RUN      ] AddressFamilies/MockUDPEventThreadTest.GetHostByNameParallelLookups/EPOLL_ipv6
+[       OK ] AddressFamilies/MockUDPEventThreadTest.GetHostByNameParallelLookups/EPOLL_ipv6 (2 ms)
+[ RUN      ] AddressFamilies/MockUDPEventThreadTest.GetHostByNameParallelLookups/POLL_ipv4
+[       OK ] AddressFamilies/MockUDPEventThreadTest.GetHostByNameParallelLookups/POLL_ipv4 (1 ms)
+[ RUN      ] AddressFamilies/MockUDPEventThreadTest.GetHostByNameParallelLookups/POLL_ipv6
+[       OK ] AddressFamilies/MockUDPEventThreadTest.GetHostByNameParallelLookups/POLL_ipv6 (22 ms)
+[ RUN      ] AddressFamilies/MockUDPEventThreadTest.GetHostByNameParallelLookups/SELECT_ipv4
+[       OK ] AddressFamilies/MockUDPEventThreadTest.GetHostByNameParallelLookups/SELECT_ipv4 (23 ms)
+[ RUN      ] AddressFamilies/MockUDPEventThreadTest.GetHostByNameParallelLookups/SELECT_ipv6
+[       OK ] AddressFamilies/MockUDPEventThreadTest.GetHostByNameParallelLookups/SELECT_ipv6 (26 ms)
+[ RUN      ] AddressFamilies/MockUDPEventThreadTest.BadLoopbackServerNoTimeouts/EPOLL_ipv4
+[       OK ] AddressFamilies/MockUDPEventThreadTest.BadLoopbackServerNoTimeouts/EPOLL_ipv4 (8 ms)
+[ RUN      ] AddressFamilies/MockUDPEventThreadTest.BadLoopbackServerNoTimeouts/EPOLL_ipv6
+[       OK ] AddressFamilies/MockUDPEventThreadTest.BadLoopbackServerNoTimeouts/EPOLL_ipv6 (7 ms)
+[ RUN      ] AddressFamilies/MockUDPEventThreadTest.BadLoopbackServerNoTimeouts/POLL_ipv4
+[       OK ] AddressFamilies/MockUDPEventThreadTest.BadLoopbackServerNoTimeouts/POLL_ipv4 (5 ms)
+[ RUN      ] AddressFamilies/MockUDPEventThreadTest.BadLoopbackServerNoTimeouts/POLL_ipv6
+[       OK ] AddressFamilies/MockUDPEventThreadTest.BadLoopbackServerNoTimeouts/POLL_ipv6 (4 ms)
+[ RUN      ] AddressFamilies/MockUDPEventThreadTest.BadLoopbackServerNoTimeouts/SELECT_ipv4
+[       OK ] AddressFamilies/MockUDPEventThreadTest.BadLoopbackServerNoTimeouts/SELECT_ipv4 (3 ms)
+[ RUN      ] AddressFamilies/MockUDPEventThreadTest.BadLoopbackServerNoTimeouts/SELECT_ipv6
+[       OK ] AddressFamilies/MockUDPEventThreadTest.BadLoopbackServerNoTimeouts/SELECT_ipv6 (3 ms)
+[ RUN      ] AddressFamilies/MockUDPEventThreadTest.DownServer/EPOLL_ipv4
+[       OK ] AddressFamilies/MockUDPEventThreadTest.DownServer/EPOLL_ipv4 (3031 ms)
+[ RUN      ] AddressFamilies/MockUDPEventThreadTest.DownServer/EPOLL_ipv6
+[       OK ] AddressFamilies/MockUDPEventThreadTest.DownServer/EPOLL_ipv6 (2963 ms)
+[ RUN      ] AddressFamilies/MockUDPEventThreadTest.DownServer/POLL_ipv4
+[       OK ] AddressFamilies/MockUDPEventThreadTest.DownServer/POLL_ipv4 (2909 ms)
+[ RUN      ] AddressFamilies/MockUDPEventThreadTest.DownServer/POLL_ipv6
+[       OK ] AddressFamilies/MockUDPEventThreadTest.DownServer/POLL_ipv6 (3282 ms)
+[ RUN      ] AddressFamilies/MockUDPEventThreadTest.DownServer/SELECT_ipv4
+[       OK ] AddressFamilies/MockUDPEventThreadTest.DownServer/SELECT_ipv4 (2809 ms)
+[ RUN      ] AddressFamilies/MockUDPEventThreadTest.DownServer/SELECT_ipv6
+[       OK ] AddressFamilies/MockUDPEventThreadTest.DownServer/SELECT_ipv6 (2594 ms)
+[ RUN      ] AddressFamilies/MockUDPEventThreadTest.TruncationRetry/EPOLL_ipv4
+[       OK ] AddressFamilies/MockUDPEventThreadTest.TruncationRetry/EPOLL_ipv4 (6 ms)
+[ RUN      ] AddressFamilies/MockUDPEventThreadTest.TruncationRetry/EPOLL_ipv6
+[       OK ] AddressFamilies/MockUDPEventThreadTest.TruncationRetry/EPOLL_ipv6 (7 ms)
+[ RUN      ] AddressFamilies/MockUDPEventThreadTest.TruncationRetry/POLL_ipv4
+[       OK ] AddressFamilies/MockUDPEventThreadTest.TruncationRetry/POLL_ipv4 (6 ms)
+[ RUN      ] AddressFamilies/MockUDPEventThreadTest.TruncationRetry/POLL_ipv6
+[       OK ] AddressFamilies/MockUDPEventThreadTest.TruncationRetry/POLL_ipv6 (6 ms)
+[ RUN      ] AddressFamilies/MockUDPEventThreadTest.TruncationRetry/SELECT_ipv4
+[       OK ] AddressFamilies/MockUDPEventThreadTest.TruncationRetry/SELECT_ipv4 (3 ms)
+[ RUN      ] AddressFamilies/MockUDPEventThreadTest.TruncationRetry/SELECT_ipv6
+[       OK ] AddressFamilies/MockUDPEventThreadTest.TruncationRetry/SELECT_ipv6 (3 ms)
+[ RUN      ] AddressFamilies/MockUDPEventThreadTest.SearchDomainsWithResentReply/EPOLL_ipv4
+[       OK ] AddressFamilies/MockUDPEventThreadTest.SearchDomainsWithResentReply/EPOLL_ipv4 (277 ms)
+[ RUN      ] AddressFamilies/MockUDPEventThreadTest.SearchDomainsWithResentReply/EPOLL_ipv6
+[       OK ] AddressFamilies/MockUDPEventThreadTest.SearchDomainsWithResentReply/EPOLL_ipv6 (279 ms)
+[ RUN      ] AddressFamilies/MockUDPEventThreadTest.SearchDomainsWithResentReply/POLL_ipv4
+[       OK ] AddressFamilies/MockUDPEventThreadTest.SearchDomainsWithResentReply/POLL_ipv4 (279 ms)
+[ RUN      ] AddressFamilies/MockUDPEventThreadTest.SearchDomainsWithResentReply/POLL_ipv6
+[       OK ] AddressFamilies/MockUDPEventThreadTest.SearchDomainsWithResentReply/POLL_ipv6 (279 ms)
+[ RUN      ] AddressFamilies/MockUDPEventThreadTest.SearchDomainsWithResentReply/SELECT_ipv4
+[       OK ] AddressFamilies/MockUDPEventThreadTest.SearchDomainsWithResentReply/SELECT_ipv4 (278 ms)
+[ RUN      ] AddressFamilies/MockUDPEventThreadTest.SearchDomainsWithResentReply/SELECT_ipv6
+[       OK ] AddressFamilies/MockUDPEventThreadTest.SearchDomainsWithResentReply/SELECT_ipv6 (277 ms)
+[ RUN      ] AddressFamilies/MockUDPEventThreadTest.Resend/EPOLL_ipv4
+[       OK ] AddressFamilies/MockUDPEventThreadTest.Resend/EPOLL_ipv4 (680 ms)
+[ RUN      ] AddressFamilies/MockUDPEventThreadTest.Resend/EPOLL_ipv6
+[       OK ] AddressFamilies/MockUDPEventThreadTest.Resend/EPOLL_ipv6 (625 ms)
+[ RUN      ] AddressFamilies/MockUDPEventThreadTest.Resend/POLL_ipv4
+[       OK ] AddressFamilies/MockUDPEventThreadTest.Resend/POLL_ipv4 (559 ms)
+[ RUN      ] AddressFamilies/MockUDPEventThreadTest.Resend/POLL_ipv6
+[       OK ] AddressFamilies/MockUDPEventThreadTest.Resend/POLL_ipv6 (611 ms)
+[ RUN      ] AddressFamilies/MockUDPEventThreadTest.Resend/SELECT_ipv4
+[       OK ] AddressFamilies/MockUDPEventThreadTest.Resend/SELECT_ipv4 (766 ms)
+[ RUN      ] AddressFamilies/MockUDPEventThreadTest.Resend/SELECT_ipv6
+[       OK ] AddressFamilies/MockUDPEventThreadTest.Resend/SELECT_ipv6 (541 ms)
+[ RUN      ] AddressFamilies/MockUDPEventThreadTest.CancelLater/EPOLL_ipv4
+[       OK ] AddressFamilies/MockUDPEventThreadTest.CancelLater/EPOLL_ipv4 (274 ms)
+[ RUN      ] AddressFamilies/MockUDPEventThreadTest.CancelLater/EPOLL_ipv6
+[       OK ] AddressFamilies/MockUDPEventThreadTest.CancelLater/EPOLL_ipv6 (253 ms)
+[ RUN      ] AddressFamilies/MockUDPEventThreadTest.CancelLater/POLL_ipv4
+[       OK ] AddressFamilies/MockUDPEventThreadTest.CancelLater/POLL_ipv4 (254 ms)
+[ RUN      ] AddressFamilies/MockUDPEventThreadTest.CancelLater/POLL_ipv6
+[       OK ] AddressFamilies/MockUDPEventThreadTest.CancelLater/POLL_ipv6 (255 ms)
+[ RUN      ] AddressFamilies/MockUDPEventThreadTest.CancelLater/SELECT_ipv4
+[       OK ] AddressFamilies/MockUDPEventThreadTest.CancelLater/SELECT_ipv4 (256 ms)
+[ RUN      ] AddressFamilies/MockUDPEventThreadTest.CancelLater/SELECT_ipv6
+[       OK ] AddressFamilies/MockUDPEventThreadTest.CancelLater/SELECT_ipv6 (253 ms)
+[----------] 42 tests from AddressFamilies/MockUDPEventThreadTest (24772 ms total)
+
+[----------] 336 tests from AddressFamilies/MockEventThreadTest
+[ RUN      ] AddressFamilies/MockEventThreadTest.SockCallback/EPOLL_ipv4_DefaultUDP
+[       OK ] AddressFamilies/MockEventThreadTest.SockCallback/EPOLL_ipv4_DefaultUDP (21 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.SockCallback/EPOLL_ipv4_ForceTCP
+[       OK ] AddressFamilies/MockEventThreadTest.SockCallback/EPOLL_ipv4_ForceTCP (1 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.SockCallback/EPOLL_ipv6_DefaultUDP
+[       OK ] AddressFamilies/MockEventThreadTest.SockCallback/EPOLL_ipv6_DefaultUDP (21 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.SockCallback/EPOLL_ipv6_ForceTCP
+[       OK ] AddressFamilies/MockEventThreadTest.SockCallback/EPOLL_ipv6_ForceTCP (1 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.SockCallback/POLL_ipv4_DefaultUDP
+[       OK ] AddressFamilies/MockEventThreadTest.SockCallback/POLL_ipv4_DefaultUDP (21 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.SockCallback/POLL_ipv4_ForceTCP
+[       OK ] AddressFamilies/MockEventThreadTest.SockCallback/POLL_ipv4_ForceTCP (1 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.SockCallback/POLL_ipv6_DefaultUDP
+[       OK ] AddressFamilies/MockEventThreadTest.SockCallback/POLL_ipv6_DefaultUDP (42 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.SockCallback/POLL_ipv6_ForceTCP
+[       OK ] AddressFamilies/MockEventThreadTest.SockCallback/POLL_ipv6_ForceTCP (19 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.SockCallback/SELECT_ipv4_DefaultUDP
+[       OK ] AddressFamilies/MockEventThreadTest.SockCallback/SELECT_ipv4_DefaultUDP (24 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.SockCallback/SELECT_ipv4_ForceTCP
+[       OK ] AddressFamilies/MockEventThreadTest.SockCallback/SELECT_ipv4_ForceTCP (3 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.SockCallback/SELECT_ipv6_DefaultUDP
+[       OK ] AddressFamilies/MockEventThreadTest.SockCallback/SELECT_ipv6_DefaultUDP (43 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.SockCallback/SELECT_ipv6_ForceTCP
+[       OK ] AddressFamilies/MockEventThreadTest.SockCallback/SELECT_ipv6_ForceTCP (5 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.SockFailCallback/EPOLL_ipv4_DefaultUDP
+[       OK ] AddressFamilies/MockEventThreadTest.SockFailCallback/EPOLL_ipv4_DefaultUDP (3 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.SockFailCallback/EPOLL_ipv4_ForceTCP
+[       OK ] AddressFamilies/MockEventThreadTest.SockFailCallback/EPOLL_ipv4_ForceTCP (3 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.SockFailCallback/EPOLL_ipv6_DefaultUDP
+[       OK ] AddressFamilies/MockEventThreadTest.SockFailCallback/EPOLL_ipv6_DefaultUDP (3 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.SockFailCallback/EPOLL_ipv6_ForceTCP
+[       OK ] AddressFamilies/MockEventThreadTest.SockFailCallback/EPOLL_ipv6_ForceTCP (4 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.SockFailCallback/POLL_ipv4_DefaultUDP
+[       OK ] AddressFamilies/MockEventThreadTest.SockFailCallback/POLL_ipv4_DefaultUDP (3 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.SockFailCallback/POLL_ipv4_ForceTCP
+[       OK ] AddressFamilies/MockEventThreadTest.SockFailCallback/POLL_ipv4_ForceTCP (3 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.SockFailCallback/POLL_ipv6_DefaultUDP
+[       OK ] AddressFamilies/MockEventThreadTest.SockFailCallback/POLL_ipv6_DefaultUDP (2 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.SockFailCallback/POLL_ipv6_ForceTCP
+[       OK ] AddressFamilies/MockEventThreadTest.SockFailCallback/POLL_ipv6_ForceTCP (1 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.SockFailCallback/SELECT_ipv4_DefaultUDP
+[       OK ] AddressFamilies/MockEventThreadTest.SockFailCallback/SELECT_ipv4_DefaultUDP (1 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.SockFailCallback/SELECT_ipv4_ForceTCP
+[       OK ] AddressFamilies/MockEventThreadTest.SockFailCallback/SELECT_ipv4_ForceTCP (1 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.SockFailCallback/SELECT_ipv6_DefaultUDP
+[       OK ] AddressFamilies/MockEventThreadTest.SockFailCallback/SELECT_ipv6_DefaultUDP (1 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.SockFailCallback/SELECT_ipv6_ForceTCP
+[       OK ] AddressFamilies/MockEventThreadTest.SockFailCallback/SELECT_ipv6_ForceTCP (23 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.ReInit/EPOLL_ipv4_DefaultUDP
+[       OK ] AddressFamilies/MockEventThreadTest.ReInit/EPOLL_ipv4_DefaultUDP (21 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.ReInit/EPOLL_ipv4_ForceTCP
+[       OK ] AddressFamilies/MockEventThreadTest.ReInit/EPOLL_ipv4_ForceTCP (17 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.ReInit/EPOLL_ipv6_DefaultUDP
+[       OK ] AddressFamilies/MockEventThreadTest.ReInit/EPOLL_ipv6_DefaultUDP (22 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.ReInit/EPOLL_ipv6_ForceTCP
+[       OK ] AddressFamilies/MockEventThreadTest.ReInit/EPOLL_ipv6_ForceTCP (2 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.ReInit/POLL_ipv4_DefaultUDP
+[       OK ] AddressFamilies/MockEventThreadTest.ReInit/POLL_ipv4_DefaultUDP (22 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.ReInit/POLL_ipv4_ForceTCP
+[       OK ] AddressFamilies/MockEventThreadTest.ReInit/POLL_ipv4_ForceTCP (2 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.ReInit/POLL_ipv6_DefaultUDP
+[       OK ] AddressFamilies/MockEventThreadTest.ReInit/POLL_ipv6_DefaultUDP (22 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.ReInit/POLL_ipv6_ForceTCP
+[       OK ] AddressFamilies/MockEventThreadTest.ReInit/POLL_ipv6_ForceTCP (1 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.ReInit/SELECT_ipv4_DefaultUDP
+[       OK ] AddressFamilies/MockEventThreadTest.ReInit/SELECT_ipv4_DefaultUDP (21 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.ReInit/SELECT_ipv4_ForceTCP
+[       OK ] AddressFamilies/MockEventThreadTest.ReInit/SELECT_ipv4_ForceTCP (1 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.ReInit/SELECT_ipv6_DefaultUDP
+[       OK ] AddressFamilies/MockEventThreadTest.ReInit/SELECT_ipv6_DefaultUDP (21 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.ReInit/SELECT_ipv6_ForceTCP
+[       OK ] AddressFamilies/MockEventThreadTest.ReInit/SELECT_ipv6_ForceTCP (1 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.SearchDomains/EPOLL_ipv4_DefaultUDP
+[       OK ] AddressFamilies/MockEventThreadTest.SearchDomains/EPOLL_ipv4_DefaultUDP (22 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.SearchDomains/EPOLL_ipv4_ForceTCP
+[       OK ] AddressFamilies/MockEventThreadTest.SearchDomains/EPOLL_ipv4_ForceTCP (15 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.SearchDomains/EPOLL_ipv6_DefaultUDP
+[       OK ] AddressFamilies/MockEventThreadTest.SearchDomains/EPOLL_ipv6_DefaultUDP (22 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.SearchDomains/EPOLL_ipv6_ForceTCP
+[       OK ] AddressFamilies/MockEventThreadTest.SearchDomains/EPOLL_ipv6_ForceTCP (17 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.SearchDomains/POLL_ipv4_DefaultUDP
+[       OK ] AddressFamilies/MockEventThreadTest.SearchDomains/POLL_ipv4_DefaultUDP (22 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.SearchDomains/POLL_ipv4_ForceTCP
+[       OK ] AddressFamilies/MockEventThreadTest.SearchDomains/POLL_ipv4_ForceTCP (17 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.SearchDomains/POLL_ipv6_DefaultUDP
+[       OK ] AddressFamilies/MockEventThreadTest.SearchDomains/POLL_ipv6_DefaultUDP (44 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.SearchDomains/POLL_ipv6_ForceTCP
+[       OK ] AddressFamilies/MockEventThreadTest.SearchDomains/POLL_ipv6_ForceTCP (23 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.SearchDomains/SELECT_ipv4_DefaultUDP
+[       OK ] AddressFamilies/MockEventThreadTest.SearchDomains/SELECT_ipv4_DefaultUDP (39 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.SearchDomains/SELECT_ipv4_ForceTCP
+[       OK ] AddressFamilies/MockEventThreadTest.SearchDomains/SELECT_ipv4_ForceTCP (20 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.SearchDomains/SELECT_ipv6_DefaultUDP
+[       OK ] AddressFamilies/MockEventThreadTest.SearchDomains/SELECT_ipv6_DefaultUDP (43 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.SearchDomains/SELECT_ipv6_ForceTCP
+[       OK ] AddressFamilies/MockEventThreadTest.SearchDomains/SELECT_ipv6_ForceTCP (15 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.SearchDomainsBare/EPOLL_ipv4_DefaultUDP
+[       OK ] AddressFamilies/MockEventThreadTest.SearchDomainsBare/EPOLL_ipv4_DefaultUDP (27 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.SearchDomainsBare/EPOLL_ipv4_ForceTCP
+[       OK ] AddressFamilies/MockEventThreadTest.SearchDomainsBare/EPOLL_ipv4_ForceTCP (16 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.SearchDomainsBare/EPOLL_ipv6_DefaultUDP
+[       OK ] AddressFamilies/MockEventThreadTest.SearchDomainsBare/EPOLL_ipv6_DefaultUDP (35 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.SearchDomainsBare/EPOLL_ipv6_ForceTCP
+[       OK ] AddressFamilies/MockEventThreadTest.SearchDomainsBare/EPOLL_ipv6_ForceTCP (20 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.SearchDomainsBare/POLL_ipv4_DefaultUDP
+[       OK ] AddressFamilies/MockEventThreadTest.SearchDomainsBare/POLL_ipv4_DefaultUDP (35 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.SearchDomainsBare/POLL_ipv4_ForceTCP
+[       OK ] AddressFamilies/MockEventThreadTest.SearchDomainsBare/POLL_ipv4_ForceTCP (27 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.SearchDomainsBare/POLL_ipv6_DefaultUDP
+[       OK ] AddressFamilies/MockEventThreadTest.SearchDomainsBare/POLL_ipv6_DefaultUDP (40 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.SearchDomainsBare/POLL_ipv6_ForceTCP
+[       OK ] AddressFamilies/MockEventThreadTest.SearchDomainsBare/POLL_ipv6_ForceTCP (8 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.SearchDomainsBare/SELECT_ipv4_DefaultUDP
+[       OK ] AddressFamilies/MockEventThreadTest.SearchDomainsBare/SELECT_ipv4_DefaultUDP (27 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.SearchDomainsBare/SELECT_ipv4_ForceTCP
+[       OK ] AddressFamilies/MockEventThreadTest.SearchDomainsBare/SELECT_ipv4_ForceTCP (22 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.SearchDomainsBare/SELECT_ipv6_DefaultUDP
+[       OK ] AddressFamilies/MockEventThreadTest.SearchDomainsBare/SELECT_ipv6_DefaultUDP (26 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.SearchDomainsBare/SELECT_ipv6_ForceTCP
+[       OK ] AddressFamilies/MockEventThreadTest.SearchDomainsBare/SELECT_ipv6_ForceTCP (5 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.SearchNoDataThenSuccess/EPOLL_ipv4_DefaultUDP
+[       OK ] AddressFamilies/MockEventThreadTest.SearchNoDataThenSuccess/EPOLL_ipv4_DefaultUDP (23 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.SearchNoDataThenSuccess/EPOLL_ipv4_ForceTCP
+[       OK ] AddressFamilies/MockEventThreadTest.SearchNoDataThenSuccess/EPOLL_ipv4_ForceTCP (14 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.SearchNoDataThenSuccess/EPOLL_ipv6_DefaultUDP
+[       OK ] AddressFamilies/MockEventThreadTest.SearchNoDataThenSuccess/EPOLL_ipv6_DefaultUDP (21 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.SearchNoDataThenSuccess/EPOLL_ipv6_ForceTCP
+[       OK ] AddressFamilies/MockEventThreadTest.SearchNoDataThenSuccess/EPOLL_ipv6_ForceTCP (10 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.SearchNoDataThenSuccess/POLL_ipv4_DefaultUDP
+[       OK ] AddressFamilies/MockEventThreadTest.SearchNoDataThenSuccess/POLL_ipv4_DefaultUDP (21 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.SearchNoDataThenSuccess/POLL_ipv4_ForceTCP
+[       OK ] AddressFamilies/MockEventThreadTest.SearchNoDataThenSuccess/POLL_ipv4_ForceTCP (2 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.SearchNoDataThenSuccess/POLL_ipv6_DefaultUDP
+[       OK ] AddressFamilies/MockEventThreadTest.SearchNoDataThenSuccess/POLL_ipv6_DefaultUDP (21 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.SearchNoDataThenSuccess/POLL_ipv6_ForceTCP
+[       OK ] AddressFamilies/MockEventThreadTest.SearchNoDataThenSuccess/POLL_ipv6_ForceTCP (2 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.SearchNoDataThenSuccess/SELECT_ipv4_DefaultUDP
+[       OK ] AddressFamilies/MockEventThreadTest.SearchNoDataThenSuccess/SELECT_ipv4_DefaultUDP (22 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.SearchNoDataThenSuccess/SELECT_ipv4_ForceTCP
+[       OK ] AddressFamilies/MockEventThreadTest.SearchNoDataThenSuccess/SELECT_ipv4_ForceTCP (2 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.SearchNoDataThenSuccess/SELECT_ipv6_DefaultUDP
+[       OK ] AddressFamilies/MockEventThreadTest.SearchNoDataThenSuccess/SELECT_ipv6_DefaultUDP (22 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.SearchNoDataThenSuccess/SELECT_ipv6_ForceTCP
+[       OK ] AddressFamilies/MockEventThreadTest.SearchNoDataThenSuccess/SELECT_ipv6_ForceTCP (2 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.SearchNoDataThenNoDataBare/EPOLL_ipv4_DefaultUDP
+[       OK ] AddressFamilies/MockEventThreadTest.SearchNoDataThenNoDataBare/EPOLL_ipv4_DefaultUDP (23 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.SearchNoDataThenNoDataBare/EPOLL_ipv4_ForceTCP
+[       OK ] AddressFamilies/MockEventThreadTest.SearchNoDataThenNoDataBare/EPOLL_ipv4_ForceTCP (3 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.SearchNoDataThenNoDataBare/EPOLL_ipv6_DefaultUDP
+[       OK ] AddressFamilies/MockEventThreadTest.SearchNoDataThenNoDataBare/EPOLL_ipv6_DefaultUDP (23 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.SearchNoDataThenNoDataBare/EPOLL_ipv6_ForceTCP
+[       OK ] AddressFamilies/MockEventThreadTest.SearchNoDataThenNoDataBare/EPOLL_ipv6_ForceTCP (3 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.SearchNoDataThenNoDataBare/POLL_ipv4_DefaultUDP
+[       OK ] AddressFamilies/MockEventThreadTest.SearchNoDataThenNoDataBare/POLL_ipv4_DefaultUDP (23 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.SearchNoDataThenNoDataBare/POLL_ipv4_ForceTCP
+[       OK ] AddressFamilies/MockEventThreadTest.SearchNoDataThenNoDataBare/POLL_ipv4_ForceTCP (2 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.SearchNoDataThenNoDataBare/POLL_ipv6_DefaultUDP
+[       OK ] AddressFamilies/MockEventThreadTest.SearchNoDataThenNoDataBare/POLL_ipv6_DefaultUDP (22 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.SearchNoDataThenNoDataBare/POLL_ipv6_ForceTCP
+[       OK ] AddressFamilies/MockEventThreadTest.SearchNoDataThenNoDataBare/POLL_ipv6_ForceTCP (3 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.SearchNoDataThenNoDataBare/SELECT_ipv4_DefaultUDP
+[       OK ] AddressFamilies/MockEventThreadTest.SearchNoDataThenNoDataBare/SELECT_ipv4_DefaultUDP (22 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.SearchNoDataThenNoDataBare/SELECT_ipv4_ForceTCP
+[       OK ] AddressFamilies/MockEventThreadTest.SearchNoDataThenNoDataBare/SELECT_ipv4_ForceTCP (2 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.SearchNoDataThenNoDataBare/SELECT_ipv6_DefaultUDP
+[       OK ] AddressFamilies/MockEventThreadTest.SearchNoDataThenNoDataBare/SELECT_ipv6_DefaultUDP (22 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.SearchNoDataThenNoDataBare/SELECT_ipv6_ForceTCP
+[       OK ] AddressFamilies/MockEventThreadTest.SearchNoDataThenNoDataBare/SELECT_ipv6_ForceTCP (2 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.SearchNoDataThenFail/EPOLL_ipv4_DefaultUDP
+[       OK ] AddressFamilies/MockEventThreadTest.SearchNoDataThenFail/EPOLL_ipv4_DefaultUDP (22 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.SearchNoDataThenFail/EPOLL_ipv4_ForceTCP
+[       OK ] AddressFamilies/MockEventThreadTest.SearchNoDataThenFail/EPOLL_ipv4_ForceTCP (18 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.SearchNoDataThenFail/EPOLL_ipv6_DefaultUDP
+[       OK ] AddressFamilies/MockEventThreadTest.SearchNoDataThenFail/EPOLL_ipv6_DefaultUDP (22 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.SearchNoDataThenFail/EPOLL_ipv6_ForceTCP
+[       OK ] AddressFamilies/MockEventThreadTest.SearchNoDataThenFail/EPOLL_ipv6_ForceTCP (17 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.SearchNoDataThenFail/POLL_ipv4_DefaultUDP
+[       OK ] AddressFamilies/MockEventThreadTest.SearchNoDataThenFail/POLL_ipv4_DefaultUDP (22 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.SearchNoDataThenFail/POLL_ipv4_ForceTCP
+[       OK ] AddressFamilies/MockEventThreadTest.SearchNoDataThenFail/POLL_ipv4_ForceTCP (2 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.SearchNoDataThenFail/POLL_ipv6_DefaultUDP
+[       OK ] AddressFamilies/MockEventThreadTest.SearchNoDataThenFail/POLL_ipv6_DefaultUDP (29 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.SearchNoDataThenFail/POLL_ipv6_ForceTCP
+[       OK ] AddressFamilies/MockEventThreadTest.SearchNoDataThenFail/POLL_ipv6_ForceTCP (1 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.SearchNoDataThenFail/SELECT_ipv4_DefaultUDP
+[       OK ] AddressFamilies/MockEventThreadTest.SearchNoDataThenFail/SELECT_ipv4_DefaultUDP (34 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.SearchNoDataThenFail/SELECT_ipv4_ForceTCP
+[       OK ] AddressFamilies/MockEventThreadTest.SearchNoDataThenFail/SELECT_ipv4_ForceTCP (20 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.SearchNoDataThenFail/SELECT_ipv6_DefaultUDP
+[       OK ] AddressFamilies/MockEventThreadTest.SearchNoDataThenFail/SELECT_ipv6_DefaultUDP (22 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.SearchNoDataThenFail/SELECT_ipv6_ForceTCP
+[       OK ] AddressFamilies/MockEventThreadTest.SearchNoDataThenFail/SELECT_ipv6_ForceTCP (2 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.SearchHighNdots/EPOLL_ipv4_DefaultUDP
+[       OK ] AddressFamilies/MockEventThreadTest.SearchHighNdots/EPOLL_ipv4_DefaultUDP (21 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.SearchHighNdots/EPOLL_ipv4_ForceTCP
+[       OK ] AddressFamilies/MockEventThreadTest.SearchHighNdots/EPOLL_ipv4_ForceTCP (17 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.SearchHighNdots/EPOLL_ipv6_DefaultUDP
+[       OK ] AddressFamilies/MockEventThreadTest.SearchHighNdots/EPOLL_ipv6_DefaultUDP (22 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.SearchHighNdots/EPOLL_ipv6_ForceTCP
+[       OK ] AddressFamilies/MockEventThreadTest.SearchHighNdots/EPOLL_ipv6_ForceTCP (2 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.SearchHighNdots/POLL_ipv4_DefaultUDP
+[       OK ] AddressFamilies/MockEventThreadTest.SearchHighNdots/POLL_ipv4_DefaultUDP (38 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.SearchHighNdots/POLL_ipv4_ForceTCP
+[       OK ] AddressFamilies/MockEventThreadTest.SearchHighNdots/POLL_ipv4_ForceTCP (3 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.SearchHighNdots/POLL_ipv6_DefaultUDP
+[       OK ] AddressFamilies/MockEventThreadTest.SearchHighNdots/POLL_ipv6_DefaultUDP (21 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.SearchHighNdots/POLL_ipv6_ForceTCP
+[       OK ] AddressFamilies/MockEventThreadTest.SearchHighNdots/POLL_ipv6_ForceTCP (1 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.SearchHighNdots/SELECT_ipv4_DefaultUDP
+[       OK ] AddressFamilies/MockEventThreadTest.SearchHighNdots/SELECT_ipv4_DefaultUDP (21 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.SearchHighNdots/SELECT_ipv4_ForceTCP
+[       OK ] AddressFamilies/MockEventThreadTest.SearchHighNdots/SELECT_ipv4_ForceTCP (2 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.SearchHighNdots/SELECT_ipv6_DefaultUDP
+[       OK ] AddressFamilies/MockEventThreadTest.SearchHighNdots/SELECT_ipv6_DefaultUDP (22 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.SearchHighNdots/SELECT_ipv6_ForceTCP
+[       OK ] AddressFamilies/MockEventThreadTest.SearchHighNdots/SELECT_ipv6_ForceTCP (3 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.V4WorksV6Timeout/EPOLL_ipv4_DefaultUDP
+[       OK ] AddressFamilies/MockEventThreadTest.V4WorksV6Timeout/EPOLL_ipv4_DefaultUDP (281 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.V4WorksV6Timeout/EPOLL_ipv4_ForceTCP
+[       OK ] AddressFamilies/MockEventThreadTest.V4WorksV6Timeout/EPOLL_ipv4_ForceTCP (268 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.V4WorksV6Timeout/EPOLL_ipv6_DefaultUDP
+[       OK ] AddressFamilies/MockEventThreadTest.V4WorksV6Timeout/EPOLL_ipv6_DefaultUDP (292 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.V4WorksV6Timeout/EPOLL_ipv6_ForceTCP
+[       OK ] AddressFamilies/MockEventThreadTest.V4WorksV6Timeout/EPOLL_ipv6_ForceTCP (266 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.V4WorksV6Timeout/POLL_ipv4_DefaultUDP
+[       OK ] AddressFamilies/MockEventThreadTest.V4WorksV6Timeout/POLL_ipv4_DefaultUDP (283 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.V4WorksV6Timeout/POLL_ipv4_ForceTCP
+[       OK ] AddressFamilies/MockEventThreadTest.V4WorksV6Timeout/POLL_ipv4_ForceTCP (264 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.V4WorksV6Timeout/POLL_ipv6_DefaultUDP
+[       OK ] AddressFamilies/MockEventThreadTest.V4WorksV6Timeout/POLL_ipv6_DefaultUDP (284 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.V4WorksV6Timeout/POLL_ipv6_ForceTCP
+[       OK ] AddressFamilies/MockEventThreadTest.V4WorksV6Timeout/POLL_ipv6_ForceTCP (267 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.V4WorksV6Timeout/SELECT_ipv4_DefaultUDP
+[       OK ] AddressFamilies/MockEventThreadTest.V4WorksV6Timeout/SELECT_ipv4_DefaultUDP (288 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.V4WorksV6Timeout/SELECT_ipv4_ForceTCP
+[       OK ] AddressFamilies/MockEventThreadTest.V4WorksV6Timeout/SELECT_ipv4_ForceTCP (275 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.V4WorksV6Timeout/SELECT_ipv6_DefaultUDP
+[       OK ] AddressFamilies/MockEventThreadTest.V4WorksV6Timeout/SELECT_ipv6_DefaultUDP (287 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.V4WorksV6Timeout/SELECT_ipv6_ForceTCP
+[       OK ] AddressFamilies/MockEventThreadTest.V4WorksV6Timeout/SELECT_ipv6_ForceTCP (258 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.DestroyQuick/EPOLL_ipv4_DefaultUDP
+[       OK ] AddressFamilies/MockEventThreadTest.DestroyQuick/EPOLL_ipv4_DefaultUDP (1 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.DestroyQuick/EPOLL_ipv4_ForceTCP
+[       OK ] AddressFamilies/MockEventThreadTest.DestroyQuick/EPOLL_ipv4_ForceTCP (1 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.DestroyQuick/EPOLL_ipv6_DefaultUDP
+[       OK ] AddressFamilies/MockEventThreadTest.DestroyQuick/EPOLL_ipv6_DefaultUDP (0 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.DestroyQuick/EPOLL_ipv6_ForceTCP
+[       OK ] AddressFamilies/MockEventThreadTest.DestroyQuick/EPOLL_ipv6_ForceTCP (1 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.DestroyQuick/POLL_ipv4_DefaultUDP
+[       OK ] AddressFamilies/MockEventThreadTest.DestroyQuick/POLL_ipv4_DefaultUDP (18 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.DestroyQuick/POLL_ipv4_ForceTCP
+[       OK ] AddressFamilies/MockEventThreadTest.DestroyQuick/POLL_ipv4_ForceTCP (19 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.DestroyQuick/POLL_ipv6_DefaultUDP
+[       OK ] AddressFamilies/MockEventThreadTest.DestroyQuick/POLL_ipv6_DefaultUDP (0 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.DestroyQuick/POLL_ipv6_ForceTCP
+[       OK ] AddressFamilies/MockEventThreadTest.DestroyQuick/POLL_ipv6_ForceTCP (19 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.DestroyQuick/SELECT_ipv4_DefaultUDP
+[       OK ] AddressFamilies/MockEventThreadTest.DestroyQuick/SELECT_ipv4_DefaultUDP (0 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.DestroyQuick/SELECT_ipv4_ForceTCP
+[       OK ] AddressFamilies/MockEventThreadTest.DestroyQuick/SELECT_ipv4_ForceTCP (7 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.DestroyQuick/SELECT_ipv6_DefaultUDP
+[       OK ] AddressFamilies/MockEventThreadTest.DestroyQuick/SELECT_ipv6_DefaultUDP (24 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.DestroyQuick/SELECT_ipv6_ForceTCP
+[       OK ] AddressFamilies/MockEventThreadTest.DestroyQuick/SELECT_ipv6_ForceTCP (1 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.PartialQueryCancel/EPOLL_ipv4_DefaultUDP
+[       OK ] AddressFamilies/MockEventThreadTest.PartialQueryCancel/EPOLL_ipv4_DefaultUDP (120 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.PartialQueryCancel/EPOLL_ipv4_ForceTCP
+[       OK ] AddressFamilies/MockEventThreadTest.PartialQueryCancel/EPOLL_ipv4_ForceTCP (100 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.PartialQueryCancel/EPOLL_ipv6_DefaultUDP
+[       OK ] AddressFamilies/MockEventThreadTest.PartialQueryCancel/EPOLL_ipv6_DefaultUDP (120 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.PartialQueryCancel/EPOLL_ipv6_ForceTCP
+[       OK ] AddressFamilies/MockEventThreadTest.PartialQueryCancel/EPOLL_ipv6_ForceTCP (113 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.PartialQueryCancel/POLL_ipv4_DefaultUDP
+[       OK ] AddressFamilies/MockEventThreadTest.PartialQueryCancel/POLL_ipv4_DefaultUDP (120 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.PartialQueryCancel/POLL_ipv4_ForceTCP
+[       OK ] AddressFamilies/MockEventThreadTest.PartialQueryCancel/POLL_ipv4_ForceTCP (115 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.PartialQueryCancel/POLL_ipv6_DefaultUDP
+[       OK ] AddressFamilies/MockEventThreadTest.PartialQueryCancel/POLL_ipv6_DefaultUDP (121 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.PartialQueryCancel/POLL_ipv6_ForceTCP
+[       OK ] AddressFamilies/MockEventThreadTest.PartialQueryCancel/POLL_ipv6_ForceTCP (117 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.PartialQueryCancel/SELECT_ipv4_DefaultUDP
+[       OK ] AddressFamilies/MockEventThreadTest.PartialQueryCancel/SELECT_ipv4_DefaultUDP (120 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.PartialQueryCancel/SELECT_ipv4_ForceTCP
+[       OK ] AddressFamilies/MockEventThreadTest.PartialQueryCancel/SELECT_ipv4_ForceTCP (100 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.PartialQueryCancel/SELECT_ipv6_DefaultUDP
+[       OK ] AddressFamilies/MockEventThreadTest.PartialQueryCancel/SELECT_ipv6_DefaultUDP (135 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.PartialQueryCancel/SELECT_ipv6_ForceTCP
+[       OK ] AddressFamilies/MockEventThreadTest.PartialQueryCancel/SELECT_ipv6_ForceTCP (100 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.BulkCancel/EPOLL_ipv4_DefaultUDP
+[       OK ] AddressFamilies/MockEventThreadTest.BulkCancel/EPOLL_ipv4_DefaultUDP (31 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.BulkCancel/EPOLL_ipv4_ForceTCP
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+[       OK ] AddressFamilies/MockEventThreadTest.BulkCancel/EPOLL_ipv4_ForceTCP (27 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.BulkCancel/EPOLL_ipv6_DefaultUDP
+[       OK ] AddressFamilies/MockEventThreadTest.BulkCancel/EPOLL_ipv6_DefaultUDP (27 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.BulkCancel/EPOLL_ipv6_ForceTCP
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+[       OK ] AddressFamilies/MockEventThreadTest.BulkCancel/EPOLL_ipv6_ForceTCP (13 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.BulkCancel/POLL_ipv4_DefaultUDP
+[       OK ] AddressFamilies/MockEventThreadTest.BulkCancel/POLL_ipv4_DefaultUDP (30 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.BulkCancel/POLL_ipv4_ForceTCP
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+[       OK ] AddressFamilies/MockEventThreadTest.BulkCancel/POLL_ipv4_ForceTCP (23 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.BulkCancel/POLL_ipv6_DefaultUDP
+[       OK ] AddressFamilies/MockEventThreadTest.BulkCancel/POLL_ipv6_DefaultUDP (32 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.BulkCancel/POLL_ipv6_ForceTCP
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+[       OK ] AddressFamilies/MockEventThreadTest.BulkCancel/POLL_ipv6_ForceTCP (31 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.BulkCancel/SELECT_ipv4_DefaultUDP
+[       OK ] AddressFamilies/MockEventThreadTest.BulkCancel/SELECT_ipv4_DefaultUDP (27 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.BulkCancel/SELECT_ipv4_ForceTCP
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+[       OK ] AddressFamilies/MockEventThreadTest.BulkCancel/SELECT_ipv4_ForceTCP (15 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.BulkCancel/SELECT_ipv6_DefaultUDP
+[       OK ] AddressFamilies/MockEventThreadTest.BulkCancel/SELECT_ipv6_DefaultUDP (15 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.BulkCancel/SELECT_ipv6_ForceTCP
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+Failed to send full reply, rc=-1
+[       OK ] AddressFamilies/MockEventThreadTest.BulkCancel/SELECT_ipv6_ForceTCP (25 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.UnspecifiedFamilyV6/EPOLL_ipv4_DefaultUDP
+[       OK ] AddressFamilies/MockEventThreadTest.UnspecifiedFamilyV6/EPOLL_ipv4_DefaultUDP (22 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.UnspecifiedFamilyV6/EPOLL_ipv4_ForceTCP
+[       OK ] AddressFamilies/MockEventThreadTest.UnspecifiedFamilyV6/EPOLL_ipv4_ForceTCP (17 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.UnspecifiedFamilyV6/EPOLL_ipv6_DefaultUDP
+[       OK ] AddressFamilies/MockEventThreadTest.UnspecifiedFamilyV6/EPOLL_ipv6_DefaultUDP (21 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.UnspecifiedFamilyV6/EPOLL_ipv6_ForceTCP
+[       OK ] AddressFamilies/MockEventThreadTest.UnspecifiedFamilyV6/EPOLL_ipv6_ForceTCP (18 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.UnspecifiedFamilyV6/POLL_ipv4_DefaultUDP
+[       OK ] AddressFamilies/MockEventThreadTest.UnspecifiedFamilyV6/POLL_ipv4_DefaultUDP (1 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.UnspecifiedFamilyV6/POLL_ipv4_ForceTCP
+[       OK ] AddressFamilies/MockEventThreadTest.UnspecifiedFamilyV6/POLL_ipv4_ForceTCP (1 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.UnspecifiedFamilyV6/POLL_ipv6_DefaultUDP
+[       OK ] AddressFamilies/MockEventThreadTest.UnspecifiedFamilyV6/POLL_ipv6_DefaultUDP (21 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.UnspecifiedFamilyV6/POLL_ipv6_ForceTCP
+[       OK ] AddressFamilies/MockEventThreadTest.UnspecifiedFamilyV6/POLL_ipv6_ForceTCP (1 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.UnspecifiedFamilyV6/SELECT_ipv4_DefaultUDP
+[       OK ] AddressFamilies/MockEventThreadTest.UnspecifiedFamilyV6/SELECT_ipv4_DefaultUDP (21 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.UnspecifiedFamilyV6/SELECT_ipv4_ForceTCP
+[       OK ] AddressFamilies/MockEventThreadTest.UnspecifiedFamilyV6/SELECT_ipv4_ForceTCP (2 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.UnspecifiedFamilyV6/SELECT_ipv6_DefaultUDP
+[       OK ] AddressFamilies/MockEventThreadTest.UnspecifiedFamilyV6/SELECT_ipv6_DefaultUDP (1 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.UnspecifiedFamilyV6/SELECT_ipv6_ForceTCP
+[       OK ] AddressFamilies/MockEventThreadTest.UnspecifiedFamilyV6/SELECT_ipv6_ForceTCP (15 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.UnspecifiedFamilyV4/EPOLL_ipv4_DefaultUDP
+[       OK ] AddressFamilies/MockEventThreadTest.UnspecifiedFamilyV4/EPOLL_ipv4_DefaultUDP (5 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.UnspecifiedFamilyV4/EPOLL_ipv4_ForceTCP
+[       OK ] AddressFamilies/MockEventThreadTest.UnspecifiedFamilyV4/EPOLL_ipv4_ForceTCP (21 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.UnspecifiedFamilyV4/EPOLL_ipv6_DefaultUDP
+[       OK ] AddressFamilies/MockEventThreadTest.UnspecifiedFamilyV4/EPOLL_ipv6_DefaultUDP (6 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.UnspecifiedFamilyV4/EPOLL_ipv6_ForceTCP
+[       OK ] AddressFamilies/MockEventThreadTest.UnspecifiedFamilyV4/EPOLL_ipv6_ForceTCP (5 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.UnspecifiedFamilyV4/POLL_ipv4_DefaultUDP
+[       OK ] AddressFamilies/MockEventThreadTest.UnspecifiedFamilyV4/POLL_ipv4_DefaultUDP (19 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.UnspecifiedFamilyV4/POLL_ipv4_ForceTCP
+[       OK ] AddressFamilies/MockEventThreadTest.UnspecifiedFamilyV4/POLL_ipv4_ForceTCP (3 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.UnspecifiedFamilyV4/POLL_ipv6_DefaultUDP
+[       OK ] AddressFamilies/MockEventThreadTest.UnspecifiedFamilyV4/POLL_ipv6_DefaultUDP (3 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.UnspecifiedFamilyV4/POLL_ipv6_ForceTCP
+[       OK ] AddressFamilies/MockEventThreadTest.UnspecifiedFamilyV4/POLL_ipv6_ForceTCP (3 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.UnspecifiedFamilyV4/SELECT_ipv4_DefaultUDP
+[       OK ] AddressFamilies/MockEventThreadTest.UnspecifiedFamilyV4/SELECT_ipv4_DefaultUDP (2 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.UnspecifiedFamilyV4/SELECT_ipv4_ForceTCP
+[       OK ] AddressFamilies/MockEventThreadTest.UnspecifiedFamilyV4/SELECT_ipv4_ForceTCP (18 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.UnspecifiedFamilyV4/SELECT_ipv6_DefaultUDP
+[       OK ] AddressFamilies/MockEventThreadTest.UnspecifiedFamilyV4/SELECT_ipv6_DefaultUDP (35 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.UnspecifiedFamilyV4/SELECT_ipv6_ForceTCP
+[       OK ] AddressFamilies/MockEventThreadTest.UnspecifiedFamilyV4/SELECT_ipv6_ForceTCP (16 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.UnspecifiedFamilyNoData/EPOLL_ipv4_DefaultUDP
+[       OK ] AddressFamilies/MockEventThreadTest.UnspecifiedFamilyNoData/EPOLL_ipv4_DefaultUDP (35 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.UnspecifiedFamilyNoData/EPOLL_ipv4_ForceTCP
+[       OK ] AddressFamilies/MockEventThreadTest.UnspecifiedFamilyNoData/EPOLL_ipv4_ForceTCP (23 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.UnspecifiedFamilyNoData/EPOLL_ipv6_DefaultUDP
+[       OK ] AddressFamilies/MockEventThreadTest.UnspecifiedFamilyNoData/EPOLL_ipv6_DefaultUDP (21 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.UnspecifiedFamilyNoData/EPOLL_ipv6_ForceTCP
+[       OK ] AddressFamilies/MockEventThreadTest.UnspecifiedFamilyNoData/EPOLL_ipv6_ForceTCP (6 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.UnspecifiedFamilyNoData/POLL_ipv4_DefaultUDP
+[       OK ] AddressFamilies/MockEventThreadTest.UnspecifiedFamilyNoData/POLL_ipv4_DefaultUDP (11 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.UnspecifiedFamilyNoData/POLL_ipv4_ForceTCP
+[       OK ] AddressFamilies/MockEventThreadTest.UnspecifiedFamilyNoData/POLL_ipv4_ForceTCP (16 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.UnspecifiedFamilyNoData/POLL_ipv6_DefaultUDP
+[       OK ] AddressFamilies/MockEventThreadTest.UnspecifiedFamilyNoData/POLL_ipv6_DefaultUDP (36 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.UnspecifiedFamilyNoData/POLL_ipv6_ForceTCP
+[       OK ] AddressFamilies/MockEventThreadTest.UnspecifiedFamilyNoData/POLL_ipv6_ForceTCP (23 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.UnspecifiedFamilyNoData/SELECT_ipv4_DefaultUDP
+[       OK ] AddressFamilies/MockEventThreadTest.UnspecifiedFamilyNoData/SELECT_ipv4_DefaultUDP (35 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.UnspecifiedFamilyNoData/SELECT_ipv4_ForceTCP
+[       OK ] AddressFamilies/MockEventThreadTest.UnspecifiedFamilyNoData/SELECT_ipv4_ForceTCP (16 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.UnspecifiedFamilyNoData/SELECT_ipv6_DefaultUDP
+[       OK ] AddressFamilies/MockEventThreadTest.UnspecifiedFamilyNoData/SELECT_ipv6_DefaultUDP (35 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.UnspecifiedFamilyNoData/SELECT_ipv6_ForceTCP
+[       OK ] AddressFamilies/MockEventThreadTest.UnspecifiedFamilyNoData/SELECT_ipv6_ForceTCP (19 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.UnspecifiedFamilyCname6A4/EPOLL_ipv4_DefaultUDP
+[       OK ] AddressFamilies/MockEventThreadTest.UnspecifiedFamilyCname6A4/EPOLL_ipv4_DefaultUDP (40 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.UnspecifiedFamilyCname6A4/EPOLL_ipv4_ForceTCP
+[       OK ] AddressFamilies/MockEventThreadTest.UnspecifiedFamilyCname6A4/EPOLL_ipv4_ForceTCP (15 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.UnspecifiedFamilyCname6A4/EPOLL_ipv6_DefaultUDP
+[       OK ] AddressFamilies/MockEventThreadTest.UnspecifiedFamilyCname6A4/EPOLL_ipv6_DefaultUDP (16 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.UnspecifiedFamilyCname6A4/EPOLL_ipv6_ForceTCP
+[       OK ] AddressFamilies/MockEventThreadTest.UnspecifiedFamilyCname6A4/EPOLL_ipv6_ForceTCP (20 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.UnspecifiedFamilyCname6A4/POLL_ipv4_DefaultUDP
+[       OK ] AddressFamilies/MockEventThreadTest.UnspecifiedFamilyCname6A4/POLL_ipv4_DefaultUDP (5 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.UnspecifiedFamilyCname6A4/POLL_ipv4_ForceTCP
+[       OK ] AddressFamilies/MockEventThreadTest.UnspecifiedFamilyCname6A4/POLL_ipv4_ForceTCP (5 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.UnspecifiedFamilyCname6A4/POLL_ipv6_DefaultUDP
+[       OK ] AddressFamilies/MockEventThreadTest.UnspecifiedFamilyCname6A4/POLL_ipv6_DefaultUDP (26 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.UnspecifiedFamilyCname6A4/POLL_ipv6_ForceTCP
+[       OK ] AddressFamilies/MockEventThreadTest.UnspecifiedFamilyCname6A4/POLL_ipv6_ForceTCP (5 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.UnspecifiedFamilyCname6A4/SELECT_ipv4_DefaultUDP
+[       OK ] AddressFamilies/MockEventThreadTest.UnspecifiedFamilyCname6A4/SELECT_ipv4_DefaultUDP (38 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.UnspecifiedFamilyCname6A4/SELECT_ipv4_ForceTCP
+[       OK ] AddressFamilies/MockEventThreadTest.UnspecifiedFamilyCname6A4/SELECT_ipv4_ForceTCP (1 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.UnspecifiedFamilyCname6A4/SELECT_ipv6_DefaultUDP
+[       OK ] AddressFamilies/MockEventThreadTest.UnspecifiedFamilyCname6A4/SELECT_ipv6_DefaultUDP (21 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.UnspecifiedFamilyCname6A4/SELECT_ipv6_ForceTCP
+[       OK ] AddressFamilies/MockEventThreadTest.UnspecifiedFamilyCname6A4/SELECT_ipv6_ForceTCP (1 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.ExplicitIP/EPOLL_ipv4_DefaultUDP
+[       OK ] AddressFamilies/MockEventThreadTest.ExplicitIP/EPOLL_ipv4_DefaultUDP (0 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.ExplicitIP/EPOLL_ipv4_ForceTCP
+[       OK ] AddressFamilies/MockEventThreadTest.ExplicitIP/EPOLL_ipv4_ForceTCP (0 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.ExplicitIP/EPOLL_ipv6_DefaultUDP
+[       OK ] AddressFamilies/MockEventThreadTest.ExplicitIP/EPOLL_ipv6_DefaultUDP (0 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.ExplicitIP/EPOLL_ipv6_ForceTCP
+[       OK ] AddressFamilies/MockEventThreadTest.ExplicitIP/EPOLL_ipv6_ForceTCP (0 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.ExplicitIP/POLL_ipv4_DefaultUDP
+[       OK ] AddressFamilies/MockEventThreadTest.ExplicitIP/POLL_ipv4_DefaultUDP (24 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.ExplicitIP/POLL_ipv4_ForceTCP
+[       OK ] AddressFamilies/MockEventThreadTest.ExplicitIP/POLL_ipv4_ForceTCP (0 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.ExplicitIP/POLL_ipv6_DefaultUDP
+[       OK ] AddressFamilies/MockEventThreadTest.ExplicitIP/POLL_ipv6_DefaultUDP (11 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.ExplicitIP/POLL_ipv6_ForceTCP
+[       OK ] AddressFamilies/MockEventThreadTest.ExplicitIP/POLL_ipv6_ForceTCP (7 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.ExplicitIP/SELECT_ipv4_DefaultUDP
+[       OK ] AddressFamilies/MockEventThreadTest.ExplicitIP/SELECT_ipv4_DefaultUDP (0 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.ExplicitIP/SELECT_ipv4_ForceTCP
+[       OK ] AddressFamilies/MockEventThreadTest.ExplicitIP/SELECT_ipv4_ForceTCP (0 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.ExplicitIP/SELECT_ipv6_DefaultUDP
+[       OK ] AddressFamilies/MockEventThreadTest.ExplicitIP/SELECT_ipv6_DefaultUDP (0 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.ExplicitIP/SELECT_ipv6_ForceTCP
+[       OK ] AddressFamilies/MockEventThreadTest.ExplicitIP/SELECT_ipv6_ForceTCP (18 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.SortListV4/EPOLL_ipv4_DefaultUDP
+[       OK ] AddressFamilies/MockEventThreadTest.SortListV4/EPOLL_ipv4_DefaultUDP (42 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.SortListV4/EPOLL_ipv4_ForceTCP
+[       OK ] AddressFamilies/MockEventThreadTest.SortListV4/EPOLL_ipv4_ForceTCP (2 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.SortListV4/EPOLL_ipv6_DefaultUDP
+[       OK ] AddressFamilies/MockEventThreadTest.SortListV4/EPOLL_ipv6_DefaultUDP (42 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.SortListV4/EPOLL_ipv6_ForceTCP
+[       OK ] AddressFamilies/MockEventThreadTest.SortListV4/EPOLL_ipv6_ForceTCP (2 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.SortListV4/POLL_ipv4_DefaultUDP
+[       OK ] AddressFamilies/MockEventThreadTest.SortListV4/POLL_ipv4_DefaultUDP (58 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.SortListV4/POLL_ipv4_ForceTCP
+[       OK ] AddressFamilies/MockEventThreadTest.SortListV4/POLL_ipv4_ForceTCP (24 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.SortListV4/POLL_ipv6_DefaultUDP
+[       OK ] AddressFamilies/MockEventThreadTest.SortListV4/POLL_ipv6_DefaultUDP (46 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.SortListV4/POLL_ipv6_ForceTCP
+[       OK ] AddressFamilies/MockEventThreadTest.SortListV4/POLL_ipv6_ForceTCP (27 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.SortListV4/SELECT_ipv4_DefaultUDP
+[       OK ] AddressFamilies/MockEventThreadTest.SortListV4/SELECT_ipv4_DefaultUDP (59 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.SortListV4/SELECT_ipv4_ForceTCP
+[       OK ] AddressFamilies/MockEventThreadTest.SortListV4/SELECT_ipv4_ForceTCP (27 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.SortListV4/SELECT_ipv6_DefaultUDP
+[       OK ] AddressFamilies/MockEventThreadTest.SortListV4/SELECT_ipv6_DefaultUDP (64 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.SortListV4/SELECT_ipv6_ForceTCP
+[       OK ] AddressFamilies/MockEventThreadTest.SortListV4/SELECT_ipv6_ForceTCP (24 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.SortListV6/EPOLL_ipv4_DefaultUDP
+[       OK ] AddressFamilies/MockEventThreadTest.SortListV6/EPOLL_ipv4_DefaultUDP (46 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.SortListV6/EPOLL_ipv4_ForceTCP
+[       OK ] AddressFamilies/MockEventThreadTest.SortListV6/EPOLL_ipv4_ForceTCP (6 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.SortListV6/EPOLL_ipv6_DefaultUDP
+[       OK ] AddressFamilies/MockEventThreadTest.SortListV6/EPOLL_ipv6_DefaultUDP (61 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.SortListV6/EPOLL_ipv6_ForceTCP
+[       OK ] AddressFamilies/MockEventThreadTest.SortListV6/EPOLL_ipv6_ForceTCP (16 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.SortListV6/POLL_ipv4_DefaultUDP
+[       OK ] AddressFamilies/MockEventThreadTest.SortListV6/POLL_ipv4_DefaultUDP (55 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.SortListV6/POLL_ipv4_ForceTCP
+[       OK ] AddressFamilies/MockEventThreadTest.SortListV6/POLL_ipv4_ForceTCP (16 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.SortListV6/POLL_ipv6_DefaultUDP
+[       OK ] AddressFamilies/MockEventThreadTest.SortListV6/POLL_ipv6_DefaultUDP (56 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.SortListV6/POLL_ipv6_ForceTCP
+[       OK ] AddressFamilies/MockEventThreadTest.SortListV6/POLL_ipv6_ForceTCP (3 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.SortListV6/SELECT_ipv4_DefaultUDP
+[       OK ] AddressFamilies/MockEventThreadTest.SortListV6/SELECT_ipv4_DefaultUDP (43 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.SortListV6/SELECT_ipv4_ForceTCP
+[       OK ] AddressFamilies/MockEventThreadTest.SortListV6/SELECT_ipv4_ForceTCP (21 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.SortListV6/SELECT_ipv6_DefaultUDP
+[       OK ] AddressFamilies/MockEventThreadTest.SortListV6/SELECT_ipv6_DefaultUDP (67 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.SortListV6/SELECT_ipv6_ForceTCP
+[       OK ] AddressFamilies/MockEventThreadTest.SortListV6/SELECT_ipv6_ForceTCP (24 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.CancelImmediate/EPOLL_ipv4_DefaultUDP
+[       OK ] AddressFamilies/MockEventThreadTest.CancelImmediate/EPOLL_ipv4_DefaultUDP (3 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.CancelImmediate/EPOLL_ipv4_ForceTCP
+[       OK ] AddressFamilies/MockEventThreadTest.CancelImmediate/EPOLL_ipv4_ForceTCP (3 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.CancelImmediate/EPOLL_ipv6_DefaultUDP
+[       OK ] AddressFamilies/MockEventThreadTest.CancelImmediate/EPOLL_ipv6_DefaultUDP (3 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.CancelImmediate/EPOLL_ipv6_ForceTCP
+[       OK ] AddressFamilies/MockEventThreadTest.CancelImmediate/EPOLL_ipv6_ForceTCP (3 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.CancelImmediate/POLL_ipv4_DefaultUDP
+[       OK ] AddressFamilies/MockEventThreadTest.CancelImmediate/POLL_ipv4_DefaultUDP (3 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.CancelImmediate/POLL_ipv4_ForceTCP
+[       OK ] AddressFamilies/MockEventThreadTest.CancelImmediate/POLL_ipv4_ForceTCP (2 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.CancelImmediate/POLL_ipv6_DefaultUDP
+[       OK ] AddressFamilies/MockEventThreadTest.CancelImmediate/POLL_ipv6_DefaultUDP (2 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.CancelImmediate/POLL_ipv6_ForceTCP
+[       OK ] AddressFamilies/MockEventThreadTest.CancelImmediate/POLL_ipv6_ForceTCP (2 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.CancelImmediate/SELECT_ipv4_DefaultUDP
+[       OK ] AddressFamilies/MockEventThreadTest.CancelImmediate/SELECT_ipv4_DefaultUDP (1 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.CancelImmediate/SELECT_ipv4_ForceTCP
+[       OK ] AddressFamilies/MockEventThreadTest.CancelImmediate/SELECT_ipv4_ForceTCP (1 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.CancelImmediate/SELECT_ipv6_DefaultUDP
+[       OK ] AddressFamilies/MockEventThreadTest.CancelImmediate/SELECT_ipv6_DefaultUDP (1 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.CancelImmediate/SELECT_ipv6_ForceTCP
+[       OK ] AddressFamilies/MockEventThreadTest.CancelImmediate/SELECT_ipv6_ForceTCP (1 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.CancelImmediateGetHostByAddr/EPOLL_ipv4_DefaultUDP
+[       OK ] AddressFamilies/MockEventThreadTest.CancelImmediateGetHostByAddr/EPOLL_ipv4_DefaultUDP (17 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.CancelImmediateGetHostByAddr/EPOLL_ipv4_ForceTCP
+[       OK ] AddressFamilies/MockEventThreadTest.CancelImmediateGetHostByAddr/EPOLL_ipv4_ForceTCP (0 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.CancelImmediateGetHostByAddr/EPOLL_ipv6_DefaultUDP
+[       OK ] AddressFamilies/MockEventThreadTest.CancelImmediateGetHostByAddr/EPOLL_ipv6_DefaultUDP (19 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.CancelImmediateGetHostByAddr/EPOLL_ipv6_ForceTCP
+[       OK ] AddressFamilies/MockEventThreadTest.CancelImmediateGetHostByAddr/EPOLL_ipv6_ForceTCP (1 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.CancelImmediateGetHostByAddr/POLL_ipv4_DefaultUDP
+[       OK ] AddressFamilies/MockEventThreadTest.CancelImmediateGetHostByAddr/POLL_ipv4_DefaultUDP (0 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.CancelImmediateGetHostByAddr/POLL_ipv4_ForceTCP
+[       OK ] AddressFamilies/MockEventThreadTest.CancelImmediateGetHostByAddr/POLL_ipv4_ForceTCP (0 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.CancelImmediateGetHostByAddr/POLL_ipv6_DefaultUDP
+[       OK ] AddressFamilies/MockEventThreadTest.CancelImmediateGetHostByAddr/POLL_ipv6_DefaultUDP (0 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.CancelImmediateGetHostByAddr/POLL_ipv6_ForceTCP
+[       OK ] AddressFamilies/MockEventThreadTest.CancelImmediateGetHostByAddr/POLL_ipv6_ForceTCP (0 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.CancelImmediateGetHostByAddr/SELECT_ipv4_DefaultUDP
+[       OK ] AddressFamilies/MockEventThreadTest.CancelImmediateGetHostByAddr/SELECT_ipv4_DefaultUDP (18 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.CancelImmediateGetHostByAddr/SELECT_ipv4_ForceTCP
+[       OK ] AddressFamilies/MockEventThreadTest.CancelImmediateGetHostByAddr/SELECT_ipv4_ForceTCP (1 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.CancelImmediateGetHostByAddr/SELECT_ipv6_DefaultUDP
+[       OK ] AddressFamilies/MockEventThreadTest.CancelImmediateGetHostByAddr/SELECT_ipv6_DefaultUDP (0 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.CancelImmediateGetHostByAddr/SELECT_ipv6_ForceTCP
+[       OK ] AddressFamilies/MockEventThreadTest.CancelImmediateGetHostByAddr/SELECT_ipv6_ForceTCP (13 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.DisconnectFirstAttempt/EPOLL_ipv4_DefaultUDP
+[       OK ] AddressFamilies/MockEventThreadTest.DisconnectFirstAttempt/EPOLL_ipv4_DefaultUDP (275 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.DisconnectFirstAttempt/EPOLL_ipv4_ForceTCP
+[       OK ] AddressFamilies/MockEventThreadTest.DisconnectFirstAttempt/EPOLL_ipv4_ForceTCP (4 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.DisconnectFirstAttempt/EPOLL_ipv6_DefaultUDP
+[       OK ] AddressFamilies/MockEventThreadTest.DisconnectFirstAttempt/EPOLL_ipv6_DefaultUDP (275 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.DisconnectFirstAttempt/EPOLL_ipv6_ForceTCP
+[       OK ] AddressFamilies/MockEventThreadTest.DisconnectFirstAttempt/EPOLL_ipv6_ForceTCP (6 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.DisconnectFirstAttempt/POLL_ipv4_DefaultUDP
+[       OK ] AddressFamilies/MockEventThreadTest.DisconnectFirstAttempt/POLL_ipv4_DefaultUDP (289 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.DisconnectFirstAttempt/POLL_ipv4_ForceTCP
+[       OK ] AddressFamilies/MockEventThreadTest.DisconnectFirstAttempt/POLL_ipv4_ForceTCP (3 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.DisconnectFirstAttempt/POLL_ipv6_DefaultUDP
+[       OK ] AddressFamilies/MockEventThreadTest.DisconnectFirstAttempt/POLL_ipv6_DefaultUDP (288 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.DisconnectFirstAttempt/POLL_ipv6_ForceTCP
+[       OK ] AddressFamilies/MockEventThreadTest.DisconnectFirstAttempt/POLL_ipv6_ForceTCP (6 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.DisconnectFirstAttempt/SELECT_ipv4_DefaultUDP
+[       OK ] AddressFamilies/MockEventThreadTest.DisconnectFirstAttempt/SELECT_ipv4_DefaultUDP (276 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.DisconnectFirstAttempt/SELECT_ipv4_ForceTCP
+[       OK ] AddressFamilies/MockEventThreadTest.DisconnectFirstAttempt/SELECT_ipv4_ForceTCP (7 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.DisconnectFirstAttempt/SELECT_ipv6_DefaultUDP
+[       OK ] AddressFamilies/MockEventThreadTest.DisconnectFirstAttempt/SELECT_ipv6_DefaultUDP (274 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.DisconnectFirstAttempt/SELECT_ipv6_ForceTCP
+[       OK ] AddressFamilies/MockEventThreadTest.DisconnectFirstAttempt/SELECT_ipv6_ForceTCP (2 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.GetHostByNameCNAMENoData/EPOLL_ipv4_DefaultUDP
+[       OK ] AddressFamilies/MockEventThreadTest.GetHostByNameCNAMENoData/EPOLL_ipv4_DefaultUDP (22 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.GetHostByNameCNAMENoData/EPOLL_ipv4_ForceTCP
+[       OK ] AddressFamilies/MockEventThreadTest.GetHostByNameCNAMENoData/EPOLL_ipv4_ForceTCP (2 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.GetHostByNameCNAMENoData/EPOLL_ipv6_DefaultUDP
+[       OK ] AddressFamilies/MockEventThreadTest.GetHostByNameCNAMENoData/EPOLL_ipv6_DefaultUDP (22 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.GetHostByNameCNAMENoData/EPOLL_ipv6_ForceTCP
+[       OK ] AddressFamilies/MockEventThreadTest.GetHostByNameCNAMENoData/EPOLL_ipv6_ForceTCP (3 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.GetHostByNameCNAMENoData/POLL_ipv4_DefaultUDP
+[       OK ] AddressFamilies/MockEventThreadTest.GetHostByNameCNAMENoData/POLL_ipv4_DefaultUDP (22 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.GetHostByNameCNAMENoData/POLL_ipv4_ForceTCP
+[       OK ] AddressFamilies/MockEventThreadTest.GetHostByNameCNAMENoData/POLL_ipv4_ForceTCP (14 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.GetHostByNameCNAMENoData/POLL_ipv6_DefaultUDP
+[       OK ] AddressFamilies/MockEventThreadTest.GetHostByNameCNAMENoData/POLL_ipv6_DefaultUDP (21 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.GetHostByNameCNAMENoData/POLL_ipv6_ForceTCP
+[       OK ] AddressFamilies/MockEventThreadTest.GetHostByNameCNAMENoData/POLL_ipv6_ForceTCP (17 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.GetHostByNameCNAMENoData/SELECT_ipv4_DefaultUDP
+[       OK ] AddressFamilies/MockEventThreadTest.GetHostByNameCNAMENoData/SELECT_ipv4_DefaultUDP (39 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.GetHostByNameCNAMENoData/SELECT_ipv4_ForceTCP
+[       OK ] AddressFamilies/MockEventThreadTest.GetHostByNameCNAMENoData/SELECT_ipv4_ForceTCP (1 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.GetHostByNameCNAMENoData/SELECT_ipv6_DefaultUDP
+[       OK ] AddressFamilies/MockEventThreadTest.GetHostByNameCNAMENoData/SELECT_ipv6_DefaultUDP (23 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.GetHostByNameCNAMENoData/SELECT_ipv6_ForceTCP
+[       OK ] AddressFamilies/MockEventThreadTest.GetHostByNameCNAMENoData/SELECT_ipv6_ForceTCP (5 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.HostAlias/EPOLL_ipv4_DefaultUDP
+[       OK ] AddressFamilies/MockEventThreadTest.HostAlias/EPOLL_ipv4_DefaultUDP (25 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.HostAlias/EPOLL_ipv4_ForceTCP
+[       OK ] AddressFamilies/MockEventThreadTest.HostAlias/EPOLL_ipv4_ForceTCP (6 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.HostAlias/EPOLL_ipv6_DefaultUDP
+[       OK ] AddressFamilies/MockEventThreadTest.HostAlias/EPOLL_ipv6_DefaultUDP (26 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.HostAlias/EPOLL_ipv6_ForceTCP
+[       OK ] AddressFamilies/MockEventThreadTest.HostAlias/EPOLL_ipv6_ForceTCP (6 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.HostAlias/POLL_ipv4_DefaultUDP
+[       OK ] AddressFamilies/MockEventThreadTest.HostAlias/POLL_ipv4_DefaultUDP (25 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.HostAlias/POLL_ipv4_ForceTCP
+[       OK ] AddressFamilies/MockEventThreadTest.HostAlias/POLL_ipv4_ForceTCP (5 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.HostAlias/POLL_ipv6_DefaultUDP
+[       OK ] AddressFamilies/MockEventThreadTest.HostAlias/POLL_ipv6_DefaultUDP (25 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.HostAlias/POLL_ipv6_ForceTCP
+[       OK ] AddressFamilies/MockEventThreadTest.HostAlias/POLL_ipv6_ForceTCP (24 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.HostAlias/SELECT_ipv4_DefaultUDP
+[       OK ] AddressFamilies/MockEventThreadTest.HostAlias/SELECT_ipv4_DefaultUDP (39 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.HostAlias/SELECT_ipv4_ForceTCP
+[       OK ] AddressFamilies/MockEventThreadTest.HostAlias/SELECT_ipv4_ForceTCP (4 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.HostAlias/SELECT_ipv6_DefaultUDP
+[       OK ] AddressFamilies/MockEventThreadTest.HostAlias/SELECT_ipv6_DefaultUDP (22 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.HostAlias/SELECT_ipv6_ForceTCP
+[       OK ] AddressFamilies/MockEventThreadTest.HostAlias/SELECT_ipv6_ForceTCP (20 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.HostAliasMissing/EPOLL_ipv4_DefaultUDP
+[       OK ] AddressFamilies/MockEventThreadTest.HostAliasMissing/EPOLL_ipv4_DefaultUDP (22 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.HostAliasMissing/EPOLL_ipv4_ForceTCP
+[       OK ] AddressFamilies/MockEventThreadTest.HostAliasMissing/EPOLL_ipv4_ForceTCP (2 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.HostAliasMissing/EPOLL_ipv6_DefaultUDP
+[       OK ] AddressFamilies/MockEventThreadTest.HostAliasMissing/EPOLL_ipv6_DefaultUDP (22 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.HostAliasMissing/EPOLL_ipv6_ForceTCP
+[       OK ] AddressFamilies/MockEventThreadTest.HostAliasMissing/EPOLL_ipv6_ForceTCP (3 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.HostAliasMissing/POLL_ipv4_DefaultUDP
+[       OK ] AddressFamilies/MockEventThreadTest.HostAliasMissing/POLL_ipv4_DefaultUDP (23 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.HostAliasMissing/POLL_ipv4_ForceTCP
+[       OK ] AddressFamilies/MockEventThreadTest.HostAliasMissing/POLL_ipv4_ForceTCP (3 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.HostAliasMissing/POLL_ipv6_DefaultUDP
+[       OK ] AddressFamilies/MockEventThreadTest.HostAliasMissing/POLL_ipv6_DefaultUDP (23 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.HostAliasMissing/POLL_ipv6_ForceTCP
+[       OK ] AddressFamilies/MockEventThreadTest.HostAliasMissing/POLL_ipv6_ForceTCP (3 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.HostAliasMissing/SELECT_ipv4_DefaultUDP
+[       OK ] AddressFamilies/MockEventThreadTest.HostAliasMissing/SELECT_ipv4_DefaultUDP (23 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.HostAliasMissing/SELECT_ipv4_ForceTCP
+[       OK ] AddressFamilies/MockEventThreadTest.HostAliasMissing/SELECT_ipv4_ForceTCP (5 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.HostAliasMissing/SELECT_ipv6_DefaultUDP
+[       OK ] AddressFamilies/MockEventThreadTest.HostAliasMissing/SELECT_ipv6_DefaultUDP (24 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.HostAliasMissing/SELECT_ipv6_ForceTCP
+[       OK ] AddressFamilies/MockEventThreadTest.HostAliasMissing/SELECT_ipv6_ForceTCP (1 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.HostAliasMissingFile/EPOLL_ipv4_DefaultUDP
+[       OK ] AddressFamilies/MockEventThreadTest.HostAliasMissingFile/EPOLL_ipv4_DefaultUDP (21 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.HostAliasMissingFile/EPOLL_ipv4_ForceTCP
+[       OK ] AddressFamilies/MockEventThreadTest.HostAliasMissingFile/EPOLL_ipv4_ForceTCP (1 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.HostAliasMissingFile/EPOLL_ipv6_DefaultUDP
+[       OK ] AddressFamilies/MockEventThreadTest.HostAliasMissingFile/EPOLL_ipv6_DefaultUDP (21 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.HostAliasMissingFile/EPOLL_ipv6_ForceTCP
+[       OK ] AddressFamilies/MockEventThreadTest.HostAliasMissingFile/EPOLL_ipv6_ForceTCP (1 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.HostAliasMissingFile/POLL_ipv4_DefaultUDP
+[       OK ] AddressFamilies/MockEventThreadTest.HostAliasMissingFile/POLL_ipv4_DefaultUDP (21 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.HostAliasMissingFile/POLL_ipv4_ForceTCP
+[       OK ] AddressFamilies/MockEventThreadTest.HostAliasMissingFile/POLL_ipv4_ForceTCP (1 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.HostAliasMissingFile/POLL_ipv6_DefaultUDP
+[       OK ] AddressFamilies/MockEventThreadTest.HostAliasMissingFile/POLL_ipv6_DefaultUDP (21 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.HostAliasMissingFile/POLL_ipv6_ForceTCP
+[       OK ] AddressFamilies/MockEventThreadTest.HostAliasMissingFile/POLL_ipv6_ForceTCP (2 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.HostAliasMissingFile/SELECT_ipv4_DefaultUDP
+[       OK ] AddressFamilies/MockEventThreadTest.HostAliasMissingFile/SELECT_ipv4_DefaultUDP (22 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.HostAliasMissingFile/SELECT_ipv4_ForceTCP
+[       OK ] AddressFamilies/MockEventThreadTest.HostAliasMissingFile/SELECT_ipv4_ForceTCP (3 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.HostAliasMissingFile/SELECT_ipv6_DefaultUDP
+[       OK ] AddressFamilies/MockEventThreadTest.HostAliasMissingFile/SELECT_ipv6_DefaultUDP (22 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.HostAliasMissingFile/SELECT_ipv6_ForceTCP
+[       OK ] AddressFamilies/MockEventThreadTest.HostAliasMissingFile/SELECT_ipv6_ForceTCP (2 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.HostAliasUnreadable/EPOLL_ipv4_DefaultUDP
+[       OK ] AddressFamilies/MockEventThreadTest.HostAliasUnreadable/EPOLL_ipv4_DefaultUDP (1 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.HostAliasUnreadable/EPOLL_ipv4_ForceTCP
+[       OK ] AddressFamilies/MockEventThreadTest.HostAliasUnreadable/EPOLL_ipv4_ForceTCP (1 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.HostAliasUnreadable/EPOLL_ipv6_DefaultUDP
+[       OK ] AddressFamilies/MockEventThreadTest.HostAliasUnreadable/EPOLL_ipv6_DefaultUDP (1 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.HostAliasUnreadable/EPOLL_ipv6_ForceTCP
+[       OK ] AddressFamilies/MockEventThreadTest.HostAliasUnreadable/EPOLL_ipv6_ForceTCP (1 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.HostAliasUnreadable/POLL_ipv4_DefaultUDP
+[       OK ] AddressFamilies/MockEventThreadTest.HostAliasUnreadable/POLL_ipv4_DefaultUDP (1 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.HostAliasUnreadable/POLL_ipv4_ForceTCP
+[       OK ] AddressFamilies/MockEventThreadTest.HostAliasUnreadable/POLL_ipv4_ForceTCP (16 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.HostAliasUnreadable/POLL_ipv6_DefaultUDP
+[       OK ] AddressFamilies/MockEventThreadTest.HostAliasUnreadable/POLL_ipv6_DefaultUDP (1 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.HostAliasUnreadable/POLL_ipv6_ForceTCP
+[       OK ] AddressFamilies/MockEventThreadTest.HostAliasUnreadable/POLL_ipv6_ForceTCP (18 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.HostAliasUnreadable/SELECT_ipv4_DefaultUDP
+[       OK ] AddressFamilies/MockEventThreadTest.HostAliasUnreadable/SELECT_ipv4_DefaultUDP (1 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.HostAliasUnreadable/SELECT_ipv4_ForceTCP
+[       OK ] AddressFamilies/MockEventThreadTest.HostAliasUnreadable/SELECT_ipv4_ForceTCP (15 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.HostAliasUnreadable/SELECT_ipv6_DefaultUDP
+[       OK ] AddressFamilies/MockEventThreadTest.HostAliasUnreadable/SELECT_ipv6_DefaultUDP (1 ms)
+[ RUN      ] AddressFamilies/MockEventThreadTest.HostAliasUnreadable/SELECT_ipv6_ForceTCP
+[       OK ] AddressFamilies/MockEventThreadTest.HostAliasUnreadable/SELECT_ipv6_ForceTCP (0 ms)
+[----------] 336 tests from AddressFamilies/MockEventThreadTest (11182 ms total)
+
+[----------] 6 tests from AddressFamilies/MockUDPEventThreadMaxQueriesTest
+[ RUN      ] AddressFamilies/MockUDPEventThreadMaxQueriesTest.GetHostByNameParallelLookups/EPOLL_ipv4
+[       OK ] AddressFamilies/MockUDPEventThreadMaxQueriesTest.GetHostByNameParallelLookups/EPOLL_ipv4 (7 ms)
+[ RUN      ] AddressFamilies/MockUDPEventThreadMaxQueriesTest.GetHostByNameParallelLookups/EPOLL_ipv6
+[       OK ] AddressFamilies/MockUDPEventThreadMaxQueriesTest.GetHostByNameParallelLookups/EPOLL_ipv6 (26 ms)
+[ RUN      ] AddressFamilies/MockUDPEventThreadMaxQueriesTest.GetHostByNameParallelLookups/POLL_ipv4
+[       OK ] AddressFamilies/MockUDPEventThreadMaxQueriesTest.GetHostByNameParallelLookups/POLL_ipv4 (22 ms)
+[ RUN      ] AddressFamilies/MockUDPEventThreadMaxQueriesTest.GetHostByNameParallelLookups/POLL_ipv6
+[       OK ] AddressFamilies/MockUDPEventThreadMaxQueriesTest.GetHostByNameParallelLookups/POLL_ipv6 (51 ms)
+[ RUN      ] AddressFamilies/MockUDPEventThreadMaxQueriesTest.GetHostByNameParallelLookups/SELECT_ipv4
+[       OK ] AddressFamilies/MockUDPEventThreadMaxQueriesTest.GetHostByNameParallelLookups/SELECT_ipv4 (20 ms)
+[ RUN      ] AddressFamilies/MockUDPEventThreadMaxQueriesTest.GetHostByNameParallelLookups/SELECT_ipv6
+[       OK ] AddressFamilies/MockUDPEventThreadMaxQueriesTest.GetHostByNameParallelLookups/SELECT_ipv6 (27 ms)
+[----------] 6 tests from AddressFamilies/MockUDPEventThreadMaxQueriesTest (157 ms total)
+
+[----------] 6 tests from AddressFamilies/CacheQueriesEventThreadTest
+[ RUN      ] AddressFamilies/CacheQueriesEventThreadTest.GetHostByNameCache/EPOLL_ipv4
+[       OK ] AddressFamilies/CacheQueriesEventThreadTest.GetHostByNameCache/EPOLL_ipv4 (21 ms)
+[ RUN      ] AddressFamilies/CacheQueriesEventThreadTest.GetHostByNameCache/EPOLL_ipv6
+[       OK ] AddressFamilies/CacheQueriesEventThreadTest.GetHostByNameCache/EPOLL_ipv6 (21 ms)
+[ RUN      ] AddressFamilies/CacheQueriesEventThreadTest.GetHostByNameCache/POLL_ipv4
+[       OK ] AddressFamilies/CacheQueriesEventThreadTest.GetHostByNameCache/POLL_ipv4 (21 ms)
+[ RUN      ] AddressFamilies/CacheQueriesEventThreadTest.GetHostByNameCache/POLL_ipv6
+[       OK ] AddressFamilies/CacheQueriesEventThreadTest.GetHostByNameCache/POLL_ipv6 (21 ms)
+[ RUN      ] AddressFamilies/CacheQueriesEventThreadTest.GetHostByNameCache/SELECT_ipv4
+[       OK ] AddressFamilies/CacheQueriesEventThreadTest.GetHostByNameCache/SELECT_ipv4 (21 ms)
+[ RUN      ] AddressFamilies/CacheQueriesEventThreadTest.GetHostByNameCache/SELECT_ipv6
+[       OK ] AddressFamilies/CacheQueriesEventThreadTest.GetHostByNameCache/SELECT_ipv6 (21 ms)
+[----------] 6 tests from AddressFamilies/CacheQueriesEventThreadTest (130 ms total)
+
+[----------] 6 tests from AddressFamilies/MockTCPEventThreadStayOpenTest
+[ RUN      ] AddressFamilies/MockTCPEventThreadStayOpenTest.GetHostByNameParallelLookups/EPOLL_ipv4
+[       OK ] AddressFamilies/MockTCPEventThreadStayOpenTest.GetHostByNameParallelLookups/EPOLL_ipv4 (5 ms)
+[ RUN      ] AddressFamilies/MockTCPEventThreadStayOpenTest.GetHostByNameParallelLookups/EPOLL_ipv6
+[       OK ] AddressFamilies/MockTCPEventThreadStayOpenTest.GetHostByNameParallelLookups/EPOLL_ipv6 (5 ms)
+[ RUN      ] AddressFamilies/MockTCPEventThreadStayOpenTest.GetHostByNameParallelLookups/POLL_ipv4
+[       OK ] AddressFamilies/MockTCPEventThreadStayOpenTest.GetHostByNameParallelLookups/POLL_ipv4 (5 ms)
+[ RUN      ] AddressFamilies/MockTCPEventThreadStayOpenTest.GetHostByNameParallelLookups/POLL_ipv6
+[       OK ] AddressFamilies/MockTCPEventThreadStayOpenTest.GetHostByNameParallelLookups/POLL_ipv6 (265 ms)
+[ RUN      ] AddressFamilies/MockTCPEventThreadStayOpenTest.GetHostByNameParallelLookups/SELECT_ipv4
+[       OK ] AddressFamilies/MockTCPEventThreadStayOpenTest.GetHostByNameParallelLookups/SELECT_ipv4 (28 ms)
+[ RUN      ] AddressFamilies/MockTCPEventThreadStayOpenTest.GetHostByNameParallelLookups/SELECT_ipv6
+[       OK ] AddressFamilies/MockTCPEventThreadStayOpenTest.GetHostByNameParallelLookups/SELECT_ipv6 (10 ms)
+[----------] 6 tests from AddressFamilies/MockTCPEventThreadStayOpenTest (320 ms total)
+
+[----------] 36 tests from AddressFamilies/MockTCPEventThreadTest
+[ RUN      ] AddressFamilies/MockTCPEventThreadTest.MalformedResponse/EPOLL_ipv4
+[       OK ] AddressFamilies/MockTCPEventThreadTest.MalformedResponse/EPOLL_ipv4 (3 ms)
+[ RUN      ] AddressFamilies/MockTCPEventThreadTest.MalformedResponse/EPOLL_ipv6
+[       OK ] AddressFamilies/MockTCPEventThreadTest.MalformedResponse/EPOLL_ipv6 (17 ms)
+[ RUN      ] AddressFamilies/MockTCPEventThreadTest.MalformedResponse/POLL_ipv4
+[       OK ] AddressFamilies/MockTCPEventThreadTest.MalformedResponse/POLL_ipv4 (3 ms)
+[ RUN      ] AddressFamilies/MockTCPEventThreadTest.MalformedResponse/POLL_ipv6
+[       OK ] AddressFamilies/MockTCPEventThreadTest.MalformedResponse/POLL_ipv6 (2 ms)
+[ RUN      ] AddressFamilies/MockTCPEventThreadTest.MalformedResponse/SELECT_ipv4
+[       OK ] AddressFamilies/MockTCPEventThreadTest.MalformedResponse/SELECT_ipv4 (18 ms)
+[ RUN      ] AddressFamilies/MockTCPEventThreadTest.MalformedResponse/SELECT_ipv6
+[       OK ] AddressFamilies/MockTCPEventThreadTest.MalformedResponse/SELECT_ipv6 (2 ms)
+[ RUN      ] AddressFamilies/MockTCPEventThreadTest.FormErrResponse/EPOLL_ipv4
+[       OK ] AddressFamilies/MockTCPEventThreadTest.FormErrResponse/EPOLL_ipv4 (21 ms)
+[ RUN      ] AddressFamilies/MockTCPEventThreadTest.FormErrResponse/EPOLL_ipv6
+[       OK ] AddressFamilies/MockTCPEventThreadTest.FormErrResponse/EPOLL_ipv6 (19 ms)
+[ RUN      ] AddressFamilies/MockTCPEventThreadTest.FormErrResponse/POLL_ipv4
+[       OK ] AddressFamilies/MockTCPEventThreadTest.FormErrResponse/POLL_ipv4 (15 ms)
+[ RUN      ] AddressFamilies/MockTCPEventThreadTest.FormErrResponse/POLL_ipv6
+[       OK ] AddressFamilies/MockTCPEventThreadTest.FormErrResponse/POLL_ipv6 (19 ms)
+[ RUN      ] AddressFamilies/MockTCPEventThreadTest.FormErrResponse/SELECT_ipv4
+[       OK ] AddressFamilies/MockTCPEventThreadTest.FormErrResponse/SELECT_ipv4 (15 ms)
+[ RUN      ] AddressFamilies/MockTCPEventThreadTest.FormErrResponse/SELECT_ipv6
+[       OK ] AddressFamilies/MockTCPEventThreadTest.FormErrResponse/SELECT_ipv6 (20 ms)
+[ RUN      ] AddressFamilies/MockTCPEventThreadTest.ServFailResponse/EPOLL_ipv4
+[       OK ] AddressFamilies/MockTCPEventThreadTest.ServFailResponse/EPOLL_ipv4 (27 ms)
+[ RUN      ] AddressFamilies/MockTCPEventThreadTest.ServFailResponse/EPOLL_ipv6
+[       OK ] AddressFamilies/MockTCPEventThreadTest.ServFailResponse/EPOLL_ipv6 (24 ms)
+[ RUN      ] AddressFamilies/MockTCPEventThreadTest.ServFailResponse/POLL_ipv4
+[       OK ] AddressFamilies/MockTCPEventThreadTest.ServFailResponse/POLL_ipv4 (7 ms)
+[ RUN      ] AddressFamilies/MockTCPEventThreadTest.ServFailResponse/POLL_ipv6
+[       OK ] AddressFamilies/MockTCPEventThreadTest.ServFailResponse/POLL_ipv6 (5 ms)
+[ RUN      ] AddressFamilies/MockTCPEventThreadTest.ServFailResponse/SELECT_ipv4
+[       OK ] AddressFamilies/MockTCPEventThreadTest.ServFailResponse/SELECT_ipv4 (3 ms)
+[ RUN      ] AddressFamilies/MockTCPEventThreadTest.ServFailResponse/SELECT_ipv6
+[       OK ] AddressFamilies/MockTCPEventThreadTest.ServFailResponse/SELECT_ipv6 (3 ms)
+[ RUN      ] AddressFamilies/MockTCPEventThreadTest.NotImplResponse/EPOLL_ipv4
+[       OK ] AddressFamilies/MockTCPEventThreadTest.NotImplResponse/EPOLL_ipv4 (3 ms)
+[ RUN      ] AddressFamilies/MockTCPEventThreadTest.NotImplResponse/EPOLL_ipv6
+[       OK ] AddressFamilies/MockTCPEventThreadTest.NotImplResponse/EPOLL_ipv6 (2 ms)
+[ RUN      ] AddressFamilies/MockTCPEventThreadTest.NotImplResponse/POLL_ipv4
+[       OK ] AddressFamilies/MockTCPEventThreadTest.NotImplResponse/POLL_ipv4 (16 ms)
+[ RUN      ] AddressFamilies/MockTCPEventThreadTest.NotImplResponse/POLL_ipv6
+[       OK ] AddressFamilies/MockTCPEventThreadTest.NotImplResponse/POLL_ipv6 (16 ms)
+[ RUN      ] AddressFamilies/MockTCPEventThreadTest.NotImplResponse/SELECT_ipv4
+[       OK ] AddressFamilies/MockTCPEventThreadTest.NotImplResponse/SELECT_ipv4 (1 ms)
+[ RUN      ] AddressFamilies/MockTCPEventThreadTest.NotImplResponse/SELECT_ipv6
+[       OK ] AddressFamilies/MockTCPEventThreadTest.NotImplResponse/SELECT_ipv6 (1 ms)
+[ RUN      ] AddressFamilies/MockTCPEventThreadTest.RefusedResponse/EPOLL_ipv4
+[       OK ] AddressFamilies/MockTCPEventThreadTest.RefusedResponse/EPOLL_ipv4 (15 ms)
+[ RUN      ] AddressFamilies/MockTCPEventThreadTest.RefusedResponse/EPOLL_ipv6
+[       OK ] AddressFamilies/MockTCPEventThreadTest.RefusedResponse/EPOLL_ipv6 (2 ms)
+[ RUN      ] AddressFamilies/MockTCPEventThreadTest.RefusedResponse/POLL_ipv4
+[       OK ] AddressFamilies/MockTCPEventThreadTest.RefusedResponse/POLL_ipv4 (21 ms)
+[ RUN      ] AddressFamilies/MockTCPEventThreadTest.RefusedResponse/POLL_ipv6
+[       OK ] AddressFamilies/MockTCPEventThreadTest.RefusedResponse/POLL_ipv6 (2 ms)
+[ RUN      ] AddressFamilies/MockTCPEventThreadTest.RefusedResponse/SELECT_ipv4
+[       OK ] AddressFamilies/MockTCPEventThreadTest.RefusedResponse/SELECT_ipv4 (1 ms)
+[ RUN      ] AddressFamilies/MockTCPEventThreadTest.RefusedResponse/SELECT_ipv6
+[       OK ] AddressFamilies/MockTCPEventThreadTest.RefusedResponse/SELECT_ipv6 (2 ms)
+[ RUN      ] AddressFamilies/MockTCPEventThreadTest.YXDomainResponse/EPOLL_ipv4
+[       OK ] AddressFamilies/MockTCPEventThreadTest.YXDomainResponse/EPOLL_ipv4 (17 ms)
+[ RUN      ] AddressFamilies/MockTCPEventThreadTest.YXDomainResponse/EPOLL_ipv6
+[       OK ] AddressFamilies/MockTCPEventThreadTest.YXDomainResponse/EPOLL_ipv6 (16 ms)
+[ RUN      ] AddressFamilies/MockTCPEventThreadTest.YXDomainResponse/POLL_ipv4
+[       OK ] AddressFamilies/MockTCPEventThreadTest.YXDomainResponse/POLL_ipv4 (1 ms)
+[ RUN      ] AddressFamilies/MockTCPEventThreadTest.YXDomainResponse/POLL_ipv6
+[       OK ] AddressFamilies/MockTCPEventThreadTest.YXDomainResponse/POLL_ipv6 (13 ms)
+[ RUN      ] AddressFamilies/MockTCPEventThreadTest.YXDomainResponse/SELECT_ipv4
+[       OK ] AddressFamilies/MockTCPEventThreadTest.YXDomainResponse/SELECT_ipv4 (20 ms)
+[ RUN      ] AddressFamilies/MockTCPEventThreadTest.YXDomainResponse/SELECT_ipv6
+[       OK ] AddressFamilies/MockTCPEventThreadTest.YXDomainResponse/SELECT_ipv6 (15 ms)
+[----------] 36 tests from AddressFamilies/MockTCPEventThreadTest (408 ms total)
+
+[----------] 12 tests from AddressFamilies/MockExtraOptsEventThreadTest
+[ RUN      ] AddressFamilies/MockExtraOptsEventThreadTest.SimpleQuery/EPOLL_ipv4_DefaultUDP
+[       OK ] AddressFamilies/MockExtraOptsEventThreadTest.SimpleQuery/EPOLL_ipv4_DefaultUDP (21 ms)
+[ RUN      ] AddressFamilies/MockExtraOptsEventThreadTest.SimpleQuery/EPOLL_ipv4_ForceTCP
+[       OK ] AddressFamilies/MockExtraOptsEventThreadTest.SimpleQuery/EPOLL_ipv4_ForceTCP (22 ms)
+[ RUN      ] AddressFamilies/MockExtraOptsEventThreadTest.SimpleQuery/EPOLL_ipv6_DefaultUDP
+[       OK ] AddressFamilies/MockExtraOptsEventThreadTest.SimpleQuery/EPOLL_ipv6_DefaultUDP (21 ms)
+[ RUN      ] AddressFamilies/MockExtraOptsEventThreadTest.SimpleQuery/EPOLL_ipv6_ForceTCP
+[       OK ] AddressFamilies/MockExtraOptsEventThreadTest.SimpleQuery/EPOLL_ipv6_ForceTCP (1 ms)
+[ RUN      ] AddressFamilies/MockExtraOptsEventThreadTest.SimpleQuery/POLL_ipv4_DefaultUDP
+[       OK ] AddressFamilies/MockExtraOptsEventThreadTest.SimpleQuery/POLL_ipv4_DefaultUDP (21 ms)
+[ RUN      ] AddressFamilies/MockExtraOptsEventThreadTest.SimpleQuery/POLL_ipv4_ForceTCP
+[       OK ] AddressFamilies/MockExtraOptsEventThreadTest.SimpleQuery/POLL_ipv4_ForceTCP (2 ms)
+[ RUN      ] AddressFamilies/MockExtraOptsEventThreadTest.SimpleQuery/POLL_ipv6_DefaultUDP
+[       OK ] AddressFamilies/MockExtraOptsEventThreadTest.SimpleQuery/POLL_ipv6_DefaultUDP (21 ms)
+[ RUN      ] AddressFamilies/MockExtraOptsEventThreadTest.SimpleQuery/POLL_ipv6_ForceTCP
+[       OK ] AddressFamilies/MockExtraOptsEventThreadTest.SimpleQuery/POLL_ipv6_ForceTCP (2 ms)
+[ RUN      ] AddressFamilies/MockExtraOptsEventThreadTest.SimpleQuery/SELECT_ipv4_DefaultUDP
+[       OK ] AddressFamilies/MockExtraOptsEventThreadTest.SimpleQuery/SELECT_ipv4_DefaultUDP (22 ms)
+[ RUN      ] AddressFamilies/MockExtraOptsEventThreadTest.SimpleQuery/SELECT_ipv4_ForceTCP
+[       OK ] AddressFamilies/MockExtraOptsEventThreadTest.SimpleQuery/SELECT_ipv4_ForceTCP (3 ms)
+[ RUN      ] AddressFamilies/MockExtraOptsEventThreadTest.SimpleQuery/SELECT_ipv6_DefaultUDP
+[       OK ] AddressFamilies/MockExtraOptsEventThreadTest.SimpleQuery/SELECT_ipv6_DefaultUDP (22 ms)
+[ RUN      ] AddressFamilies/MockExtraOptsEventThreadTest.SimpleQuery/SELECT_ipv6_ForceTCP
+[       OK ] AddressFamilies/MockExtraOptsEventThreadTest.SimpleQuery/SELECT_ipv6_ForceTCP (18 ms)
+[----------] 12 tests from AddressFamilies/MockExtraOptsEventThreadTest (183 ms total)
+
+[----------] 36 tests from AddressFamilies/MockNoCheckRespEventThreadTest
+[ RUN      ] AddressFamilies/MockNoCheckRespEventThreadTest.ServFailResponse/EPOLL_ipv4_DefaultUDP
+[       OK ] AddressFamilies/MockNoCheckRespEventThreadTest.ServFailResponse/EPOLL_ipv4_DefaultUDP (21 ms)
+[ RUN      ] AddressFamilies/MockNoCheckRespEventThreadTest.ServFailResponse/EPOLL_ipv4_ForceTCP
+[       OK ] AddressFamilies/MockNoCheckRespEventThreadTest.ServFailResponse/EPOLL_ipv4_ForceTCP (1 ms)
+[ RUN      ] AddressFamilies/MockNoCheckRespEventThreadTest.ServFailResponse/EPOLL_ipv6_DefaultUDP
+[       OK ] AddressFamilies/MockNoCheckRespEventThreadTest.ServFailResponse/EPOLL_ipv6_DefaultUDP (21 ms)
+[ RUN      ] AddressFamilies/MockNoCheckRespEventThreadTest.ServFailResponse/EPOLL_ipv6_ForceTCP
+[       OK ] AddressFamilies/MockNoCheckRespEventThreadTest.ServFailResponse/EPOLL_ipv6_ForceTCP (1 ms)
+[ RUN      ] AddressFamilies/MockNoCheckRespEventThreadTest.ServFailResponse/POLL_ipv4_DefaultUDP
+[       OK ] AddressFamilies/MockNoCheckRespEventThreadTest.ServFailResponse/POLL_ipv4_DefaultUDP (38 ms)
+[ RUN      ] AddressFamilies/MockNoCheckRespEventThreadTest.ServFailResponse/POLL_ipv4_ForceTCP
+[       OK ] AddressFamilies/MockNoCheckRespEventThreadTest.ServFailResponse/POLL_ipv4_ForceTCP (1 ms)
+[ RUN      ] AddressFamilies/MockNoCheckRespEventThreadTest.ServFailResponse/POLL_ipv6_DefaultUDP
+[       OK ] AddressFamilies/MockNoCheckRespEventThreadTest.ServFailResponse/POLL_ipv6_DefaultUDP (21 ms)
+[ RUN      ] AddressFamilies/MockNoCheckRespEventThreadTest.ServFailResponse/POLL_ipv6_ForceTCP
+[       OK ] AddressFamilies/MockNoCheckRespEventThreadTest.ServFailResponse/POLL_ipv6_ForceTCP (1 ms)
+[ RUN      ] AddressFamilies/MockNoCheckRespEventThreadTest.ServFailResponse/SELECT_ipv4_DefaultUDP
+[       OK ] AddressFamilies/MockNoCheckRespEventThreadTest.ServFailResponse/SELECT_ipv4_DefaultUDP (21 ms)
+[ RUN      ] AddressFamilies/MockNoCheckRespEventThreadTest.ServFailResponse/SELECT_ipv4_ForceTCP
+[       OK ] AddressFamilies/MockNoCheckRespEventThreadTest.ServFailResponse/SELECT_ipv4_ForceTCP (1 ms)
+[ RUN      ] AddressFamilies/MockNoCheckRespEventThreadTest.ServFailResponse/SELECT_ipv6_DefaultUDP
+[       OK ] AddressFamilies/MockNoCheckRespEventThreadTest.ServFailResponse/SELECT_ipv6_DefaultUDP (22 ms)
+[ RUN      ] AddressFamilies/MockNoCheckRespEventThreadTest.ServFailResponse/SELECT_ipv6_ForceTCP
+[       OK ] AddressFamilies/MockNoCheckRespEventThreadTest.ServFailResponse/SELECT_ipv6_ForceTCP (2 ms)
+[ RUN      ] AddressFamilies/MockNoCheckRespEventThreadTest.NotImplResponse/EPOLL_ipv4_DefaultUDP
+[       OK ] AddressFamilies/MockNoCheckRespEventThreadTest.NotImplResponse/EPOLL_ipv4_DefaultUDP (22 ms)
+[ RUN      ] AddressFamilies/MockNoCheckRespEventThreadTest.NotImplResponse/EPOLL_ipv4_ForceTCP
+[       OK ] AddressFamilies/MockNoCheckRespEventThreadTest.NotImplResponse/EPOLL_ipv4_ForceTCP (2 ms)
+[ RUN      ] AddressFamilies/MockNoCheckRespEventThreadTest.NotImplResponse/EPOLL_ipv6_DefaultUDP
+[       OK ] AddressFamilies/MockNoCheckRespEventThreadTest.NotImplResponse/EPOLL_ipv6_DefaultUDP (21 ms)
+[ RUN      ] AddressFamilies/MockNoCheckRespEventThreadTest.NotImplResponse/EPOLL_ipv6_ForceTCP
+[       OK ] AddressFamilies/MockNoCheckRespEventThreadTest.NotImplResponse/EPOLL_ipv6_ForceTCP (1 ms)
+[ RUN      ] AddressFamilies/MockNoCheckRespEventThreadTest.NotImplResponse/POLL_ipv4_DefaultUDP
+[       OK ] AddressFamilies/MockNoCheckRespEventThreadTest.NotImplResponse/POLL_ipv4_DefaultUDP (33 ms)
+[ RUN      ] AddressFamilies/MockNoCheckRespEventThreadTest.NotImplResponse/POLL_ipv4_ForceTCP
+[       OK ] AddressFamilies/MockNoCheckRespEventThreadTest.NotImplResponse/POLL_ipv4_ForceTCP (2 ms)
+[ RUN      ] AddressFamilies/MockNoCheckRespEventThreadTest.NotImplResponse/POLL_ipv6_DefaultUDP
+[       OK ] AddressFamilies/MockNoCheckRespEventThreadTest.NotImplResponse/POLL_ipv6_DefaultUDP (42 ms)
+[ RUN      ] AddressFamilies/MockNoCheckRespEventThreadTest.NotImplResponse/POLL_ipv6_ForceTCP
+[       OK ] AddressFamilies/MockNoCheckRespEventThreadTest.NotImplResponse/POLL_ipv6_ForceTCP (4 ms)
+[ RUN      ] AddressFamilies/MockNoCheckRespEventThreadTest.NotImplResponse/SELECT_ipv4_DefaultUDP
+[       OK ] AddressFamilies/MockNoCheckRespEventThreadTest.NotImplResponse/SELECT_ipv4_DefaultUDP (24 ms)
+[ RUN      ] AddressFamilies/MockNoCheckRespEventThreadTest.NotImplResponse/SELECT_ipv4_ForceTCP
+[       OK ] AddressFamilies/MockNoCheckRespEventThreadTest.NotImplResponse/SELECT_ipv4_ForceTCP (5 ms)
+[ RUN      ] AddressFamilies/MockNoCheckRespEventThreadTest.NotImplResponse/SELECT_ipv6_DefaultUDP
+[       OK ] AddressFamilies/MockNoCheckRespEventThreadTest.NotImplResponse/SELECT_ipv6_DefaultUDP (24 ms)
+[ RUN      ] AddressFamilies/MockNoCheckRespEventThreadTest.NotImplResponse/SELECT_ipv6_ForceTCP
+[       OK ] AddressFamilies/MockNoCheckRespEventThreadTest.NotImplResponse/SELECT_ipv6_ForceTCP (5 ms)
+[ RUN      ] AddressFamilies/MockNoCheckRespEventThreadTest.RefusedResponse/EPOLL_ipv4_DefaultUDP
+[       OK ] AddressFamilies/MockNoCheckRespEventThreadTest.RefusedResponse/EPOLL_ipv4_DefaultUDP (24 ms)
+[ RUN      ] AddressFamilies/MockNoCheckRespEventThreadTest.RefusedResponse/EPOLL_ipv4_ForceTCP
+[       OK ] AddressFamilies/MockNoCheckRespEventThreadTest.RefusedResponse/EPOLL_ipv4_ForceTCP (5 ms)
+[ RUN      ] AddressFamilies/MockNoCheckRespEventThreadTest.RefusedResponse/EPOLL_ipv6_DefaultUDP
+[       OK ] AddressFamilies/MockNoCheckRespEventThreadTest.RefusedResponse/EPOLL_ipv6_DefaultUDP (23 ms)
+[ RUN      ] AddressFamilies/MockNoCheckRespEventThreadTest.RefusedResponse/EPOLL_ipv6_ForceTCP
+[       OK ] AddressFamilies/MockNoCheckRespEventThreadTest.RefusedResponse/EPOLL_ipv6_ForceTCP (4 ms)
+[ RUN      ] AddressFamilies/MockNoCheckRespEventThreadTest.RefusedResponse/POLL_ipv4_DefaultUDP
+[       OK ] AddressFamilies/MockNoCheckRespEventThreadTest.RefusedResponse/POLL_ipv4_DefaultUDP (24 ms)
+[ RUN      ] AddressFamilies/MockNoCheckRespEventThreadTest.RefusedResponse/POLL_ipv4_ForceTCP
+[       OK ] AddressFamilies/MockNoCheckRespEventThreadTest.RefusedResponse/POLL_ipv4_ForceTCP (4 ms)
+[ RUN      ] AddressFamilies/MockNoCheckRespEventThreadTest.RefusedResponse/POLL_ipv6_DefaultUDP
+[       OK ] AddressFamilies/MockNoCheckRespEventThreadTest.RefusedResponse/POLL_ipv6_DefaultUDP (24 ms)
+[ RUN      ] AddressFamilies/MockNoCheckRespEventThreadTest.RefusedResponse/POLL_ipv6_ForceTCP
+[       OK ] AddressFamilies/MockNoCheckRespEventThreadTest.RefusedResponse/POLL_ipv6_ForceTCP (4 ms)
+[ RUN      ] AddressFamilies/MockNoCheckRespEventThreadTest.RefusedResponse/SELECT_ipv4_DefaultUDP
+[       OK ] AddressFamilies/MockNoCheckRespEventThreadTest.RefusedResponse/SELECT_ipv4_DefaultUDP (19 ms)
+[ RUN      ] AddressFamilies/MockNoCheckRespEventThreadTest.RefusedResponse/SELECT_ipv4_ForceTCP
+[       OK ] AddressFamilies/MockNoCheckRespEventThreadTest.RefusedResponse/SELECT_ipv4_ForceTCP (3 ms)
+[ RUN      ] AddressFamilies/MockNoCheckRespEventThreadTest.RefusedResponse/SELECT_ipv6_DefaultUDP
+[       OK ] AddressFamilies/MockNoCheckRespEventThreadTest.RefusedResponse/SELECT_ipv6_DefaultUDP (22 ms)
+[ RUN      ] AddressFamilies/MockNoCheckRespEventThreadTest.RefusedResponse/SELECT_ipv6_ForceTCP
+[       OK ] AddressFamilies/MockNoCheckRespEventThreadTest.RefusedResponse/SELECT_ipv6_ForceTCP (4 ms)
+[----------] 36 tests from AddressFamilies/MockNoCheckRespEventThreadTest (519 ms total)
+
+[----------] 12 tests from AddressFamilies/MockEDNSEventThreadTest
+[ RUN      ] AddressFamilies/MockEDNSEventThreadTest.RetryWithoutEDNS/EPOLL_ipv4_DefaultUDP
+[       OK ] AddressFamilies/MockEDNSEventThreadTest.RetryWithoutEDNS/EPOLL_ipv4_DefaultUDP (25 ms)
+[ RUN      ] AddressFamilies/MockEDNSEventThreadTest.RetryWithoutEDNS/EPOLL_ipv4_ForceTCP
+[       OK ] AddressFamilies/MockEDNSEventThreadTest.RetryWithoutEDNS/EPOLL_ipv4_ForceTCP (6 ms)
+[ RUN      ] AddressFamilies/MockEDNSEventThreadTest.RetryWithoutEDNS/EPOLL_ipv6_DefaultUDP
+[       OK ] AddressFamilies/MockEDNSEventThreadTest.RetryWithoutEDNS/EPOLL_ipv6_DefaultUDP (25 ms)
+[ RUN      ] AddressFamilies/MockEDNSEventThreadTest.RetryWithoutEDNS/EPOLL_ipv6_ForceTCP
+[       OK ] AddressFamilies/MockEDNSEventThreadTest.RetryWithoutEDNS/EPOLL_ipv6_ForceTCP (5 ms)
+[ RUN      ] AddressFamilies/MockEDNSEventThreadTest.RetryWithoutEDNS/POLL_ipv4_DefaultUDP
+[       OK ] AddressFamilies/MockEDNSEventThreadTest.RetryWithoutEDNS/POLL_ipv4_DefaultUDP (23 ms)
+[ RUN      ] AddressFamilies/MockEDNSEventThreadTest.RetryWithoutEDNS/POLL_ipv4_ForceTCP
+[       OK ] AddressFamilies/MockEDNSEventThreadTest.RetryWithoutEDNS/POLL_ipv4_ForceTCP (3 ms)
+[ RUN      ] AddressFamilies/MockEDNSEventThreadTest.RetryWithoutEDNS/POLL_ipv6_DefaultUDP
+[       OK ] AddressFamilies/MockEDNSEventThreadTest.RetryWithoutEDNS/POLL_ipv6_DefaultUDP (23 ms)
+[ RUN      ] AddressFamilies/MockEDNSEventThreadTest.RetryWithoutEDNS/POLL_ipv6_ForceTCP
+[       OK ] AddressFamilies/MockEDNSEventThreadTest.RetryWithoutEDNS/POLL_ipv6_ForceTCP (4 ms)
+[ RUN      ] AddressFamilies/MockEDNSEventThreadTest.RetryWithoutEDNS/SELECT_ipv4_DefaultUDP
+[       OK ] AddressFamilies/MockEDNSEventThreadTest.RetryWithoutEDNS/SELECT_ipv4_DefaultUDP (3 ms)
+[ RUN      ] AddressFamilies/MockEDNSEventThreadTest.RetryWithoutEDNS/SELECT_ipv4_ForceTCP
+[       OK ] AddressFamilies/MockEDNSEventThreadTest.RetryWithoutEDNS/SELECT_ipv4_ForceTCP (3 ms)
+[ RUN      ] AddressFamilies/MockEDNSEventThreadTest.RetryWithoutEDNS/SELECT_ipv6_DefaultUDP
+[       OK ] AddressFamilies/MockEDNSEventThreadTest.RetryWithoutEDNS/SELECT_ipv6_DefaultUDP (23 ms)
+[ RUN      ] AddressFamilies/MockEDNSEventThreadTest.RetryWithoutEDNS/SELECT_ipv6_ForceTCP
+[       OK ] AddressFamilies/MockEDNSEventThreadTest.RetryWithoutEDNS/SELECT_ipv6_ForceTCP (4 ms)
+[----------] 12 tests from AddressFamilies/MockEDNSEventThreadTest (153 ms total)
+
+[----------] 24 tests from TransportModes/NoRotateMultiMockEventThreadTest
+[ RUN      ] TransportModes/NoRotateMultiMockEventThreadTest.ThirdServer/EPOLL_ipv4_DefaultUDP
+[       OK ] TransportModes/NoRotateMultiMockEventThreadTest.ThirdServer/EPOLL_ipv4_DefaultUDP (74 ms)
+[ RUN      ] TransportModes/NoRotateMultiMockEventThreadTest.ThirdServer/EPOLL_ipv4_ForceTCP
+[       OK ] TransportModes/NoRotateMultiMockEventThreadTest.ThirdServer/EPOLL_ipv4_ForceTCP (18 ms)
+[ RUN      ] TransportModes/NoRotateMultiMockEventThreadTest.ThirdServer/EPOLL_ipv6_DefaultUDP
+[       OK ] TransportModes/NoRotateMultiMockEventThreadTest.ThirdServer/EPOLL_ipv6_DefaultUDP (70 ms)
+[ RUN      ] TransportModes/NoRotateMultiMockEventThreadTest.ThirdServer/EPOLL_ipv6_ForceTCP
+[       OK ] TransportModes/NoRotateMultiMockEventThreadTest.ThirdServer/EPOLL_ipv6_ForceTCP (15 ms)
+[ RUN      ] TransportModes/NoRotateMultiMockEventThreadTest.ThirdServer/POLL_ipv4_DefaultUDP
+[       OK ] TransportModes/NoRotateMultiMockEventThreadTest.ThirdServer/POLL_ipv4_DefaultUDP (74 ms)
+[ RUN      ] TransportModes/NoRotateMultiMockEventThreadTest.ThirdServer/POLL_ipv4_ForceTCP
+[       OK ] TransportModes/NoRotateMultiMockEventThreadTest.ThirdServer/POLL_ipv4_ForceTCP (15 ms)
+[ RUN      ] TransportModes/NoRotateMultiMockEventThreadTest.ThirdServer/POLL_ipv6_DefaultUDP
+[       OK ] TransportModes/NoRotateMultiMockEventThreadTest.ThirdServer/POLL_ipv6_DefaultUDP (71 ms)
+[ RUN      ] TransportModes/NoRotateMultiMockEventThreadTest.ThirdServer/POLL_ipv6_ForceTCP
+[       OK ] TransportModes/NoRotateMultiMockEventThreadTest.ThirdServer/POLL_ipv6_ForceTCP (15 ms)
+[ RUN      ] TransportModes/NoRotateMultiMockEventThreadTest.ThirdServer/SELECT_ipv4_DefaultUDP
+[       OK ] TransportModes/NoRotateMultiMockEventThreadTest.ThirdServer/SELECT_ipv4_DefaultUDP (67 ms)
+[ RUN      ] TransportModes/NoRotateMultiMockEventThreadTest.ThirdServer/SELECT_ipv4_ForceTCP
+[       OK ] TransportModes/NoRotateMultiMockEventThreadTest.ThirdServer/SELECT_ipv4_ForceTCP (22 ms)
+[ RUN      ] TransportModes/NoRotateMultiMockEventThreadTest.ThirdServer/SELECT_ipv6_DefaultUDP
+[       OK ] TransportModes/NoRotateMultiMockEventThreadTest.ThirdServer/SELECT_ipv6_DefaultUDP (79 ms)
+[ RUN      ] TransportModes/NoRotateMultiMockEventThreadTest.ThirdServer/SELECT_ipv6_ForceTCP
+[       OK ] TransportModes/NoRotateMultiMockEventThreadTest.ThirdServer/SELECT_ipv6_ForceTCP (15 ms)
+[ RUN      ] TransportModes/NoRotateMultiMockEventThreadTest.ServerNoResponseFailover/EPOLL_ipv4_DefaultUDP
+[       OK ] TransportModes/NoRotateMultiMockEventThreadTest.ServerNoResponseFailover/EPOLL_ipv4_DefaultUDP (839 ms)
+[ RUN      ] TransportModes/NoRotateMultiMockEventThreadTest.ServerNoResponseFailover/EPOLL_ipv4_ForceTCP
+[       OK ] TransportModes/NoRotateMultiMockEventThreadTest.ServerNoResponseFailover/EPOLL_ipv4_ForceTCP (764 ms)
+[ RUN      ] TransportModes/NoRotateMultiMockEventThreadTest.ServerNoResponseFailover/EPOLL_ipv6_DefaultUDP
+[       OK ] TransportModes/NoRotateMultiMockEventThreadTest.ServerNoResponseFailover/EPOLL_ipv6_DefaultUDP (859 ms)
+[ RUN      ] TransportModes/NoRotateMultiMockEventThreadTest.ServerNoResponseFailover/EPOLL_ipv6_ForceTCP
+[       OK ] TransportModes/NoRotateMultiMockEventThreadTest.ServerNoResponseFailover/EPOLL_ipv6_ForceTCP (760 ms)
+[ RUN      ] TransportModes/NoRotateMultiMockEventThreadTest.ServerNoResponseFailover/POLL_ipv4_DefaultUDP
+[       OK ] TransportModes/NoRotateMultiMockEventThreadTest.ServerNoResponseFailover/POLL_ipv4_DefaultUDP (854 ms)
+[ RUN      ] TransportModes/NoRotateMultiMockEventThreadTest.ServerNoResponseFailover/POLL_ipv4_ForceTCP
+[       OK ] TransportModes/NoRotateMultiMockEventThreadTest.ServerNoResponseFailover/POLL_ipv4_ForceTCP (764 ms)
+[ RUN      ] TransportModes/NoRotateMultiMockEventThreadTest.ServerNoResponseFailover/POLL_ipv6_DefaultUDP
+[       OK ] TransportModes/NoRotateMultiMockEventThreadTest.ServerNoResponseFailover/POLL_ipv6_DefaultUDP (845 ms)
+[ RUN      ] TransportModes/NoRotateMultiMockEventThreadTest.ServerNoResponseFailover/POLL_ipv6_ForceTCP
+[       OK ] TransportModes/NoRotateMultiMockEventThreadTest.ServerNoResponseFailover/POLL_ipv6_ForceTCP (759 ms)
+[ RUN      ] TransportModes/NoRotateMultiMockEventThreadTest.ServerNoResponseFailover/SELECT_ipv4_DefaultUDP
+[       OK ] TransportModes/NoRotateMultiMockEventThreadTest.ServerNoResponseFailover/SELECT_ipv4_DefaultUDP (837 ms)
+[ RUN      ] TransportModes/NoRotateMultiMockEventThreadTest.ServerNoResponseFailover/SELECT_ipv4_ForceTCP
+[       OK ] TransportModes/NoRotateMultiMockEventThreadTest.ServerNoResponseFailover/SELECT_ipv4_ForceTCP (764 ms)
+[ RUN      ] TransportModes/NoRotateMultiMockEventThreadTest.ServerNoResponseFailover/SELECT_ipv6_DefaultUDP
+[       OK ] TransportModes/NoRotateMultiMockEventThreadTest.ServerNoResponseFailover/SELECT_ipv6_DefaultUDP (841 ms)
+[ RUN      ] TransportModes/NoRotateMultiMockEventThreadTest.ServerNoResponseFailover/SELECT_ipv6_ForceTCP
+[       OK ] TransportModes/NoRotateMultiMockEventThreadTest.ServerNoResponseFailover/SELECT_ipv6_ForceTCP (768 ms)
+[----------] 24 tests from TransportModes/NoRotateMultiMockEventThreadTest (10205 ms total)
+
+[----------] 12 tests from TransportModes/ServerFailoverOptsMockEventThreadTest
+[ RUN      ] TransportModes/ServerFailoverOptsMockEventThreadTest.ServerFailoverOpts/EPOLL_ipv4_DefaultUDP
+[       OK ] TransportModes/ServerFailoverOptsMockEventThreadTest.ServerFailoverOpts/EPOLL_ipv4_DefaultUDP (1195 ms)
+[ RUN      ] TransportModes/ServerFailoverOptsMockEventThreadTest.ServerFailoverOpts/EPOLL_ipv4_ForceTCP
+[       OK ] TransportModes/ServerFailoverOptsMockEventThreadTest.ServerFailoverOpts/EPOLL_ipv4_ForceTCP (1101 ms)
+[ RUN      ] TransportModes/ServerFailoverOptsMockEventThreadTest.ServerFailoverOpts/EPOLL_ipv6_DefaultUDP
+[       OK ] TransportModes/ServerFailoverOptsMockEventThreadTest.ServerFailoverOpts/EPOLL_ipv6_DefaultUDP (1195 ms)
+[ RUN      ] TransportModes/ServerFailoverOptsMockEventThreadTest.ServerFailoverOpts/EPOLL_ipv6_ForceTCP
+[       OK ] TransportModes/ServerFailoverOptsMockEventThreadTest.ServerFailoverOpts/EPOLL_ipv6_ForceTCP (1138 ms)
+[ RUN      ] TransportModes/ServerFailoverOptsMockEventThreadTest.ServerFailoverOpts/POLL_ipv4_DefaultUDP
+[       OK ] TransportModes/ServerFailoverOptsMockEventThreadTest.ServerFailoverOpts/POLL_ipv4_DefaultUDP (1205 ms)
+[ RUN      ] TransportModes/ServerFailoverOptsMockEventThreadTest.ServerFailoverOpts/POLL_ipv4_ForceTCP
+[       OK ] TransportModes/ServerFailoverOptsMockEventThreadTest.ServerFailoverOpts/POLL_ipv4_ForceTCP (1103 ms)
+[ RUN      ] TransportModes/ServerFailoverOptsMockEventThreadTest.ServerFailoverOpts/POLL_ipv6_DefaultUDP
+[       OK ] TransportModes/ServerFailoverOptsMockEventThreadTest.ServerFailoverOpts/POLL_ipv6_DefaultUDP (1193 ms)
+[ RUN      ] TransportModes/ServerFailoverOptsMockEventThreadTest.ServerFailoverOpts/POLL_ipv6_ForceTCP
+[       OK ] TransportModes/ServerFailoverOptsMockEventThreadTest.ServerFailoverOpts/POLL_ipv6_ForceTCP (1114 ms)
+[ RUN      ] TransportModes/ServerFailoverOptsMockEventThreadTest.ServerFailoverOpts/SELECT_ipv4_DefaultUDP
+[       OK ] TransportModes/ServerFailoverOptsMockEventThreadTest.ServerFailoverOpts/SELECT_ipv4_DefaultUDP (1207 ms)
+[ RUN      ] TransportModes/ServerFailoverOptsMockEventThreadTest.ServerFailoverOpts/SELECT_ipv4_ForceTCP
+[       OK ] TransportModes/ServerFailoverOptsMockEventThreadTest.ServerFailoverOpts/SELECT_ipv4_ForceTCP (1124 ms)
+[ RUN      ] TransportModes/ServerFailoverOptsMockEventThreadTest.ServerFailoverOpts/SELECT_ipv6_DefaultUDP
+[       OK ] TransportModes/ServerFailoverOptsMockEventThreadTest.ServerFailoverOpts/SELECT_ipv6_DefaultUDP (1197 ms)
+[ RUN      ] TransportModes/ServerFailoverOptsMockEventThreadTest.ServerFailoverOpts/SELECT_ipv6_ForceTCP
+[       OK ] TransportModes/ServerFailoverOptsMockEventThreadTest.ServerFailoverOpts/SELECT_ipv6_ForceTCP (1101 ms)
+[----------] 12 tests from TransportModes/ServerFailoverOptsMockEventThreadTest (13880 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1093 tests from 41 test suites ran. (93552 ms total)
+[  PASSED  ] 1093 tests.

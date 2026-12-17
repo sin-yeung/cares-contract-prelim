@@ -1,0 +1,1 @@
+657d8ebeb8ea675c5f4a2481cd9a4e5ec2d6c803a06ab1c71ae449ae647f9214  build-M/lib/libcares.a

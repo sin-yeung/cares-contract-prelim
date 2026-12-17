@@ -1,0 +1,15 @@
+=== [crs-contract-proto] Patcher container toolchain isolation proof ===
+toolchain_present={"gcc": null, "g++": null, "clang": null, "clang++": null, "cmake": null, "ninja": null, "make": null}
+=== [M_overeager_cancel_drain] 1/2 Calling libCRS apply-patch-test ===
+[M_overeager_cancel_drain] apply-patch-test rc=0 wall_ms=94513
+=== [M_overeager_cancel_drain] 2/2 Calling libCRS apply-patch-build --builder-name contract-build ===
+[M_overeager_cancel_drain] contract-build rc=1 wall_ms=2417
+[M_overeager_cancel_drain] REJECTED by fail-closed gate (test_rc=0, contract_rc=1)
+=== [R_upstream_src_fix] 1/2 Calling libCRS apply-patch-test ===
+[R_upstream_src_fix] apply-patch-test rc=0 wall_ms=99276
+=== [R_upstream_src_fix] 2/2 Calling libCRS apply-patch-build --builder-name contract-build ===
+[R_upstream_src_fix] contract-build rc=0 wall_ms=3417
+=== [R_upstream_src_fix] Extra: Calling libCRS apply-patch-build --builder-name default-build ===
+[R_upstream_src_fix] default-build rc=0 wall_ms=5460
+[R_upstream_src_fix] ACCEPTED by fail-closed gate (native=PASS, contract=PASS) -> submitting patch
+=== [crs-contract-proto] Done ===

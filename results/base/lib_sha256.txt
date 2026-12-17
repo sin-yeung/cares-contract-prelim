@@ -1,0 +1,1 @@
+081786e4cc50fabfece4f1b72f7afb4725713ee43de07adbdd34896f6ef3288d  build-base/lib/libcares.a

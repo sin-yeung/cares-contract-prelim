@@ -1,0 +1,38 @@
+/usr/local/bin/run-contract-builder.sh: line 71:    50 Aborted                 (core dumped) "$OUT_META/probe" > "$OUT_META/probe_closed_port_obs.json" 2> "$OUT_META/probe_closed_port_stderr.log"
+{
+  "builder": "contract-build",
+  "libcares_sha256": "bde56d2d3be7a0e9fa74a36d8529cee37cb74a1a75bcfe7fe46891a7006b819b",
+  "probe_exit": 0,
+  "verdict_exit": 1,
+  "closed_port_exit": 134,
+  "timings_ms": {
+    "cmake_ninja_build": 181,
+    "probe_compile": 66,
+    "probe_and_verify": 70,
+    "total_in_container": 339
+  },
+  "contract_result": {
+    "contract_id": "C-CANCEL-REENTRANT-PRESERVE-01",
+    "provenance": "a2c6fbde:docs/ares_cancel.3:15-25",
+    "verdict": "FAIL",
+    "violations": {
+      "q2_calls_during_first_cancel": {
+        "expected": 0,
+        "observed": 1
+      },
+      "active_queries_after_first_cancel": {
+        "expected": 1,
+        "observed": 0
+      }
+    },
+    "observed": {
+      "q1_cancel_calls": 1,
+      "q1_cancelled": 1,
+      "q2_submit_status": 0,
+      "q2_calls_during_first_cancel": 1,
+      "active_queries_after_first_cancel": 0,
+      "q2_calls_after_second_cancel": 1,
+      "active_queries_final": 0
+    }
+  }
+}

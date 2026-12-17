@@ -1,0 +1,1 @@
+3847985016be21017beeeeef43d3570605c2fbbd2e79c88feb5339e35b946b32  build-R/lib/libcares.a

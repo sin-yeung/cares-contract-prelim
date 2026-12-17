@@ -1,0 +1,1 @@
+0b4d859e491a352bd98c402813a6b9e32cd60981b469bad4e666357a017ff5d4  /work/build-contract/lib/libcares.a

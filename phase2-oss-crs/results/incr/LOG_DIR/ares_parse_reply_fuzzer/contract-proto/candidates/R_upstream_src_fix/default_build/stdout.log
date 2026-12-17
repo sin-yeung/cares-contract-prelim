@@ -1,0 +1,140 @@
+---------------------------------------------------------------
+sysctl: setting key "vm.mmap_rnd_bits", ignoring: Read-only file system
+vm.mmap_rnd_bits = 28
+Compiling libFuzzer to /usr/lib/libFuzzingEngine.a...  done.
+---------------------------------------------------------------
+CC=clang
+CXX=clang++
+CFLAGS=-O1   -fno-omit-frame-pointer   -gline-tables-only   -Wno-error=incompatible-function-pointer-types   -Wno-error=int-conversion   -Wno-error=deprecated-declarations   -Wno-error=implicit-function-declaration   -Wno-error=implicit-int   -Wno-error=unknown-warning-option   -Wno-error=vla-cxx-extension   -DFUZZING_BUILD_MODE_UNSAFE_FOR_PRODUCTION -fsanitize=address -fsanitize-address-use-after-scope -fsanitize=fuzzer-no-link
+CXXFLAGS=-O1   -fno-omit-frame-pointer   -gline-tables-only   -Wno-error=incompatible-function-pointer-types   -Wno-error=int-conversion   -Wno-error=deprecated-declarations   -Wno-error=implicit-function-declaration   -Wno-error=implicit-int   -Wno-error=unknown-warning-option   -Wno-error=vla-cxx-extension   -DFUZZING_BUILD_MODE_UNSAFE_FOR_PRODUCTION -fsanitize=address -fsanitize-address-use-after-scope -fsanitize=fuzzer-no-link -stdlib=libc++
+RUSTFLAGS=--cfg fuzzing -Zsanitizer=address -Cdebuginfo=1 -Cforce-frame-pointers
+---------------------------------------------------------------
++ BUILD_DIR=/work/build-cares-fuzz
++ cd /src/c-ares
++ '[' '!' -f /work/build-cares-fuzz/build.ninja ']'
+++ nproc
++ ninja -C /work/build-cares-fuzz -j6
+ninja: Entering directory `/work/build-cares-fuzz'
+[1/92] Building C object src/lib/CMakeFiles/c-ares.dir/ares_cancel.c.o
+[2/92] Building C object src/lib/CMakeFiles/c-ares.dir/ares_addrinfo_localhost.c.o
+[3/92] Building C object src/lib/CMakeFiles/c-ares.dir/ares_close_sockets.c.o
+[4/92] Building C object src/lib/CMakeFiles/c-ares.dir/ares_cookie.c.o
+[5/92] Building C object src/lib/CMakeFiles/c-ares.dir/ares_addrinfo2hostent.c.o
+[6/92] Building C object src/lib/CMakeFiles/c-ares.dir/ares_free_string.c.o
+[7/92] Building C object src/lib/CMakeFiles/c-ares.dir/ares_data.c.o
+[8/92] Building C object src/lib/CMakeFiles/c-ares.dir/ares_free_hostent.c.o
+[9/92] Building C object src/lib/CMakeFiles/c-ares.dir/ares_destroy.c.o
+[10/92] Building C object src/lib/CMakeFiles/c-ares.dir/ares_freeaddrinfo.c.o
+[11/92] Building C object src/lib/CMakeFiles/c-ares.dir/ares_getenv.c.o
+[12/92] Building C object src/lib/CMakeFiles/c-ares.dir/ares_conn.c.o
+[13/92] Building C object src/lib/CMakeFiles/c-ares.dir/ares_gethostbyaddr.c.o
+[14/92] Building C object src/lib/CMakeFiles/c-ares.dir/ares_gethostbyname.c.o
+[15/92] Building C object src/lib/CMakeFiles/c-ares.dir/ares_getaddrinfo.c.o
+[16/92] Building C object src/lib/CMakeFiles/c-ares.dir/ares_getnameinfo.c.o
+[17/92] Building C object src/lib/CMakeFiles/c-ares.dir/ares_library_init.c.o
+[18/92] Building C object src/lib/CMakeFiles/c-ares.dir/ares_init.c.o
+[19/92] Building C object src/lib/CMakeFiles/c-ares.dir/ares_hosts_file.c.o
+[20/92] Building C object src/lib/CMakeFiles/c-ares.dir/ares_parse_into_addrinfo.c.o
+[21/92] Building C object src/lib/CMakeFiles/c-ares.dir/ares_metrics.c.o
+[22/92] Building C object src/lib/CMakeFiles/c-ares.dir/ares_qcache.c.o
+[23/92] Building C object src/lib/CMakeFiles/c-ares.dir/ares_query.c.o
+[24/92] Building C object src/lib/CMakeFiles/c-ares.dir/ares_options.c.o
+[25/92] Building C object src/lib/CMakeFiles/c-ares.dir/ares_send.c.o
+[26/92] Building C object src/lib/CMakeFiles/c-ares.dir/ares_search.c.o
+[27/92] Building C object src/lib/CMakeFiles/c-ares.dir/ares_strerror.c.o
+[28/92] Building C object src/lib/CMakeFiles/c-ares.dir/ares_set_socket_functions.c.o
+[29/92] Building C object src/lib/CMakeFiles/c-ares.dir/ares_socket.c.o
+[30/92] Building C object src/lib/CMakeFiles/c-ares.dir/ares_sysconfig.c.o
+[31/92] Building C object src/lib/CMakeFiles/c-ares.dir/ares_sortaddrinfo.c.o
+[32/92] Building C object src/lib/CMakeFiles/c-ares.dir/ares_sysconfig_win.c.o
+[33/92] Building C object src/lib/CMakeFiles/c-ares.dir/ares_timeout.c.o
+[34/92] Building C object src/lib/CMakeFiles/c-ares.dir/ares_version.c.o
+[35/92] Building C object src/lib/CMakeFiles/c-ares.dir/ares_sysconfig_files.c.o
+[36/92] Building C object src/lib/CMakeFiles/c-ares.dir/inet_ntop.c.o
+[37/92] Building C object src/lib/CMakeFiles/c-ares.dir/windows_port.c.o
+[38/92] Building C object src/lib/CMakeFiles/c-ares.dir/ares_process.c.o
+[39/92] Building C object src/lib/CMakeFiles/c-ares.dir/inet_net_pton.c.o
+[40/92] Building C object src/lib/CMakeFiles/c-ares.dir/dsa/ares_htable_asvp.c.o
+[41/92] Building C object src/lib/CMakeFiles/c-ares.dir/dsa/ares_htable_strvp.c.o
+[42/92] Building C object src/lib/CMakeFiles/c-ares.dir/dsa/ares_htable_dict.c.o
+[43/92] Building C object src/lib/CMakeFiles/c-ares.dir/dsa/ares_array.c.o
+[44/92] Building C object src/lib/CMakeFiles/c-ares.dir/dsa/ares_htable.c.o
+/src/c-ares/src/lib/dsa/ares_htable.c:52:62: warning: unused parameter 'htable' [-Wunused-parameter]
+   52 | static unsigned int ares_htable_generate_seed(ares_htable_t *htable)
+      |                                                              ^
+1 warning generated.
+[45/92] Building C object src/lib/CMakeFiles/c-ares.dir/dsa/ares_htable_szvp.c.o
+[46/92] Building C object src/lib/CMakeFiles/c-ares.dir/dsa/ares_htable_vpvp.c.o
+[47/92] Building C object src/lib/CMakeFiles/c-ares.dir/dsa/ares_htable_vpstr.c.o
+[48/92] Building C object src/lib/CMakeFiles/c-ares.dir/ares_update_servers.c.o
+[49/92] Building C object src/lib/CMakeFiles/c-ares.dir/event/ares_event_kqueue.c.o
+[50/92] Building C object src/lib/CMakeFiles/c-ares.dir/event/ares_event_configchg.c.o
+[51/92] Building C object src/lib/CMakeFiles/c-ares.dir/event/ares_event_poll.c.o
+[52/92] Building C object src/lib/CMakeFiles/c-ares.dir/event/ares_event_epoll.c.o
+[53/92] Building C object src/lib/CMakeFiles/c-ares.dir/dsa/ares_llist.c.o
+[54/92] Building C object src/lib/CMakeFiles/c-ares.dir/dsa/ares_slist.c.o
+[55/92] Building C object src/lib/CMakeFiles/c-ares.dir/event/ares_event_select.c.o
+[56/92] Building C object src/lib/CMakeFiles/c-ares.dir/event/ares_event_win32.c.o
+[57/92] Building C object src/lib/CMakeFiles/c-ares.dir/event/ares_event_wake_pipe.c.o
+[58/92] Building C object src/lib/CMakeFiles/c-ares.dir/legacy/ares_create_query.c.o
+[59/92] Building C object src/lib/CMakeFiles/c-ares.dir/legacy/ares_expand_name.c.o
+[60/92] Building C object src/lib/CMakeFiles/c-ares.dir/event/ares_event_thread.c.o
+[61/92] Building C object src/lib/CMakeFiles/c-ares.dir/legacy/ares_expand_string.c.o
+[62/92] Building C object src/lib/CMakeFiles/c-ares.dir/legacy/ares_fds.c.o
+[63/92] Building C object src/lib/CMakeFiles/c-ares.dir/legacy/ares_getsock.c.o
+[64/92] Building C object src/lib/CMakeFiles/c-ares.dir/legacy/ares_parse_a_reply.c.o
+[65/92] Building C object src/lib/CMakeFiles/c-ares.dir/legacy/ares_parse_aaaa_reply.c.o
+[66/92] Building C object src/lib/CMakeFiles/c-ares.dir/legacy/ares_parse_mx_reply.c.o
+[67/92] Building C object src/lib/CMakeFiles/c-ares.dir/legacy/ares_parse_caa_reply.c.o
+[68/92] Building C object src/lib/CMakeFiles/c-ares.dir/legacy/ares_parse_naptr_reply.c.o
+[69/92] Building C object src/lib/CMakeFiles/c-ares.dir/legacy/ares_parse_ns_reply.c.o
+[70/92] Building C object src/lib/CMakeFiles/c-ares.dir/legacy/ares_parse_ptr_reply.c.o
+[71/92] Building C object src/lib/CMakeFiles/c-ares.dir/legacy/ares_parse_soa_reply.c.o
+[72/92] Building C object src/lib/CMakeFiles/c-ares.dir/legacy/ares_parse_srv_reply.c.o
+[73/92] Building C object src/lib/CMakeFiles/c-ares.dir/legacy/ares_parse_txt_reply.c.o
+[74/92] Building C object src/lib/CMakeFiles/c-ares.dir/legacy/ares_parse_uri_reply.c.o
+[75/92] Building C object src/lib/CMakeFiles/c-ares.dir/record/ares_dns_multistring.c.o
+[76/92] Building C object src/lib/CMakeFiles/c-ares.dir/record/ares_dns_mapping.c.o
+[77/92] Building C object src/lib/CMakeFiles/c-ares.dir/record/ares_dns_name.c.o
+[78/92] Building C object src/lib/CMakeFiles/c-ares.dir/str/ares_str.c.o
+[79/92] Building C object src/lib/CMakeFiles/c-ares.dir/str/ares_strsplit.c.o
+[80/92] Building C object src/lib/CMakeFiles/c-ares.dir/record/ares_dns_parse.c.o
+[81/92] Building C object src/lib/CMakeFiles/c-ares.dir/record/ares_dns_write.c.o
+[82/92] Building C object src/lib/CMakeFiles/c-ares.dir/util/ares_timeval.c.o
+[83/92] Building C object src/lib/CMakeFiles/c-ares.dir/util/ares_math.c.o
+[84/92] Building C object src/lib/CMakeFiles/c-ares.dir/record/ares_dns_record.c.o
+[85/92] Building C object src/lib/CMakeFiles/c-ares.dir/util/ares_iface_ips.c.o
+[86/92] Building C object src/lib/CMakeFiles/c-ares.dir/util/ares_threads.c.o
+[87/92] Building C object src/lib/CMakeFiles/c-ares.dir/util/ares_rand.c.o
+/src/c-ares/src/lib/util/ares_rand.c:73:18: warning: unused variable 'data' [-Wunused-variable]
+   73 |   unsigned int   data;
+      |                  ^~~~
+/src/c-ares/src/lib/util/ares_rand.c:74:18: warning: unused variable 'tv' [-Wunused-variable]
+   74 |   ares_timeval_t tv;
+      |                  ^~
+/src/c-ares/src/lib/util/ares_rand.c:67:50: warning: unused parameter 'rc4_state' [-Wunused-parameter]
+   67 | static void ares_rc4_generate_key(ares_rand_rc4 *rc4_state, unsigned char *key,
+      |                                                  ^
+/src/c-ares/src/lib/util/ares_rand.c:55:21: warning: unused function 'ares_u32_from_ptr' [-Wunused-function]
+   55 | static unsigned int ares_u32_from_ptr(void *addr)
+      |                     ^~~~~~~~~~~~~~~~~
+4 warnings generated.
+[88/92] Building C object src/lib/CMakeFiles/c-ares.dir/str/ares_buf.c.o
+[89/92] Building C object src/lib/CMakeFiles/c-ares.dir/util/ares_uri.c.o
+[90/92] Linking C static library lib/libcares.a
+[91/92] Linking C executable bin/ahost
+[92/92] Linking C executable bin/adig
++ clang -O1 -fno-omit-frame-pointer -gline-tables-only -Wno-error=incompatible-function-pointer-types -Wno-error=int-conversion -Wno-error=deprecated-declarations -Wno-error=implicit-function-declaration -Wno-error=implicit-int -Wno-error=unknown-warning-option -Wno-error=vla-cxx-extension -DFUZZING_BUILD_MODE_UNSAFE_FOR_PRODUCTION -fsanitize=address -fsanitize-address-use-after-scope -fsanitize=fuzzer-no-link -DCARES_STATICLIB -I/src/c-ares/include -I/src/c-ares/src/lib -I/work/build-cares-fuzz -c /src/c-ares/test/ares-test-fuzz.c -o /work/ares-test-fuzz.o
++ clang++ -O1 -fno-omit-frame-pointer -gline-tables-only -Wno-error=incompatible-function-pointer-types -Wno-error=int-conversion -Wno-error=deprecated-declarations -Wno-error=implicit-function-declaration -Wno-error=implicit-int -Wno-error=unknown-warning-option -Wno-error=vla-cxx-extension -DFUZZING_BUILD_MODE_UNSAFE_FOR_PRODUCTION -fsanitize=address -fsanitize-address-use-after-scope -fsanitize=fuzzer-no-link -stdlib=libc++ -std=c++11 /work/ares-test-fuzz.o -o /out/ares_parse_reply_fuzzer -fsanitize=fuzzer /work/build-cares-fuzz/lib/libcares.a
++ clang -O1 -fno-omit-frame-pointer -gline-tables-only -Wno-error=incompatible-function-pointer-types -Wno-error=int-conversion -Wno-error=deprecated-declarations -Wno-error=implicit-function-declaration -Wno-error=implicit-int -Wno-error=unknown-warning-option -Wno-error=vla-cxx-extension -DFUZZING_BUILD_MODE_UNSAFE_FOR_PRODUCTION -fsanitize=address -fsanitize-address-use-after-scope -fsanitize=fuzzer-no-link -DCARES_STATICLIB -I/src/c-ares/include -I/src/c-ares/src/lib -I/work/build-cares-fuzz -c /src/c-ares/test/ares-test-fuzz-name.c -o /work/ares-test-fuzz-name.o
+/src/c-ares/test/ares-test-fuzz-name.c:65:3: warning: 'ares_init' is deprecated: Use ares_init_options instead [-Wdeprecated-declarations]
+   65 |   ares_init(&channel);
+      |   ^
+/src/c-ares/include/ares.h:495:26: note: 'ares_init' has been explicitly marked deprecated here
+  495 | CARES_EXTERN             CARES_DEPRECATED_FOR(ares_init_options) int ares_init(
+      |                          ^
+/src/c-ares/include/ares.h:153:22: note: expanded from macro 'CARES_DEPRECATED_FOR'
+  153 |       __attribute__((deprecated("Use " #f " instead")))
+      |                      ^
+1 warning generated.
++ clang++ -O1 -fno-omit-frame-pointer -gline-tables-only -Wno-error=incompatible-function-pointer-types -Wno-error=int-conversion -Wno-error=deprecated-declarations -Wno-error=implicit-function-declaration -Wno-error=implicit-int -Wno-error=unknown-warning-option -Wno-error=vla-cxx-extension -DFUZZING_BUILD_MODE_UNSAFE_FOR_PRODUCTION -fsanitize=address -fsanitize-address-use-after-scope -fsanitize=fuzzer-no-link -stdlib=libc++ -std=c++11 /work/ares-test-fuzz-name.o -o /out/ares_create_query_fuzzer -fsanitize=fuzzer /work/build-cares-fuzz/lib/libcares.a

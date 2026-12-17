@@ -1,0 +1,29 @@
+{
+  "contract_id": "C-DESTROY-NOTIFY-PENDING-01",
+  "provenance": "a2c6fbde:docs/ares_destroy.3:19-22",
+  "verdict": "FAIL",
+  "violations": {
+    "q1_calls": {
+      "expected": 1,
+      "observed": 0
+    },
+    "q2_calls": {
+      "expected": 1,
+      "observed": 0
+    },
+    "q1_edestruction": {
+      "expected": 1,
+      "observed": 0
+    },
+    "q2_edestruction": {
+      "expected": 1,
+      "observed": 0
+    }
+  },
+  "observed": {
+    "q1_calls": 0,
+    "q2_calls": 0,
+    "q1_edestruction": 0,
+    "q2_edestruction": 0
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "contract_id": "C-CANCEL-ALL-PENDING-EXACTLY-ONCE-02",
+  "category": "cancellation_and_callback_lifecycle",
+  "source_commit": "a2c6fbdecc35489c97217eb20cc0780277fef68f",
+  "source_path": "docs/ares_cancel.3",
+  "source_lines": "15-21",
+  "evidence_type": "documented_api_guarantee",
+  "expected": {
+    "q1_calls": 1,
+    "q2_calls": 1,
+    "q3_calls": 1,
+    "q1_cancelled": 1,
+    "q2_cancelled": 1,
+    "q3_cancelled": 1,
+    "active_queries_after_cancel": 0
+  }
+}

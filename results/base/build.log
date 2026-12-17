@@ -1,0 +1,492 @@
+-- The C compiler identification is GNU 11.4.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Performing Test HAVE__Wall
+-- Performing Test HAVE__Wall - Success
+-- Performing Test HAVE__Wextra
+-- Performing Test HAVE__Wextra - Success
+-- Performing Test HAVE__Waggregate_return
+-- Performing Test HAVE__Waggregate_return - Success
+-- Performing Test HAVE__Wcast_align
+-- Performing Test HAVE__Wcast_align - Success
+-- Performing Test HAVE__Wcast_qual
+-- Performing Test HAVE__Wcast_qual - Success
+-- Performing Test HAVE__Wconversion
+-- Performing Test HAVE__Wconversion - Success
+-- Performing Test HAVE__Wdeclaration_after_statement
+-- Performing Test HAVE__Wdeclaration_after_statement - Success
+-- Performing Test HAVE__Wdouble_promotion
+-- Performing Test HAVE__Wdouble_promotion - Success
+-- Performing Test HAVE__Wfloat_equal
+-- Performing Test HAVE__Wfloat_equal - Success
+-- Performing Test HAVE__Wformat_security
+-- Performing Test HAVE__Wformat_security - Success
+-- Performing Test HAVE__Winit_self
+-- Performing Test HAVE__Winit_self - Success
+-- Performing Test HAVE__Wjump_misses_init
+-- Performing Test HAVE__Wjump_misses_init - Success
+-- Performing Test HAVE__Wlogical_op
+-- Performing Test HAVE__Wlogical_op - Success
+-- Performing Test HAVE__Wmissing_braces
+-- Performing Test HAVE__Wmissing_braces - Success
+-- Performing Test HAVE__Wmissing_declarations
+-- Performing Test HAVE__Wmissing_declarations - Success
+-- Performing Test HAVE__Wmissing_format_attribute
+-- Performing Test HAVE__Wmissing_format_attribute - Success
+-- Performing Test HAVE__Wmissing_include_dirs
+-- Performing Test HAVE__Wmissing_include_dirs - Success
+-- Performing Test HAVE__Wmissing_prototypes
+-- Performing Test HAVE__Wmissing_prototypes - Success
+-- Performing Test HAVE__Wnested_externs
+-- Performing Test HAVE__Wnested_externs - Success
+-- Performing Test HAVE__Wno_coverage_mismatch
+-- Performing Test HAVE__Wno_coverage_mismatch - Success
+-- Performing Test HAVE__Wold_style_definition
+-- Performing Test HAVE__Wold_style_definition - Success
+-- Performing Test HAVE__Wpacked
+-- Performing Test HAVE__Wpacked - Success
+-- Performing Test HAVE__Wpedantic
+-- Performing Test HAVE__Wpedantic - Success
+-- Performing Test HAVE__Wpointer_arith
+-- Performing Test HAVE__Wpointer_arith - Success
+-- Performing Test HAVE__Wredundant_decls
+-- Performing Test HAVE__Wredundant_decls - Success
+-- Performing Test HAVE__Wshadow
+-- Performing Test HAVE__Wshadow - Success
+-- Performing Test HAVE__Wsign_conversion
+-- Performing Test HAVE__Wsign_conversion - Success
+-- Performing Test HAVE__Wstrict_overflow
+-- Performing Test HAVE__Wstrict_overflow - Success
+-- Performing Test HAVE__Wstrict_prototypes
+-- Performing Test HAVE__Wstrict_prototypes - Success
+-- Performing Test HAVE__Wtrampolines
+-- Performing Test HAVE__Wtrampolines - Success
+-- Performing Test HAVE__Wundef
+-- Performing Test HAVE__Wundef - Success
+-- Performing Test HAVE__Wunreachable_code
+-- Performing Test HAVE__Wunreachable_code - Success
+-- Performing Test HAVE__Wunused
+-- Performing Test HAVE__Wunused - Success
+-- Performing Test HAVE__Wvariadic_macros
+-- Performing Test HAVE__Wvariadic_macros - Success
+-- Performing Test HAVE__Wvla
+-- Performing Test HAVE__Wvla - Success
+-- Performing Test HAVE__Wwrite_strings
+-- Performing Test HAVE__Wwrite_strings - Success
+-- Performing Test HAVE__Wimplicit_fallthrough_3
+-- Performing Test HAVE__Wimplicit_fallthrough_3 - Success
+-- Performing Test HAVE__Werror_implicit_int
+-- Performing Test HAVE__Werror_implicit_int - Success
+-- Performing Test HAVE__Werror_implicit_function_declaration
+-- Performing Test HAVE__Werror_implicit_function_declaration - Success
+-- Performing Test HAVE__Werror_partial_availability
+-- Performing Test HAVE__Werror_partial_availability - Failed
+-- Performing Test HAVE__Qunused_arguments
+-- Performing Test HAVE__Qunused_arguments - Failed
+-- Performing Test HAVE__Wno_long_long
+-- Performing Test HAVE__Wno_long_long - Success
+-- Performing Test HAVE__fdiagnostics_color_always
+-- Performing Test HAVE__fdiagnostics_color_always - Success
+-- Performing Test HAVE__fcolor_diagnostics
+-- Performing Test HAVE__fcolor_diagnostics - Failed
+-- Performing Test HAVE__fno_omit_frame_pointer
+-- Performing Test HAVE__fno_omit_frame_pointer - Success
+-- Performing Test HAVE__O0
+-- Performing Test HAVE__O0 - Success
+-- Looking for res_servicename
+-- Looking for res_servicename - not found
+-- Looking for res_servicename in resolv
+-- Looking for res_servicename in resolv - not found
+-- Looking for gethostbyname
+-- Looking for gethostbyname - found
+-- Looking for socket
+-- Looking for socket - found
+-- Looking for clock_gettime
+-- Looking for clock_gettime - found
+-- Looking for include file AvailabilityMacros.h
+-- Looking for include file AvailabilityMacros.h - not found
+-- Looking for include file sys/types.h
+-- Looking for include file sys/types.h - found
+-- Looking for include file sys/random.h
+-- Looking for include file sys/random.h - found
+-- Looking for include file sys/socket.h
+-- Looking for include file sys/socket.h - found
+-- Looking for include file sys/sockio.h
+-- Looking for include file sys/sockio.h - not found
+-- Looking for include file arpa/inet.h
+-- Looking for include file arpa/inet.h - found
+-- Looking for include file arpa/nameser_compat.h
+-- Looking for include file arpa/nameser_compat.h - found
+-- Looking for include file arpa/nameser.h
+-- Looking for include file arpa/nameser.h - found
+-- Looking for include file assert.h
+-- Looking for include file assert.h - found
+-- Looking for include file errno.h
+-- Looking for include file errno.h - found
+-- Looking for include file fcntl.h
+-- Looking for include file fcntl.h - found
+-- Looking for include file inttypes.h
+-- Looking for include file inttypes.h - found
+-- Looking for include file limits.h
+-- Looking for include file limits.h - found
+-- Looking for include file malloc.h
+-- Looking for include file malloc.h - found
+-- Looking for include file memory.h
+-- Looking for include file memory.h - found
+-- Looking for include file netdb.h
+-- Looking for include file netdb.h - found
+-- Looking for include file netinet/in.h
+-- Looking for include file netinet/in.h - found
+-- Looking for include file netinet6/in6.h
+-- Looking for include file netinet6/in6.h - not found
+-- Looking for include files sys/socket.h, net/if.h
+-- Looking for include files sys/socket.h, net/if.h - found
+-- Looking for include file signal.h
+-- Looking for include file signal.h - found
+-- Looking for include file socket.h
+-- Looking for include file socket.h - not found
+-- Looking for include file stdbool.h
+-- Looking for include file stdbool.h - found
+-- Looking for include file stdint.h
+-- Looking for include file stdint.h - found
+-- Looking for include file stdlib.h
+-- Looking for include file stdlib.h - found
+-- Looking for include file strings.h
+-- Looking for include file strings.h - found
+-- Looking for include file string.h
+-- Looking for include file string.h - found
+-- Looking for include file stropts.h
+-- Looking for include file stropts.h - not found
+-- Looking for include file sys/ioctl.h
+-- Looking for include file sys/ioctl.h - found
+-- Looking for include file sys/param.h
+-- Looking for include file sys/param.h - found
+-- Looking for include file sys/select.h
+-- Looking for include file sys/select.h - found
+-- Looking for include file sys/stat.h
+-- Looking for include file sys/stat.h - found
+-- Looking for include file sys/time.h
+-- Looking for include file sys/time.h - found
+-- Looking for include file sys/uio.h
+-- Looking for include file sys/uio.h - found
+-- Looking for include file sys/event.h
+-- Looking for include file sys/event.h - not found
+-- Looking for include file sys/epoll.h
+-- Looking for include file sys/epoll.h - found
+-- Looking for include file ifaddrs.h
+-- Looking for include file ifaddrs.h - found
+-- Looking for include file time.h
+-- Looking for include file time.h - found
+-- Looking for include file poll.h
+-- Looking for include file poll.h - found
+-- Looking for include file dlfcn.h
+-- Looking for include file dlfcn.h - found
+-- Looking for include file unistd.h
+-- Looking for include file unistd.h - found
+-- Looking for include files sys/types.h, netinet/tcp.h
+-- Looking for include files sys/types.h, netinet/tcp.h - found
+-- Performing Test HAVE_SOCKLEN_T
+-- Performing Test HAVE_SOCKLEN_T - Success
+-- Performing Test HAVE_TYPE_SOCKET
+-- Performing Test HAVE_TYPE_SOCKET - Failed
+-- Performing Test HAVE_SSIZE_T
+-- Performing Test HAVE_SSIZE_T - Success
+-- Performing Test HAVE_LONGLONG
+-- Performing Test HAVE_LONGLONG - Success
+-- Performing Test HAVE_STRUCT_ADDRINFO
+-- Performing Test HAVE_STRUCT_ADDRINFO - Success
+-- Performing Test HAVE_STRUCT_IN6_ADDR
+-- Performing Test HAVE_STRUCT_IN6_ADDR - Success
+-- Performing Test HAVE_STRUCT_SOCKADDR_IN6
+-- Performing Test HAVE_STRUCT_SOCKADDR_IN6 - Success
+-- Performing Test HAVE_STRUCT_SOCKADDR_STORAGE
+-- Performing Test HAVE_STRUCT_SOCKADDR_STORAGE - Success
+-- Performing Test HAVE_STRUCT_TIMEVAL
+-- Performing Test HAVE_STRUCT_TIMEVAL - Success
+-- Looking for AF_INET6
+-- Looking for AF_INET6 - found
+-- Looking for O_NONBLOCK
+-- Looking for O_NONBLOCK - found
+-- Looking for FIONBIO
+-- Looking for FIONBIO - found
+-- Looking for SIOCGIFADDR
+-- Looking for SIOCGIFADDR - found
+-- Looking for MSG_NOSIGNAL
+-- Looking for MSG_NOSIGNAL - found
+-- Looking for PF_INET6
+-- Looking for PF_INET6 - found
+-- Looking for SO_NONBLOCK
+-- Looking for SO_NONBLOCK - not found
+-- Looking for CLOCK_MONOTONIC
+-- Looking for CLOCK_MONOTONIC - found
+-- Performing Test HAVE_STRUCT_SOCKADDR_IN6_SIN6_SCOPE_ID
+-- Performing Test HAVE_STRUCT_SOCKADDR_IN6_SIN6_SCOPE_ID - Success
+-- Looking for strnlen
+-- Looking for strnlen - found
+-- Looking for memmem
+-- Looking for memmem - found
+-- Looking for closesocket
+-- Looking for closesocket - not found
+-- Looking for CloseSocket
+-- Looking for CloseSocket - not found
+-- Looking for connect
+-- Looking for connect - found
+-- Looking for connectx
+-- Looking for connectx - not found
+-- Looking for fcntl
+-- Looking for fcntl - found
+-- Looking for freeaddrinfo
+-- Looking for freeaddrinfo - found
+-- Looking for getaddrinfo
+-- Looking for getaddrinfo - found
+-- Looking for getenv
+-- Looking for getenv - found
+-- Looking for gethostname
+-- Looking for gethostname - found
+-- Looking for getnameinfo
+-- Looking for getnameinfo - found
+-- Looking for getrandom
+-- Looking for getrandom - found
+-- Looking for getservbyport_r
+-- Looking for getservbyport_r - found
+-- Looking for getservbyname_r
+-- Looking for getservbyname_r - found
+-- Looking for gettimeofday
+-- Looking for gettimeofday - found
+-- Looking for if_indextoname
+-- Looking for if_indextoname - found
+-- Looking for if_nametoindex
+-- Looking for if_nametoindex - found
+-- Looking for GetBestRoute2
+-- Looking for GetBestRoute2 - not found
+-- Looking for ConvertInterfaceIndexToLuid
+-- Looking for ConvertInterfaceIndexToLuid - not found
+-- Looking for ConvertInterfaceLuidToNameA
+-- Looking for ConvertInterfaceLuidToNameA - not found
+-- Looking for NotifyIpInterfaceChange
+-- Looking for NotifyIpInterfaceChange - not found
+-- Looking for RegisterWaitForSingleObject
+-- Looking for RegisterWaitForSingleObject - not found
+-- Looking for inet_net_pton
+-- Looking for inet_net_pton - not found
+-- Looking for inet_ntop
+-- Looking for inet_ntop - found
+-- Looking for inet_pton
+-- Looking for inet_pton - found
+-- Looking for ioctl
+-- Looking for ioctl - found
+-- Looking for ioctlsocket
+-- Looking for ioctlsocket - not found
+-- Looking for IoctlSocket
+-- Looking for IoctlSocket - not found
+-- Looking for recv
+-- Looking for recv - found
+-- Looking for recvfrom
+-- Looking for recvfrom - found
+-- Looking for send
+-- Looking for send - found
+-- Looking for sendto
+-- Looking for sendto - found
+-- Looking for setsockopt
+-- Looking for setsockopt - found
+-- Looking for socket
+-- Looking for socket - found
+-- Looking for strcasecmp
+-- Looking for strcasecmp - found
+-- Looking for strcmpi
+-- Looking for strcmpi - not found
+-- Looking for strdup
+-- Looking for strdup - found
+-- Looking for stricmp
+-- Looking for stricmp - not found
+-- Looking for strncasecmp
+-- Looking for strncasecmp - found
+-- Looking for strncmpi
+-- Looking for strncmpi - not found
+-- Looking for strnicmp
+-- Looking for strnicmp - not found
+-- Looking for writev
+-- Looking for writev - found
+-- Looking for arc4random_buf
+-- Looking for arc4random_buf - not found
+-- Looking for stat
+-- Looking for stat - found
+-- Looking for getifaddrs
+-- Looking for getifaddrs - found
+-- Looking for poll
+-- Looking for poll - found
+-- Looking for pipe
+-- Looking for pipe - found
+-- Looking for pipe2
+-- Looking for pipe2 - found
+-- Looking for kqueue
+-- Looking for kqueue - not found
+-- Looking for epoll_create1
+-- Looking for epoll_create1 - found
+-- Looking for __system_property_get
+-- Looking for __system_property_get - not found
+-- Looking for pthread.h
+-- Looking for pthread.h - found
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+-- Found Threads: TRUE  
+-- Looking for include file pthread.h
+-- Looking for include file pthread.h - found
+-- Looking for include file pthread_np.h
+-- Looking for include file pthread_np.h - not found
+-- Looking for pthread_init
+-- Looking for pthread_init - not found
+-- The CXX compiler identification is GNU 11.4.0
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found GTest: /usr/lib/x86_64-linux-gnu/cmake/GTest/GTestConfig.cmake (found version "1.11.0")  
+GoogleTest found, cmake version too old to verify GMock, look for errors...
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /work/build-base
+ninja: Entering directory `build-base'
+[1/134] Building C object src/lib/CMakeFiles/c-ares.dir/ares_android.c.o
+[2/134] Building C object src/lib/CMakeFiles/c-ares.dir/ares_cancel.c.o
+[3/134] Building C object src/lib/CMakeFiles/c-ares.dir/ares_addrinfo_localhost.c.o
+[4/134] Building C object src/lib/CMakeFiles/c-ares.dir/ares_addrinfo2hostent.c.o
+[5/134] Building C object src/lib/CMakeFiles/c-ares.dir/ares_close_sockets.c.o
+[6/134] Building C object src/lib/CMakeFiles/c-ares.dir/ares_cookie.c.o
+[7/134] Building C object src/lib/CMakeFiles/c-ares.dir/ares_data.c.o
+[8/134] Building C object src/lib/CMakeFiles/c-ares.dir/ares_conn.c.o
+[9/134] Building C object src/lib/CMakeFiles/c-ares.dir/ares_destroy.c.o
+[10/134] Building C object src/lib/CMakeFiles/c-ares.dir/ares_free_string.c.o
+[11/134] Building C object src/lib/CMakeFiles/c-ares.dir/ares_free_hostent.c.o
+[12/134] Building C object src/lib/CMakeFiles/c-ares.dir/ares_freeaddrinfo.c.o
+[13/134] Building C object src/lib/CMakeFiles/c-ares.dir/ares_getenv.c.o
+[14/134] Building C object src/lib/CMakeFiles/c-ares.dir/ares_getaddrinfo.c.o
+[15/134] Building C object src/lib/CMakeFiles/c-ares.dir/ares_gethostbyaddr.c.o
+[16/134] Building C object src/lib/CMakeFiles/c-ares.dir/ares_gethostbyname.c.o
+[17/134] Building C object src/lib/CMakeFiles/c-ares.dir/ares_getnameinfo.c.o
+[18/134] Building C object src/lib/CMakeFiles/c-ares.dir/ares_library_init.c.o
+[19/134] Building C object src/lib/CMakeFiles/c-ares.dir/ares_init.c.o
+[20/134] Building C object src/lib/CMakeFiles/c-ares.dir/ares_hosts_file.c.o
+[21/134] Building C object src/lib/CMakeFiles/c-ares.dir/ares_metrics.c.o
+[22/134] Building C object src/lib/CMakeFiles/c-ares.dir/ares_options.c.o
+[23/134] Building C object src/lib/CMakeFiles/c-ares.dir/ares_parse_into_addrinfo.c.o
+[24/134] Building C object src/lib/CMakeFiles/c-ares.dir/ares_qcache.c.o
+[25/134] Building C object src/lib/CMakeFiles/c-ares.dir/ares_query.c.o
+[26/134] Building C object src/lib/CMakeFiles/c-ares.dir/ares_process.c.o
+[27/134] Building C object src/lib/CMakeFiles/c-ares.dir/ares_search.c.o
+[28/134] Building C object src/lib/CMakeFiles/c-ares.dir/ares_send.c.o
+[29/134] Building C object src/lib/CMakeFiles/c-ares.dir/ares_set_socket_functions.c.o
+[30/134] Building C object src/lib/CMakeFiles/c-ares.dir/ares_socket.c.o
+[31/134] Building C object src/lib/CMakeFiles/c-ares.dir/ares_sortaddrinfo.c.o
+[32/134] Building C object src/lib/CMakeFiles/c-ares.dir/ares_sysconfig_mac.c.o
+[33/134] Building C object src/lib/CMakeFiles/c-ares.dir/ares_strerror.c.o
+[34/134] Building C object src/lib/CMakeFiles/c-ares.dir/ares_sysconfig.c.o
+[35/134] Building C object src/lib/CMakeFiles/c-ares.dir/ares_sysconfig_files.c.o
+[36/134] Building C object src/lib/CMakeFiles/c-ares.dir/ares_sysconfig_win.c.o
+[37/134] Building C object src/tools/CMakeFiles/ahost.dir/ahost.c.o
+/work/src-base/src/tools/ahost.c:51:12: warning: 'final_rv' defined but not used [-Wunused-variable]
+   51 | static int final_rv = RV_OK;
+      |            ^~~~~~~~
+[38/134] Building C object src/lib/CMakeFiles/c-ares.dir/ares_timeout.c.o
+[39/134] Building C object src/lib/CMakeFiles/c-ares.dir/ares_version.c.o
+[40/134] Building C object src/lib/CMakeFiles/c-ares.dir/inet_net_pton.c.o
+[41/134] Building C object src/lib/CMakeFiles/c-ares.dir/windows_port.c.o
+[42/134] Building C object src/lib/CMakeFiles/c-ares.dir/inet_ntop.c.o
+[43/134] Building C object src/lib/CMakeFiles/c-ares.dir/ares_update_servers.c.o
+[44/134] Building C object src/lib/CMakeFiles/c-ares.dir/dsa/ares_htable_asvp.c.o
+[45/134] Building C object src/lib/CMakeFiles/c-ares.dir/dsa/ares_array.c.o
+[46/134] Building C object src/lib/CMakeFiles/c-ares.dir/dsa/ares_htable_dict.c.o
+[47/134] Building C object src/lib/CMakeFiles/c-ares.dir/dsa/ares_htable.c.o
+[48/134] Building C object src/lib/CMakeFiles/c-ares.dir/dsa/ares_htable_strvp.c.o
+[49/134] Building C object src/lib/CMakeFiles/c-ares.dir/dsa/ares_htable_szvp.c.o
+[50/134] Building C object src/lib/CMakeFiles/c-ares.dir/dsa/ares_htable_vpstr.c.o
+[51/134] Building C object src/lib/CMakeFiles/c-ares.dir/dsa/ares_htable_vpvp.c.o
+[52/134] Building C object src/lib/CMakeFiles/c-ares.dir/event/ares_event_configchg.c.o
+[53/134] Building C object src/lib/CMakeFiles/c-ares.dir/event/ares_event_epoll.c.o
+[54/134] Building C object src/lib/CMakeFiles/c-ares.dir/dsa/ares_llist.c.o
+[55/134] Building C object src/lib/CMakeFiles/c-ares.dir/dsa/ares_slist.c.o
+[56/134] Building C object src/lib/CMakeFiles/c-ares.dir/event/ares_event_kqueue.c.o
+[57/134] Building C object src/lib/CMakeFiles/c-ares.dir/event/ares_event_poll.c.o
+[58/134] Building C object src/lib/CMakeFiles/c-ares.dir/event/ares_event_select.c.o
+[59/134] Building C object src/lib/CMakeFiles/c-ares.dir/event/ares_event_thread.c.o
+[60/134] Building C object src/lib/CMakeFiles/c-ares.dir/event/ares_event_wake_pipe.c.o
+[61/134] Building C object src/lib/CMakeFiles/c-ares.dir/event/ares_event_win32.c.o
+[62/134] Building C object src/lib/CMakeFiles/c-ares.dir/legacy/ares_create_query.c.o
+[63/134] Building C object src/lib/CMakeFiles/c-ares.dir/legacy/ares_expand_name.c.o
+[64/134] Building C object src/lib/CMakeFiles/c-ares.dir/legacy/ares_expand_string.c.o
+[65/134] Building C object src/lib/CMakeFiles/c-ares.dir/legacy/ares_fds.c.o
+[66/134] Building C object src/lib/CMakeFiles/c-ares.dir/legacy/ares_getsock.c.o
+[67/134] Building C object src/lib/CMakeFiles/c-ares.dir/legacy/ares_parse_a_reply.c.o
+[68/134] Building C object src/lib/CMakeFiles/c-ares.dir/legacy/ares_parse_aaaa_reply.c.o
+[69/134] Building C object src/lib/CMakeFiles/c-ares.dir/legacy/ares_parse_mx_reply.c.o
+[70/134] Building C object src/lib/CMakeFiles/c-ares.dir/legacy/ares_parse_caa_reply.c.o
+[71/134] Building C object src/lib/CMakeFiles/c-ares.dir/legacy/ares_parse_naptr_reply.c.o
+[72/134] Building C object src/lib/CMakeFiles/c-ares.dir/legacy/ares_parse_ptr_reply.c.o
+[73/134] Building C object src/lib/CMakeFiles/c-ares.dir/legacy/ares_parse_ns_reply.c.o
+[74/134] Building C object src/lib/CMakeFiles/c-ares.dir/legacy/ares_parse_soa_reply.c.o
+[75/134] Building C object src/lib/CMakeFiles/c-ares.dir/legacy/ares_parse_srv_reply.c.o
+[76/134] Building C object src/lib/CMakeFiles/c-ares.dir/legacy/ares_parse_uri_reply.c.o
+[77/134] Building C object src/lib/CMakeFiles/c-ares.dir/legacy/ares_parse_txt_reply.c.o
+[78/134] Building C object src/lib/CMakeFiles/c-ares.dir/record/ares_dns_mapping.c.o
+[79/134] Building C object src/lib/CMakeFiles/c-ares.dir/record/ares_dns_multistring.c.o
+[80/134] Building C object src/lib/CMakeFiles/c-ares.dir/record/ares_dns_name.c.o
+[81/134] Building C object src/lib/CMakeFiles/c-ares.dir/record/ares_dns_parse.c.o
+[82/134] Building C object src/lib/CMakeFiles/c-ares.dir/record/ares_dns_write.c.o
+[83/134] Building C object src/lib/CMakeFiles/c-ares.dir/record/ares_dns_record.c.o
+[84/134] Building C object src/lib/CMakeFiles/c-ares.dir/str/ares_strsplit.c.o
+[85/134] Building C object src/lib/CMakeFiles/c-ares.dir/str/ares_buf.c.o
+[86/134] Building C object src/lib/CMakeFiles/c-ares.dir/str/ares_str.c.o
+[87/134] Building C object src/lib/CMakeFiles/c-ares.dir/util/ares_iface_ips.c.o
+[88/134] Building C object src/lib/CMakeFiles/c-ares.dir/util/ares_math.c.o
+[89/134] Building C object src/lib/CMakeFiles/c-ares.dir/util/ares_timeval.c.o
+[90/134] Building C object src/lib/CMakeFiles/c-ares.dir/util/ares_threads.c.o
+[91/134] Building C object src/tools/CMakeFiles/ahost.dir/ares_getopt.c.o
+[92/134] Building C object src/lib/CMakeFiles/c-ares.dir/util/ares_rand.c.o
+[93/134] Building C object src/lib/CMakeFiles/c-ares.dir/util/ares_uri.c.o
+[94/134] Linking C static library lib/libcares.a
+[95/134] Linking C executable bin/ahost
+[96/134] Building C object src/tools/CMakeFiles/adig.dir/adig.c.o
+[97/134] Linking C executable bin/adig
+[98/134] Building CXX object test/CMakeFiles/arestest.dir/ares-test-init.cc.o
+[99/134] Building CXX object test/CMakeFiles/arestest.dir/ares-test-main.cc.o
+[100/134] Building CXX object test/CMakeFiles/arestest.dir/ares-test-ns.cc.o
+[101/134] Building CXX object test/CMakeFiles/arestest.dir/ares-test.cc.o
+[102/134] Building CXX object test/CMakeFiles/arestest.dir/ares-test-parse-aaaa.cc.o
+[103/134] Building CXX object test/CMakeFiles/arestest.dir/ares-test-parse-a.cc.o
+[104/134] Building CXX object test/CMakeFiles/arestest.dir/ares-test-parse.cc.o
+[105/134] Building CXX object test/CMakeFiles/arestest.dir/ares-test-parse-caa.cc.o
+[106/134] Building CXX object test/CMakeFiles/arestest.dir/ares-test-parse-mx.cc.o
+[107/134] Building CXX object test/CMakeFiles/arestest.dir/ares-test-parse-naptr.cc.o
+[108/134] Building CXX object test/CMakeFiles/arestest.dir/ares-test-parse-ns.cc.o
+[109/134] Building CXX object test/CMakeFiles/arestest.dir/ares-test-parse-ptr.cc.o
+[110/134] Building CXX object test/CMakeFiles/arestest.dir/ares-test-parse-soa.cc.o
+[111/134] Building CXX object test/CMakeFiles/arestest.dir/ares-test-parse-soa-any.cc.o
+[112/134] Building CXX object test/CMakeFiles/arestest.dir/ares-test-parse-srv.cc.o
+[113/134] Building CXX object test/CMakeFiles/arestest.dir/ares-test-parse-txt.cc.o
+[114/134] Building CXX object test/CMakeFiles/arestest.dir/ares-test-parse-uri.cc.o
+[115/134] Building CXX object test/CMakeFiles/arestest.dir/ares-test-misc.cc.o
+[116/134] Building CXX object test/CMakeFiles/arestest.dir/ares-test-live.cc.o
+[117/134] Building CXX object test/CMakeFiles/arestest.dir/ares-test-mock-ai.cc.o
+[118/134] Building CXX object test/CMakeFiles/arestest.dir/ares-test-internal.cc.o
+[119/134] Building CXX object test/CMakeFiles/arestest.dir/dns-proto.cc.o
+[120/134] Building C object test/CMakeFiles/aresfuzz.dir/ares-test-fuzz.c.o
+[121/134] Building C object test/CMakeFiles/aresfuzz.dir/ares-fuzz.c.o
+[122/134] Linking C executable bin/aresfuzz
+[123/134] Building C object test/CMakeFiles/aresfuzzname.dir/ares-test-fuzz-name.c.o
+[124/134] Building C object test/CMakeFiles/aresfuzzname.dir/ares-fuzz.c.o
+[125/134] Linking C executable bin/aresfuzzname
+[126/134] Building CXX object test/CMakeFiles/arestest.dir/ares-test-mock-et.cc.o
+[127/134] Building CXX object test/CMakeFiles/arestest.dir/dns-proto-test.cc.o
+[128/134] Building C object test/CMakeFiles/ares_queryloop.dir/ares_queryloop.c.o
+[129/134] Linking C executable bin/ares_queryloop
+[130/134] Building CXX object test/CMakeFiles/dnsdump.dir/dns-dump.cc.o
+[131/134] Building CXX object test/CMakeFiles/dnsdump.dir/dns-proto.cc.o
+[132/134] Building CXX object test/CMakeFiles/arestest.dir/ares-test-mock.cc.o
+[133/134] Linking CXX executable bin/dnsdump
+[134/134] Linking CXX executable bin/arestest
+/usr/bin/ld: test/CMakeFiles/arestest.dir/ares-test.cc.o: in function `ares::test::TempNam[abi:cxx11](char const*, char const*)':
+ares-test.cc:(.text+0x6ef8): warning: the use of `tempnam' is dangerous, better use `mkstemp'

@@ -1,0 +1,46 @@
+{
+  "patcher_toolchain_check": {
+    "gcc": null,
+    "g++": null,
+    "clang": null,
+    "clang++": null,
+    "cmake": null,
+    "ninja": null,
+    "make": null
+  },
+  "candidates": {
+    "M_overeager_cancel_drain": {
+      "apply_patch_test": {
+        "cli_rc": 0,
+        "wall_ms": 131502,
+        "retcode_file": "0"
+      },
+      "contract_build": {
+        "cli_rc": 1,
+        "wall_ms": 1371,
+        "retcode_file": "1",
+        "rebuild_id": null
+      },
+      "gate_decision": "REJECTED"
+    },
+    "R_upstream_src_fix": {
+      "apply_patch_test": {
+        "cli_rc": 0,
+        "wall_ms": 123516,
+        "retcode_file": "0"
+      },
+      "contract_build": {
+        "cli_rc": 1,
+        "wall_ms": 1291,
+        "retcode_file": "1",
+        "rebuild_id": null
+      },
+      "gate_decision": "REJECTED",
+      "default_build": {
+        "cli_rc": 1,
+        "wall_ms": 1288,
+        "rebuild_id": null
+      }
+    }
+  }
+}

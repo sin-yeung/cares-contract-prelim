@@ -1,0 +1,18 @@
+{
+  "contract_id": "C-POST-CANCEL-CHANNEL-REUSE-01",
+  "category": "post_cancel_object_reuse",
+  "source_commit": "a2c6fbdecc35489c97217eb20cc0780277fef68f",
+  "source_path": "docs/ares_cancel.3",
+  "source_lines": "15-23",
+  "evidence_type": "documented_api_guarantee",
+  "expected": {
+    "q1_calls": 1,
+    "q1_cancelled": 1,
+    "active_after_cancel": 0,
+    "q2_submit_status": 0,
+    "q2_calls": 1,
+    "q2_success": 1,
+    "q2_got_expected_ip": 1,
+    "reinit_status": 0
+  }
+}

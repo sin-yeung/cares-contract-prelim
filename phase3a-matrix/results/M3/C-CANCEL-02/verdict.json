@@ -1,0 +1,40 @@
+{
+  "contract_id": "C-CANCEL-ALL-PENDING-EXACTLY-ONCE-02",
+  "provenance": "a2c6fbde:docs/ares_cancel.3:15-21",
+  "verdict": "FAIL",
+  "violations": {
+    "q1_calls": {
+      "expected": 1,
+      "observed": 0
+    },
+    "q2_calls": {
+      "expected": 1,
+      "observed": 0
+    },
+    "q3_calls": {
+      "expected": 1,
+      "observed": 0
+    },
+    "q1_cancelled": {
+      "expected": 1,
+      "observed": 0
+    },
+    "q2_cancelled": {
+      "expected": 1,
+      "observed": 0
+    },
+    "q3_cancelled": {
+      "expected": 1,
+      "observed": 0
+    }
+  },
+  "observed": {
+    "q1_calls": 0,
+    "q2_calls": 0,
+    "q3_calls": 0,
+    "q1_cancelled": 0,
+    "q2_cancelled": 0,
+    "q3_cancelled": 0,
+    "active_queries_after_cancel": 0
+  }
+}

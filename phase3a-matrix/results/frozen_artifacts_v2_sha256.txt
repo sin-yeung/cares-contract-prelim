@@ -1,0 +1,2 @@
+38ac45962e7cf4dd5715601cb80068d5e8ad17f93a4daddf0b0e22099a560651  patches/M2_v2_block_reentrant_nolock.diff
+78946c262bec9ecc5bd79a64779cce71680e4fb2fc761d9bd650793f1db15d7e  patches/M5_v2_poison_channel_nolock.diff

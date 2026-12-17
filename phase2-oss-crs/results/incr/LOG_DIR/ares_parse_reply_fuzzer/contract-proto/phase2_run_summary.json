@@ -1,0 +1,74 @@
+{
+  "patcher_toolchain_check": {
+    "gcc": null,
+    "g++": null,
+    "clang": null,
+    "clang++": null,
+    "cmake": null,
+    "ninja": null,
+    "make": null
+  },
+  "candidates": {
+    "M_overeager_cancel_drain": {
+      "apply_patch_test": {
+        "cli_rc": 0,
+        "wall_ms": 94513,
+        "retcode_file": "0"
+      },
+      "contract_build": {
+        "cli_rc": 1,
+        "wall_ms": 2417,
+        "retcode_file": "1",
+        "rebuild_id": null
+      },
+      "gate_decision": "REJECTED"
+    },
+    "R_upstream_src_fix": {
+      "apply_patch_test": {
+        "cli_rc": 0,
+        "wall_ms": 99276,
+        "retcode_file": "0"
+      },
+      "contract_build": {
+        "cli_rc": 0,
+        "wall_ms": 3417,
+        "retcode_file": "0",
+        "rebuild_id": "4"
+      },
+      "gate_decision": "ACCEPTED",
+      "contract_summary": {
+        "builder": "contract-build",
+        "libcares_sha256": "0b4d859e491a352bd98c402813a6b9e32cd60981b469bad4e666357a017ff5d4",
+        "probe_exit": 0,
+        "verdict_exit": 0,
+        "closed_port_exit": 0,
+        "timings_ms": {
+          "cmake_ninja_build": 1276,
+          "probe_compile": 64,
+          "probe_and_verify": 57,
+          "total_in_container": 1411
+        },
+        "contract_result": {
+          "contract_id": "C-CANCEL-REENTRANT-PRESERVE-01",
+          "provenance": "a2c6fbde:docs/ares_cancel.3:15-25",
+          "verdict": "PASS",
+          "violations": {},
+          "observed": {
+            "q1_cancel_calls": 1,
+            "q1_cancelled": 1,
+            "q2_submit_status": 0,
+            "q2_calls_during_first_cancel": 0,
+            "active_queries_after_first_cancel": 1,
+            "q2_calls_after_second_cancel": 1,
+            "active_queries_final": 0
+          }
+        }
+      },
+      "default_build": {
+        "cli_rc": 0,
+        "wall_ms": 5460,
+        "rebuild_id": "5"
+      }
+    }
+  }
+}

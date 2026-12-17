@@ -1,0 +1,45 @@
+=================================================================
+==10613==ERROR: AddressSanitizer: attempting double-free on 0x5020000001b0 in thread T0:
+    #0 0x7fb89c96d537 in __interceptor_free ../../../../src/libsanitizer/asan/asan_malloc_linux.cpp:127
+    #1 0x5624121f33b9 in default_free /work/phase3a-matrix/src-M1/src/lib/ares_library_init.c:61
+    #2 0x5624121f33e9 in ares_free /work/phase3a-matrix/src-M1/src/lib/ares_library_init.c:80
+    #3 0x562412202b9a in ares_query_dnsrec_cb /work/phase3a-matrix/src-M1/src/lib/ares_query.c:58
+    #4 0x5624121e5bd1 in ares_cancel /work/phase3a-matrix/src-M1/src/lib/ares_cancel.c:71
+    #5 0x5624121e5594 in main probes/probe_cancel_contract.c:50
+    #6 0x7fb89c084d8f  (/lib/x86_64-linux-gnu/libc.so.6+0x29d8f)
+    #7 0x7fb89c084e3f in __libc_start_main (/lib/x86_64-linux-gnu/libc.so.6+0x29e3f)
+    #8 0x5624121e4ee4 in _start (/work/phase3a-matrix/results/M1/probe_asan_pov+0xbcee4)
+
+0x5020000001b0 is located 0 bytes inside of 16-byte region [0x5020000001b0,0x5020000001c0)
+freed by thread T0 here:
+    #0 0x7fb89c96d537 in __interceptor_free ../../../../src/libsanitizer/asan/asan_malloc_linux.cpp:127
+    #1 0x5624121f33b9 in default_free /work/phase3a-matrix/src-M1/src/lib/ares_library_init.c:61
+    #2 0x5624121f33e9 in ares_free /work/phase3a-matrix/src-M1/src/lib/ares_library_init.c:80
+    #3 0x562412202b9a in ares_query_dnsrec_cb /work/phase3a-matrix/src-M1/src/lib/ares_query.c:58
+    #4 0x5624121f9ed9 in end_query /work/phase3a-matrix/src-M1/src/lib/ares_process.c:1628
+    #5 0x5624121fac58 in ares_requeue_query /work/phase3a-matrix/src-M1/src/lib/ares_process.c:1097
+    #6 0x5624121e6183 in ares_requeue_queries /work/phase3a-matrix/src-M1/src/lib/ares_close_sockets.c:40
+    #7 0x5624121e6183 in ares_close_connection /work/phase3a-matrix/src-M1/src/lib/ares_close_sockets.c:62
+    #8 0x5624121f9032 in handle_conn_error /work/phase3a-matrix/src-M1/src/lib/ares_process.c:1054
+    #9 0x5624121fb1d1 in ares_send_query_int /work/phase3a-matrix/src-M1/src/lib/ares_process.c:1481
+    #10 0x5624121fa799 in ares_send_query /work/phase3a-matrix/src-M1/src/lib/ares_process.c:1382
+    #11 0x5624122074fb in ares_send_nolock /work/phase3a-matrix/src-M1/src/lib/ares_send.c:220
+    #12 0x562412203050 in ares_query_nolock /work/phase3a-matrix/src-M1/src/lib/ares_query.c:108
+    #13 0x562412203198 in ares_query_dnsrec /work/phase3a-matrix/src-M1/src/lib/ares_query.c:128
+    #14 0x5624121e52cb in q1_cb probes/probe_cancel_contract.c:29
+    #15 0x562412202b92 in ares_query_dnsrec_cb /work/phase3a-matrix/src-M1/src/lib/ares_query.c:46
+    #16 0x5624121e5bd1 in ares_cancel /work/phase3a-matrix/src-M1/src/lib/ares_cancel.c:71
+    #17 0x5624121e5594 in main probes/probe_cancel_contract.c:50
+    #18 0x7fb89c084d8f  (/lib/x86_64-linux-gnu/libc.so.6+0x29d8f)
+
+previously allocated by thread T0 here:
+    #0 0x7fb89c96d887 in __interceptor_malloc ../../../../src/libsanitizer/asan/asan_malloc_linux.cpp:145
+    #1 0x5624121f339a in default_malloc /work/phase3a-matrix/src-M1/src/lib/ares_library_init.c:51
+    #2 0x5624121f33c9 in ares_malloc /work/phase3a-matrix/src-M1/src/lib/ares_library_init.c:70
+    #3 0x562412202f91 in ares_query_nolock /work/phase3a-matrix/src-M1/src/lib/ares_query.c:94
+    #4 0x562412203198 in ares_query_dnsrec /work/phase3a-matrix/src-M1/src/lib/ares_query.c:128
+    #5 0x5624121e555f in main probes/probe_cancel_contract.c:47
+    #6 0x7fb89c084d8f  (/lib/x86_64-linux-gnu/libc.so.6+0x29d8f)
+
+SUMMARY: AddressSanitizer: double-free ../../../../src/libsanitizer/asan/asan_malloc_linux.cpp:127 in __interceptor_free
+==10613==ABORTING

@@ -1,0 +1,15 @@
+{
+  "contract_id": "C-CANCEL-ALL-PENDING-EXACTLY-ONCE-02",
+  "provenance": "a2c6fbde:docs/ares_cancel.3:15-21",
+  "verdict": "PASS",
+  "violations": {},
+  "observed": {
+    "q1_calls": 1,
+    "q2_calls": 1,
+    "q3_calls": 1,
+    "q1_cancelled": 1,
+    "q2_cancelled": 1,
+    "q3_cancelled": 1,
+    "active_queries_after_cancel": 0
+  }
+}

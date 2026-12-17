@@ -1,0 +1,13 @@
+diff --git a/src/lib/ares_cancel.c b/src/lib/ares_cancel.c
+index 75600dea..b814e092 100644
+--- a/src/lib/ares_cancel.c
++++ b/src/lib/ares_cancel.c
+@@ -67,8 +67,6 @@ void ares_cancel(ares_channel_t *channel)
+       query                   = ares_llist_node_claim(node);
+       query->node_all_queries = NULL;
+ 
+-      /* NOTE: its possible this may enqueue new queries */
+-      query->callback(query->arg, ARES_ECANCELLED, 0, NULL);
+       ares_free_query(query);
+ 
+       node = next;

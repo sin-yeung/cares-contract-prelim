@@ -1,0 +1,12 @@
+{
+  "contract_id": "C-DESTROY-NOTIFY-PENDING-01",
+  "provenance": "a2c6fbde:docs/ares_destroy.3:19-22",
+  "verdict": "PASS",
+  "violations": {},
+  "observed": {
+    "q1_calls": 1,
+    "q2_calls": 1,
+    "q1_edestruction": 1,
+    "q2_edestruction": 1
+  }
+}

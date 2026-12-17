@@ -1,0 +1,15 @@
+probes/probe_post_cancel_reuse.c: In function 'main':
+probes/probe_post_cancel_reuse.c:76:13: warning: 'ares_fds' is deprecated: Use ARES_OPT_EVENT_THREAD or ARES_OPT_SOCK_STATE_CB instead [-Wdeprecated-declarations]
+   76 |             int nfds = ares_fds(ch, &read_fds, &write_fds);
+      |             ^~~
+In file included from probes/probe_post_cancel_reuse.c:1:
+src-M4/include/ares.h:906:31: note: declared here
+  906 |   ARES_OPT_SOCK_STATE_CB) int ares_fds(const ares_channel_t *channel,
+      |                               ^~~~~~~~
+probes/probe_post_cancel_reuse.c:82:13: warning: 'ares_process' is deprecated: Use ares_process_fds instead [-Wdeprecated-declarations]
+   82 |             ares_process(ch, &read_fds, &write_fds);
+      |             ^~~~~~~~~~~~
+In file included from probes/probe_post_cancel_reuse.c:1:
+src-M4/include/ares.h:918:58: note: declared here
+  918 | CARES_EXTERN CARES_DEPRECATED_FOR(ares_process_fds) void ares_process(
+      |                                                          ^~~~~~~~~~~~

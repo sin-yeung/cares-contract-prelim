@@ -1,0 +1,48 @@
+diff --git a/src/lib/ares_cancel.c b/src/lib/ares_cancel.c
+index 75600dea..e21a091b 100644
+--- a/src/lib/ares_cancel.c
++++ b/src/lib/ares_cancel.c
+@@ -57,6 +57,7 @@ void ares_cancel(ares_channel_t *channel)
+       goto done;                        /* LCOV_EXCL_LINE: OutOfMemory */
+     }
+ 
++    channel->in_cancel = ARES_TRUE;
+     node = ares_llist_node_first(list_copy);
+     while (node != NULL) {
+       ares_query_t *query;
+@@ -73,6 +74,7 @@ void ares_cancel(ares_channel_t *channel)
+ 
+       node = next;
+     }
++    channel->in_cancel = ARES_FALSE;
+ 
+     ares_llist_destroy(list_copy);
+   }
+diff --git a/src/lib/ares_private.h b/src/lib/ares_private.h
+index 241b7a12..c92b0134 100644
+--- a/src/lib/ares_private.h
++++ b/src/lib/ares_private.h
+@@ -308,6 +308,7 @@ struct ares_channeldata {
+    * system config changes might get triggered and we need a flag to make
+    * sure we don't take action. */
+   ares_bool_t                         sys_up;
++  ares_bool_t                         in_cancel;
+ };
+ 
+ /* Does the domain end in ".onion" or ".onion."? Case-insensitive. */
+diff --git a/src/lib/ares_send.c b/src/lib/ares_send.c
+index 9c1b302a..8b7a5112 100644
+--- a/src/lib/ares_send.c
++++ b/src/lib/ares_send.c
+@@ -237,6 +237,11 @@ ares_status_t ares_send_dnsrec(ares_channel_t          *channel,
+ 
+   ares_channel_lock(channel);
+ 
++  if (channel->in_cancel) {
++    ares_channel_unlock(channel);
++    return ARES_ECANCELLED;
++  }
++
+   status = ares_send_nolock(channel, NULL, 0, dnsrec, callback, arg, qid);
+ 
+   ares_channel_unlock(channel);

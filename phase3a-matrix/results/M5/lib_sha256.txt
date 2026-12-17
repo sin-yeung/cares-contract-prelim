@@ -1,0 +1,1 @@
+ac2c0f358fe54d3481c2e002d9d8c22292296e4ec0fb82d4a04db77cd9b113b5  build-M5/lib/libcares.a

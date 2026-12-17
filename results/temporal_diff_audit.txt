@@ -1,0 +1,43 @@
+=== Commit Metadata ===
+Pre-fix: a2c6fbdecc35489c97217eb20cc0780277fef68f 2026-10-18 23:31:28 +0000 [Backport v1.34] test: don't run the container child concurrently with its parent (#1336)
+Fix:     7f408deb128fbdcce78122322734ffaa01cad9ae 2026-10-18 21:53:23 -0400 ares_cancel/ares_destroy: detach queries before running user callbacks
+
+=== git diff --numstat (test/ares-test-mock.cc) ===
+1068	0	test/ares-test-mock.cc
+
+=== git diff --numstat (docs/*.3) ===
+17	0	docs/ares_cancel.3
+7	0	docs/ares_destroy.3
+15	0	docs/ares_init_options.3
+30	1	docs/ares_set_server_state_callback.3
+17	0	docs/ares_set_servers_csv.3
+=== docs/*.3 totals ===
+files=5 added=86 removed=1
+
+=== git diff --shortstat (all files) ===
+ 15 files changed, 1959 insertions(+), 64 deletions(-)
+
+=== TEST_P / TEST_F counts in test/ares-test-mock.cc ===
+a2c6fbde TEST_P: 86
+a2c6fbde TEST_F: 0
+7f408deb TEST_P: 97
+7f408deb TEST_F: 10
+
+=== CancelCallbackQuery / CancelReentrant occurrences ===
+a2c6fbde CancelCallbackQuery: 0
+a2c6fbde CancelReentrant:     0
+7f408deb CancelCallbackQuery: 0
+7f408deb CancelReentrant:     0
+
+=== Pre-fix docs/ares_cancel.3 lines 15-25 ===
+The \fBares_cancel(3)\fP function cancels all lookups/requests made on the the
+name service channel identified by \fIchannel\fP.  \fBares_cancel(3)\fP
+invokes the callbacks for each pending query on the channel, passing a status
+of
+.BR ARES_ECANCELLED .
+These calls give the callbacks a chance to clean up any state which might have
+been stored in their arguments. If such a callback invocation adds a new
+request to the channel, that request will \fInot\fP be cancelled by the
+current invocation of \fBares_cancel(3)\fP.
+.SH SEE ALSO
+.BR ares_init (3)

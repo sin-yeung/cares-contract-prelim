@@ -1,0 +1,12 @@
+diff --git a/src/lib/ares_destroy.c b/src/lib/ares_destroy.c
+index 9f813c41..12c504b8 100644
+--- a/src/lib/ares_destroy.c
++++ b/src/lib/ares_destroy.c
+@@ -76,7 +76,6 @@ void ares_destroy(ares_channel_t *channel)
+     ares_query_t      *query = ares_llist_node_claim(node);
+ 
+     query->node_all_queries = NULL;
+-    query->callback(query->arg, ARES_EDESTRUCTION, 0, NULL);
+     ares_free_query(query);
+ 
+     node = next;

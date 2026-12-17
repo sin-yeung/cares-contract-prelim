@@ -1,0 +1,16 @@
+{
+  "contract_id": "C-POST-CANCEL-CHANNEL-REUSE-01",
+  "provenance": "a2c6fbde:docs/ares_cancel.3:15-23",
+  "verdict": "PASS",
+  "violations": {},
+  "observed": {
+    "q1_calls": 1,
+    "q1_cancelled": 1,
+    "active_after_cancel": 0,
+    "q2_submit_status": 0,
+    "q2_calls": 1,
+    "q2_success": 1,
+    "q2_got_expected_ip": 1,
+    "reinit_status": 0
+  }
+}
